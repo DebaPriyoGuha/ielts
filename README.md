@@ -1,12 +1,35 @@
-# IELTS Practice (landing page)
+# Free IELTS Practice
 
-**Live:** https://debapriyoguha.github.io/ielts/
+Free, offline IELTS practice for **Academic** and **General Training**: four full tests of Listening, Reading, Writing and Speaking, with explanations and Bangla meanings (বাংলা অর্থ).
 
-| App | Online | Download | Repository |
-|---|---|---|---|
-| IELTS Practice (Academic + General Training) | [Open](https://debapriyoguha.github.io/ielts-practice/) | [ZIP](https://github.com/DebaPriyoGuha/ielts-practice/archive/refs/heads/main.zip) | [ielts-practice](https://github.com/DebaPriyoGuha/ielts-practice) |
+**Website:** https://debapriyoguha.github.io/ielts/
 
-Not affiliated with the British Council, IDP or Cambridge University Press & Assessment.
+| Use online | Download |
+|---|---|
+| [ielts/practice](https://debapriyoguha.github.io/ielts/practice/) · [Academic](https://debapriyoguha.github.io/ielts/practice/#academic) · [General Training](https://debapriyoguha.github.io/ielts/practice/#general) | [ielts-practice.zip](https://github.com/DebaPriyoGuha/ielts/releases/latest/download/ielts-practice.zip) |
+
+Unzip and open `index.html` in Chrome or Edge (Windows: double-click the Open file). Works offline; progress saves in your browser. The app tells you when a newer version is available.
+
+## What is inside
+
+| Section | Content |
+|---|---|
+| Listening | 4 tests, 160 questions, computer-voice audio with scripts |
+| Reading | 4 Academic + 4 General Training tests, 320 questions |
+| Writing | 12 tasks (charts, letters, essays) with model answers |
+| Speaking | 4 sets with timers, sample answers and recording |
+
+## Repository layout
+
+| Folder | Content |
+|---|---|
+| `/` | Website (landing page, rules, band scores, FAQ) |
+| `practice/` | The app (what the ZIP download contains) |
+| `src/practice/` | Content sources, build and test scripts: `python3 build_ielts.py`, then `node test_ielts.js` |
+
+## Notes
+
+All texts and questions are original practice material, not official IELTS materials. Not affiliated with the British Council, IDP or Cambridge University Press & Assessment.
 
 ## License
 
