@@ -103,12 +103,30 @@ footer a { color: var(--yellow); }
 .modal h3 { font-size: 17px; margin: 14px 0 4px; color: var(--green); }
 .qrimg { display: block; width: 300px; max-width: 85%; margin: 8px auto 4px; border-radius: 10px; border: 1px solid var(--line); }
 .verify { background: #FFFBEA; border: 1px solid #F6C945; border-radius: 8px; padding: 6px 10px; font-size: 14px; color: #3D4A1C; }
+
+.choose { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.pick { background: var(--card); border: 2px solid var(--line); border-radius: 18px; padding: 26px; text-decoration: none; color: var(--ink); display: block; transition: border-color .15s, transform .1s; }
+.pick:hover { border-color: var(--green); transform: translateY(-2px); }
+.pick h3 { font-size: 24px; margin-bottom: 6px; }
+.pick .for { color: var(--muted); margin: 0 0 12px; }
+.pick .go { display: inline-block; margin-top: 10px; background: var(--yellow); color: var(--ink); font-weight: 700; border-radius: 10px; padding: 10px 18px; }
+.pick.gt .go { background: var(--green); color: #fff; }
+.tbl { width: 100%; border-collapse: collapse; background: var(--card); border-radius: 12px; overflow: hidden; margin: 10px 0 26px; font-size: 15px; }
+.tbl th, .tbl td { padding: 10px 14px; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; }
+.tbl th { background: #E8F1E2; color: var(--ink); }
+.tbl tr:last-child td { border-bottom: none; }
+.callout { background: #FFFBEA; border-left: 5px solid var(--yellow); border-radius: 8px; padding: 14px 18px; margin: 10px 0 26px; }
+.sources { font-size: 14px; color: var(--muted); }
+.sources a { word-break: break-word; }
+h3.sub { margin: 30px 0 8px; font-size: 21px; }
+.faq h3 { margin: 26px 0 10px; font-size: 18px; color: var(--green); }
+@media (max-width: 860px) { .choose { grid-template-columns: 1fr; } .tbl { font-size: 14px; } }
 </style>
 </head>
 <body>
 <nav><div class="wrap">
   <a class="logo" href="#"><span class="mark">IE</span> IELTS Practice</a>
-  <div class="links"><a href="#app">App</a><a href="#features">Features</a><a href="#how">How it works</a><a href="#faq">FAQ</a>
+  <div class="links"><a href="#app">App</a><a href="#features">Features</a><a href="#rules">Rules</a><a href="#how">How it works</a><a href="#faq">FAQ</a>
     <a class="btn primary small coffee" href="#" onclick="openCoffee();return false;">☕ Buy me a coffee</a></div>
 </div></nav>
 
@@ -116,7 +134,7 @@ footer a { color: var(--yellow); }
   <span class="tag">Free · Offline · Academic and General Training</span>
   <h1>Practice IELTS with <span>four full tests</span> and clear explanations.</h1>
   <p>Listening, Reading, Writing and Speaking in the current IELTS format. Every answer is explained in easy English, with a Bangla meaning.</p>
-  <div class="cta"><a class="btn primary" href="https://debapriyoguha.github.io/ielts-practice/" target="_blank" rel="noopener">Open the app</a><a class="btn light" href="https://github.com/DebaPriyoGuha/ielts-practice/archive/refs/heads/main.zip">⬇ Download ZIP</a></div>
+  <div class="cta"><a class="btn primary" href="#start">Choose Academic or General</a><a class="btn light" href="#rules">Rules and FAQ</a></div>
 </div></header>
 
 <div class="stats"><div class="wrap"><div class="grid">
@@ -125,6 +143,24 @@ footer a { color: var(--yellow); }
   <div class="stat"><b>12</b><span>Writing tasks with model answers</span></div>
   <div class="stat"><b>4</b><span>Speaking sets with recording</span></div>
 </div></div></div>
+
+
+<section id="start"><div class="wrap">
+  <div class="kicker">Start here</div>
+  <h2>Which IELTS are you taking?</h2>
+  <p class="lead">Pick your module. The app opens with your choice, and you can switch any time. Listening and Speaking are the same for both.</p>
+  <div class="choose">
+    <a class="pick" href="https://debapriyoguha.github.io/ielts-practice/?module=ac" target="_blank" rel="noopener">
+      <h3>🎓 IELTS Academic</h3><p class="for">For university study (Bachelor's, Master's, PhD) and some professional registration, such as medicine or nursing.</p>
+      <ul><li>Reading: long texts from books, journals and magazines</li><li>Writing Task 1: describe a chart, table, map or process</li></ul>
+      <span class="go">Open Academic practice →</span></a>
+    <a class="pick gt" href="https://debapriyoguha.github.io/ielts-practice/?module=gt" target="_blank" rel="noopener">
+      <h3>💼 IELTS General Training</h3><p class="for">For migration (for example to Canada, Australia, New Zealand or the UK), work experience, or study below degree level.</p>
+      <ul><li>Reading: notices, adverts, workplace texts and one longer text</li><li>Writing Task 1: a letter (formal, semi-formal or informal)</li></ul>
+      <span class="go">Open General Training practice →</span></a>
+  </div>
+  <div class="callout"><b>Not sure?</b> If you are applying to a university for a degree, you almost always need <b>Academic</b>. If you are applying for permanent residence or a work visa, you usually need <b>General Training</b>. The university or immigration authority always has the final say, so check their page.</div>
+</div></section>
 
 <section id="app"><div class="wrap">
   <div class="kicker">The app</div>
@@ -159,6 +195,61 @@ footer a { color: var(--yellow); }
   <a class="btn ghost" href="https://github.com/DebaPriyoGuha/ielts-practice" target="_blank" rel="noopener">GitHub</a></p>
 </div></section>
 
+
+<section id="rules"><div class="wrap">
+  <div class="kicker">Rules and format</div>
+  <h2>How the IELTS test works</h2>
+  <p class="lead">The current format, in plain English. Rules change from time to time, so always confirm on the official IELTS, British Council or IDP website before you book.</p>
+  <table class="tbl">
+    <tr><th>Part</th><th>Time</th><th>What you do</th></tr>
+    <tr><td><b>Listening</b></td><td>About 30 min</td><td>4 parts, 40 questions. You hear each recording <b>once only</b>. On computer you get 2 minutes at the end to check; on paper you get 10 minutes to copy answers to the answer sheet.</td></tr>
+    <tr><td><b>Reading</b></td><td>60 min</td><td>3 sections, 40 questions. No extra time to transfer answers, even on paper.</td></tr>
+    <tr><td><b>Writing</b></td><td>60 min</td><td>Task 1 (150+ words, about 20 min) and Task 2 (250+ words, about 40 min). <b>Task 2 counts twice as much</b> as Task 1.</td></tr>
+    <tr><td><b>Speaking</b></td><td>11 to 14 min</td><td>A face-to-face interview with an examiner in 3 parts. It may be on the same day as the other parts or up to about a week before or after.</td></tr>
+  </table>
+  <h3 class="sub">Scoring</h3>
+  <table class="tbl">
+    <tr><th>Item</th><th>Rule</th></tr>
+    <tr><td>Band scale</td><td>Each skill gets a band from 0 to 9, in half bands (for example 6.5). Listening and Reading come from your number of correct answers out of 40.</td></tr>
+    <tr><td>Overall band</td><td>The average of the four bands, rounded to the nearest half band. An average ending in .25 rounds up to .5; ending in .75 rounds up to the next whole band. Example: 6.5 + 6.5 + 5.0 + 7.0 = 25 ÷ 4 = 6.25 → <b>6.5</b>.</td></tr>
+    <tr><td>Wrong answers</td><td>No penalty. Always write an answer.</td></tr>
+    <tr><td>Spelling</td><td>Spelling must be correct in Listening and Reading. British or American spelling are both accepted, but be consistent in Writing.</td></tr>
+    <tr><td>Word limits</td><td>"NO MORE THAN TWO WORDS" means two words or fewer; writing more makes the answer wrong.</td></tr>
+    <tr><td>Results</td><td>Computer-delivered: usually a few days (one source reports 3 to 5 days in Bangladesh). Paper-based: about 13 days.</td></tr>
+    <tr><td>Validity</td><td>Results are usually accepted for <b>2 years</b>. Each organization sets its own rule.</td></tr>
+    <tr><td>Remarking</td><td>You can ask for an "Enquiry on Results" (a remark) for a fee; the fee is refunded if your band goes up.</td></tr>
+  </table>
+  <h3 class="sub">Which IELTS do I need?</h3>
+  <table class="tbl">
+    <tr><th>Test</th><th>What it is</th><th>Who needs it</th></tr>
+    <tr><td><b>IELTS Academic</b></td><td>The standard test for higher education.</td><td>Most university applicants worldwide.</td></tr>
+    <tr><td><b>IELTS General Training</b></td><td>Same Listening and Speaking; everyday Reading and a letter in Writing Task 1.</td><td>Migration, work, study below degree level.</td></tr>
+    <tr><td><b>IELTS for UKVI</b> (Academic or General)</td><td><b>Exactly the same content, format, scoring and difficulty</b> as normal IELTS. The difference is administration: it is taken at an approved UKVI center with extra ID and security checks, and the report form is marked for UK visa use. It costs a little more.</td><td>Some UK visa routes. Many UK universities accept normal IELTS Academic for degree courses, because they assess English themselves for the Student visa. Ask your university which one they want before you book.</td></tr>
+    <tr><td><b>IELTS Life Skills</b> (A1, A2, B1)</td><td>Speaking and Listening only, at a lower level.</td><td>Some UK family or settlement visas only. Not for university.</td></tr>
+    <tr><td><b>IELTS Online</b></td><td>Same format taken at home with a remote invigilator, where available.</td><td>Accepted by fewer organizations, and not for UK visas. Check before choosing it.</td></tr>
+  </table>
+  <h3 class="sub">British Council or IDP?</h3>
+  <div class="callout">IELTS is owned jointly by the <b>British Council</b>, <b>IDP</b> (an Australian company) and <b>Cambridge University Press &amp; Assessment</b>. In Bangladesh you can book with either British Council or IDP. <b>The test is the same</b>: the questions come from one central question bank, and the scoring, examiner training and results are identical. A result from either one is accepted everywhere IELTS is accepted. Choose by test date, center location and price, not by "which is easier".</div>
+  <h3 class="sub">IELTS in Bangladesh</h3>
+  <table class="tbl">
+    <tr><th>Topic</th><th>What to know</th></tr>
+    <tr><td>Fee</td><td>Around <b>BDT 31,000</b> for IELTS on computer in late 2026, and a little more for IELTS for UKVI. Fees change with the dollar rate, so check the booking page of British Council or IDP.</td></tr>
+    <tr><td>Computer or paper</td><td>Most tests in Bangladesh are now on computer. Ask the center if a paper option is still offered on your date.</td></tr>
+    <tr><td>One Skill Retake</td><td>Available in Bangladesh for computer-delivered tests: if one skill went badly, you can retake just that skill within 60 days, once. Not every university accepts it, so check first.</td></tr>
+    <tr><td>ID</td><td>Bring the same valid passport you used to book. Without it you cannot sit the test.</td></tr>
+  </table>
+  <h3 class="sub">What scores do universities ask for?</h3>
+  <table class="tbl">
+    <tr><th>Where</th><th>Typical requirement (check each program)</th></tr>
+    <tr><td>Top UK universities</td><td>Often <b>7.0</b> overall for Master's and PhD (for example Oxford and Cambridge postgraduate), many others 6.5 with no band below 6.0.</td></tr>
+    <tr><td>USA</td><td>Many graduate schools accept IELTS, commonly 6.5 to 7.0; some prefer or only accept TOEFL. Check the program page.</td></tr>
+    <tr><td>Canada</td><td>Usually 6.5 to 7.0 for Master's and PhD.</td></tr>
+    <tr><td>Australia</td><td>Often 6.5 overall with no band below 6.0; some top universities 7.0.</td></tr>
+    <tr><td>PhD and research programs</td><td>Often higher than taught Master's; 7.0 to 7.5 is common at strong universities.</td></tr>
+  </table>
+  <p class="sources"><b>Sources:</b> <a href="https://takeielts.britishcouncil.org/blog/british-council-vs-idp-ielts-5-key-facts-you-should-know">British Council: British Council vs IDP</a> · <a href="https://ielts.idp.com/bangladesh/about/which-test-do-i-take/ielts-for-ukvi-academic">IDP Bangladesh: IELTS for UKVI</a> · <a href="https://takeielts.britishcouncil.org/en-gb/what-is-ielts/how-it-works/test-types">British Council: test types</a> · <a href="https://ielts.org/take-a-test/booking-your-test/one-skill-retake">IELTS: One Skill Retake</a> · <a href="https://www.thedailystar.net/campus/education/news/british-council-ielts-launches-one-skill-retake-bangladesh-3428586">The Daily Star: One Skill Retake in Bangladesh</a> · <a href="https://ielts.idp.com/bangladesh/about/ielts-exam-fee">IDP Bangladesh: fees</a> · <a href="https://ielts.org/news-and-insights/how-secure-is-your-english-test">IELTS: test security</a> · <a href="https://www.hotcoursesabroad.com/study-abroad-info/applying-to-university/what-ielts-scores-do-you-need-for-top-universities/">Hotcourses: scores for top universities</a>. Checked November 2026.</p>
+</div></section>
+
 <section id="features"><div class="wrap">
   <div class="kicker">Features</div>
   <h2>Built for real progress</h2>
@@ -188,11 +279,27 @@ footer a { color: var(--yellow); }
   <div class="kicker">FAQ</div>
   <h2>Questions</h2>
   <div class="faq">
-    <details><summary>Is it really free?</summary><p>Yes. The app is free and open source under the MIT license.</p></details>
-    <details><summary>How does the Listening audio work?</summary><p>The app reads each script aloud with your computer's built-in English voices, so it works offline. It sounds less natural than real recordings, so also practice with official materials.</p></details>
-    <details><summary>Is my voice recording uploaded?</summary><p>No. Recordings stay in your browser on your device. You can download them as a file if you want to keep them.</p></details>
-    <details><summary>Are these official IELTS tests?</summary><p>No. All texts and questions are original practice material written in the IELTS style. Band scores are estimates.</p></details>
-    <details><summary>Which browser should I use?</summary><p>Chrome or Edge on Windows, macOS or Linux, for the best audio and recording support.</p></details>
+    <h3>About the test</h3>
+    <details><summary>Do all test centers in Bangladesh get the same questions on the same day?</summary><p>Not necessarily. On the <b>computer test</b>, candidates can get different versions drawn from a secure question bank, even in the same room. On paper, candidates in the same session usually share a paper, but backup versions are kept for security. <b>Speaking questions differ</b> from candidate to candidate. Either way, the difficulty is controlled so that the scores mean the same thing. Do not rely on "leaked questions": sharing or using test content is misconduct and can cancel your result.</p></details>
+    <details><summary>Is one center or city easier than another?</summary><p>No. The test, the marking criteria and the examiner training are the same everywhere. Choose the center that is easiest for you to reach on time.</p></details>
+    <details><summary>Is the British Council test different from the IDP test?</summary><p>No. Same questions bank, same scoring, same result form. Universities do not care which one you booked with.</p></details>
+    <details><summary>What is UK IELTS (IELTS for UKVI)? Is it harder?</summary><p>It is not harder. It has the same content and scoring as normal IELTS. It is the version approved by UK Visas and Immigration, taken at special centers with stricter ID checks. You need it only if your UK visa route or your university specifically asks for it.</p></details>
+    <details><summary>Computer or paper: which is better?</summary><p>The questions and scoring are the same. Computer gives faster results and lets you type the essays; paper lets you write by hand and move around the answer sheet freely. Choose the one you practice more comfortably with. In Bangladesh, computer is now the main option.</p></details>
+    <details><summary>Why is my Speaking test on a different day?</summary><p>Centers schedule Speaking separately when there are many candidates. It can be on the same day or within about a week. Your booking confirmation shows the time.</p></details>
+    <h3>Scores and results</h3>
+    <details><summary>How is the overall band calculated?</summary><p>Add your four bands and divide by 4, then round to the nearest half band (.25 goes up to .5, .75 goes up to the next whole band).</p></details>
+    <details><summary>How long is my score valid?</summary><p>Usually 2 years from the test date. Some organizations accept older results; check with them.</p></details>
+    <details><summary>Can I retake only the part I did badly in?</summary><p>Yes, with One Skill Retake, if you took the computer test and your center offers it. You must book within 60 days. Check that your university accepts it.</p></details>
+    <details><summary>Can I get my test remarked?</summary><p>Yes, through an Enquiry on Results within a few weeks of the result. There is a fee, which is refunded if your score changes.</p></details>
+    <details><summary>Is there a minimum gap before I can retake the whole test?</summary><p>No fixed waiting period; you can book again as soon as a date is free. It is better to improve first, though.</p></details>
+    <h3>Rules on the day</h3>
+    <details><summary>What can I take into the room?</summary><p>Only your ID (passport) and, for paper tests, pencils and an eraser provided or allowed by the center. Phones, watches and bags are stored outside.</p></details>
+    <details><summary>Do capital letters matter in answers?</summary><p>No. Answers in capitals or small letters are both accepted, as long as the spelling is right.</p></details>
+    <details><summary>What if I write fewer than 150 or 250 words?</summary><p>You lose marks for Task Response. Writing far more than needed does not earn extra marks and wastes time.</p></details>
+    <h3>About this app</h3>
+    <details><summary>Are these real IELTS questions?</summary><p>No. All questions are original practice material written in the IELTS style. The band score is an estimate.</p></details>
+    <details><summary>How does the Listening audio work?</summary><p>Your computer reads the scripts aloud with its built-in English voices, so the app works offline. Real IELTS recordings use different accents, so also practice with official materials.</p></details>
+    <details><summary>Is my voice recording uploaded?</summary><p>No. Recordings stay on your device. You can download them if you want to keep them.</p></details>
   </div>
   <div class="support">
     <div><h2>☕ Enjoying the app?</h2><p>A small coffee helps keep it free and growing.</p></div>
