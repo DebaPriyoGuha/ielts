@@ -243,3 +243,6 @@ body.exam .timer { color: #141414; }
 .upd.new { background: #FFFBEA; border-color: #F6C945; }
 .upd.ok { background: #E2F5E6; border-color: #7cc48f; }
 .upd .btn { display: inline-block; text-decoration: none; margin: 8px 6px 4px 0; }
+
+.topicbtn { display: flex; justify-content: space-between; gap: 10px; width: 100%; text-align: left; background: #fff; border: 1px solid #C5D3C0; border-radius: 10px; padding: 10px 12px; margin: 6px 0; cursor: pointer; }
+.topicbtn:hover { border-color: #1F7A4D; background: #F1F6EC; }

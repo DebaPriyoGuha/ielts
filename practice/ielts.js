@@ -86,6 +86,49 @@ const itemMax = it => (it.kind === "multi2" ? 2 : 1);
 const answered = (it, a) => it.kind === "gap" ? norm(a) !== "" : it.kind === "multi2" ? Array.isArray(a) && a.length > 0 : a != null && a !== "";
 function allItems(test) { return test.parts.flatMap(p => p.groups.flatMap(g => g.items)); }
 
+
+/* ---------- practice by question type ---------- */
+function groupType(g) {
+  const k = g.items[0].kind, s = g.instr.toLowerCase();
+  if (k === "tfng") return "True / False / Not Given";
+  if (k === "ynng") return "Yes / No / Not Given";
+  if (k === "multi2") return "Choose TWO answers";
+  if (k === "mcq") return "Multiple choice";
+  if (k === "gap") {
+    if (s.includes("form")) return "Form completion";
+    if (s.includes("flow")) return "Flow-chart completion";
+    if (s.includes("summary")) return "Summary completion";
+    if (s.includes("sentence")) return "Sentence completion";
+    return "Note completion";
+  }
+  if (s.includes("heading")) return "Matching headings";
+  if (s.includes("paragraph contains")) return "Matching information";
+  if (s.includes("ending")) return "Matching sentence endings";
+  if (s.includes("list of words")) return "Summary completion (word list)";
+  if (s.includes("where are") || s.includes("location")) return "Map / plan labeling";
+  return "Matching features";
+}
+function typeTest(kind, module, type) {
+  const src = kind === "L" ? D.listening : D.reading[module];
+  const parts = [];
+  src.forEach(t => t.parts.forEach((p, i) => {
+    const gs = p.groups.filter(g => groupType(g) === type);
+    if (gs.length) parts.push(Object.assign({}, p, { groups: gs, title: (p.title || (p.passage && p.passage.title) || "") + ` (${t.title})` }));
+  }));
+  return { id: "TYPE", title: "Practice: " + type, parts };
+}
+function typeList(kind, module) {
+  const src = kind === "L" ? D.listening : D.reading[module], m = {};
+  src.forEach(t => t.parts.forEach(p => p.groups.forEach(g => { const ty = groupType(g); m[ty] = (m[ty] || 0) + g.items.reduce((s, it) => s + itemMax(it), 0); })));
+  return Object.entries(m).sort((a, b) => b[1] - a[1]);
+}
+function startType(kind, type) {
+  if (S.current && !S.current.reviewOnly && !confirm("A test is already in progress. Discard it and start a new one?")) return;
+  stopAudio();
+  S.current = { kind, id: "TYPE", vtype: type, module: S.module, practice: true, ans: {}, part: 0, left: 0, total: 0, started: stamp(), heard: {} };
+  save(); showRunner();
+}
+
 /* ---------- objective test runner (Listening / Reading) ---------- */
 let TIMER = null, hideTime = false;
 function getTest(kind, id) { return kind === "L" ? D.listening.find(t => t.id === id) : D.reading[S.module].find(t => t.id === id); }
@@ -96,7 +139,7 @@ function startTest(kind, id, practice) {
   S.current = { kind, id, module: S.module, practice: !!practice, ans: {}, part: 0, left: secs, total: secs, started: stamp(), heard: {} };
   save(); showRunner();
 }
-function curTest() { const c = S.current; return c.kind === "L" ? D.listening.find(t => t.id === c.id) : D.reading[c.module].find(t => t.id === c.id); }
+function curTest() { const c = S.current; if (c.vtype) return typeTest(c.kind, c.module, c.vtype); return c.kind === "L" ? D.listening.find(t => t.id === c.id) : D.reading[c.module].find(t => t.id === c.id); }
 function groupHTML(g, ans, reveal) {
   let h = `<div class="grp"><div class="instr">${g.instr}</div>`;
   if (g.options && g.options.some(([k, t]) => k !== t)) h += `<div class="optbox">${g.options.map(([k, t]) => `<div><b>${esc(k)}</b> ${t}</div>`).join("")}</div>`;
@@ -180,16 +223,17 @@ function finishTest() {
   const T = S.current, test = curTest(), its = allItems(test);
   const raw = its.reduce((s, it) => s + itemScore(it, T.ans[it.id]), 0), max = its.reduce((s, it) => s + itemMax(it), 0);
   const table = T.kind === "L" ? "L" : T.module;
-  const rec = { date: stamp(), kind: T.kind, module: T.module, id: T.id, title: test.title, practice: T.practice, ans: T.ans, raw, max, band: band(table, Math.round(raw * 40 / max)) };
+  const rec = { date: stamp(), kind: T.kind, module: T.module, id: T.id, vtype: T.vtype || null, title: test.title, practice: T.practice, ans: T.ans, raw, max, band: T.vtype ? null : band(table, Math.round(raw * 40 / max)) };
   S.history.unshift(rec); S.current = null; save(); reviewAttempt(0);
 }
 function quitTest() { if (confirm("Quit this test? Your answers in this test will be lost.")) { stopAudio(); clearInterval(TIMER); S.current = null; save(); home(); } }
 function reviewAttempt(h) {
   const r = S.history[h];
-  S.current = { kind: r.kind, id: r.id, module: r.module, practice: true, ans: r.ans, part: 0, left: 0, total: 0, heard: {}, reviewOnly: true, rec: h };
+  S.current = { kind: r.kind, id: r.id, vtype: r.vtype || null, module: r.module, practice: true, ans: r.ans, part: 0, left: 0, total: 0, heard: {}, reviewOnly: true, rec: h };
   showRunner(true); scrollTo(0, 0);
 }
 function scoreBox(r) {
+  if (r.vtype) return `<div class="scorebox"><h2>${r.raw} / ${r.max} correct (${Math.round(100 * r.raw / r.max)}%)</h2><p class="note">Question-type practice: ${esc(r.vtype)}. No band is given, because these questions come from several tests. Review each answer below.</p></div>`;
   return `<div class="scorebox"><h2>${r.raw} / ${r.max} correct · Band ≈ <span class="bandv">${r.band}</span></h2><p class="note">Band is an estimate from the published typical conversion table for ${r.kind === "L" ? "Listening" : MOD[r.module] + " Reading"}. Real tests are equated, so the exact band can differ by about half a band. Review each answer below; use the tabs at the bottom to change part.</p></div>`;
 }
 
@@ -301,13 +345,13 @@ function home() {
   stopAudio(); clearInterval(TIMER); clearInterval(WT); clearInterval(ST);
   if (S.current && S.current.reviewOnly) S.current = null;
   const hist = kind => S.history.filter(h => h.kind === kind && (kind === "L" || h.module === S.module));
-  const best = (kind, id) => { const hs = S.history.filter(h => h.kind === kind && h.id === id && (kind === "L" || h.module === S.module)); return hs.length ? Math.max(...hs.map(h => h.band)) : null; };
+  const best = (kind, id) => { const hs = S.history.filter(h => h.kind === kind && h.id === id && (kind === "L" || h.module === S.module)); const bs = hs.map(h => h.band).filter(b => b != null); return bs.length ? Math.max(...bs) : null; };
   const testRow = (kind, t) => { const b = best(kind, t.id); return `<div class="trow"><span><b>${esc(t.title)}</b>${b != null ? ` <span class="tag ok">best band ${b}</span>` : ""}</span>
      <span><button class="btn" onclick="startTest('${kind}','${t.id}',false)">Timed test</button><button class="btn alt" onclick="startTest('${kind}','${t.id}',true)">Practice</button></span></div>`; };
   const resume = S.current && !S.current.reviewOnly ? `<div class="card" style="border-color:#C98A1B;background:#FFFBEA"><b>Test in progress:</b> ${S.current.kind === "L" ? "Listening" : "Reading"} ${esc((curTest() || {}).title || "")}, started ${S.current.started}.
      <button class="btn" onclick="showRunner()">Resume</button> <button class="btn alt" onclick="quitTest()">Discard</button></div>` : "";
   const histRows = S.history.length ? `<table class="hist"><tr><th>Date</th><th>Section</th><th>Test</th><th>Score</th><th>Band</th><th></th></tr>` + S.history.map((h, k) =>
-     `<tr><td>${h.date}</td><td>${h.kind === "L" ? "Listening" : "Reading (" + MOD[h.module] + ")"}${h.practice ? " · practice" : ""}</td><td>${esc(h.title)}</td><td>${h.raw}/${h.max}</td><td><b>${h.band}</b></td><td><button class="btn alt" onclick="reviewAttempt(${k})">Review</button></td></tr>`).join("") + `</table>` : `<p class="note">No tests yet.</p>`;
+     `<tr><td>${h.date}</td><td>${h.kind === "L" ? "Listening" : "Reading (" + MOD[h.module] + ")"}${h.practice ? " · practice" : ""}</td><td>${esc(h.title)}</td><td>${h.raw}/${h.max}</td><td><b>${h.band == null ? "-" : h.band}</b></td><td><button class="btn alt" onclick="reviewAttempt(${k})">Review</button></td></tr>`).join("") + `</table>` : `<p class="note">No tests yet.</p>`;
   $("#app").innerHTML = `<div class="topbar"><div class="brand">IELTS Practice</div><div class="tbtns"><button class="tb ghost" onclick="checkUpdate(true)">Check for updates</button><button class="tb ghost" onclick="exportData()">Save backup</button><label class="tb ghost" style="cursor:pointer">Load backup<input type="file" accept=".json" class="hidden" onchange="importData(this)"></label></div></div>
    <div class="home"><h1>IELTS Practice</h1><div id="updBox"></div>
    <p class="note">Four full practice tests in the current IELTS format. Listening and Speaking are the same for both modules; Reading and Writing Task 1 change with the module. Every question has an answer, an explanation and a বাংলা অর্থ. Audio uses your computer's built-in English voices. Progress is saved in this browser.</p>
@@ -320,6 +364,8 @@ function home() {
        ${writingList().map(w => `<div class="trow"><span><b>${esc(w.title)}</b>${S.writing[w.id] && S.writing[w.id].text.trim() ? ' <span class="tag ok">draft</span>' : ""}</span><span><button class="btn alt" onclick="openWriting('${w.id}')">Open</button></span></div>`).join("")}</div>
      <div class="card"><h2>🗣️ Speaking</h2><div class="stat">3 parts · 11 to 14 min · record yourself</div>${D.speaking.map(s => `<div class="trow"><span><b>${esc(s.title)}</b></span><span><button class="btn alt" onclick="openSpeaking('${s.id}',1)">Open</button></span></div>`).join("")}</div>
    </div>
+   <h3>Practice by question type</h3><p class="note">All questions of one type, from every test, in one place. Untimed, with answers and explanations after you submit.</p>
+   <div class="cards">${[["L", "🎧 Listening"], ["R", "📖 Reading (" + MOD[S.module] + ")"]].map(([k, name]) => `<div class="card"><h2>${name}</h2>${typeList(k, S.module).map(([ty, n]) => `<button class="topicbtn" onclick="startType('${k}','${ty.replace(/'/g, "\\'")}')"><span><b>${esc(ty)}</b></span><span class="small">${n} questions</span></button>`).join("")}</div>`).join("")}</div>
    <h3>History</h3>${histRows}
    <p class="note" style="margin-top:24px">Tip: use <b>Save backup</b> now and then. Progress lives in this browser only. <button class="linkbtn" onclick="if(confirm('Delete ALL saved progress?')&&confirm('Are you sure?')){S=blank();save();home()}">Reset all progress</button></p>
    ${coffeeFooter()}</div>`;
@@ -362,7 +408,7 @@ function copyCoffee(b) {
 document.addEventListener("keydown", e => { if (e.key === "Escape") closeCoffee(); });
 
 /* ---------- update checker ---------- */
-const APP_VERSION = "2026.11.29.2";
+const APP_VERSION = "2026.11.29.3";
 const REPO = "ielts";
 const ONLINE_URL = "https://debapriyoguha.github.io/ielts/practice/";
 const ZIP_URL = "https://github.com/DebaPriyoGuha/ielts/releases/latest/download/ielts-practice.zip";
