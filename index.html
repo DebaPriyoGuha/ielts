@@ -121,12 +121,26 @@ footer a { color: var(--yellow); }
 h3.sub { margin: 30px 0 8px; font-size: 21px; }
 .faq h3 { margin: 26px 0 10px; font-size: 18px; color: var(--green); }
 @media (max-width: 860px) { .choose { grid-template-columns: 1fr; } .tbl { font-size: 14px; } }
+
+.calc2 { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; margin: 10px 0 26px; }
+.tool { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; }
+.tool h4 { margin: 0 0 10px; font-family: "Space Grotesk"; font-size: 18px; }
+.tool label { font-size: 14px; color: var(--muted); margin-right: 6px; }
+.tool input, .tool select { font: inherit; padding: 6px 8px; border: 1.5px solid var(--line); border-radius: 8px; width: 80px; margin: 4px 8px 4px 0; }
+.tool select { width: auto; }
+.tool .out { margin-top: 10px; font-size: 18px; font-weight: 700; color: var(--green); }
+.tbl.tight td, .tbl.tight th { padding: 6px 10px; }
+.cols3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.timeline { border-left: 4px solid var(--yellow); padding-left: 18px; margin: 10px 0 26px; }
+.timeline div { margin: 0 0 12px; }
+.timeline b { color: var(--green); }
+@media (max-width: 860px) { .calc2, .cols3 { grid-template-columns: 1fr; } }
 </style>
 </head>
 <body>
 <nav><div class="wrap">
   <a class="logo" href="#"><span class="mark">IE</span> IELTS Practice</a>
-  <div class="links"><a href="#app">App</a><a href="#features">Features</a><a href="#rules">Rules</a><a href="#how">How it works</a><a href="#faq">FAQ</a>
+  <div class="links"><a href="#app">App</a><a href="#features">Features</a><a href="#rules">Rules</a><a href="#scores">Scores</a><a href="#how">How it works</a><a href="#faq">FAQ</a>
     <a class="btn primary small coffee" href="#" onclick="openCoffee();return false;">☕ Buy me a coffee</a></div>
 </div></nav>
 
@@ -250,6 +264,67 @@ h3.sub { margin: 30px 0 8px; font-size: 21px; }
   <p class="sources"><b>Sources:</b> <a href="https://takeielts.britishcouncil.org/blog/british-council-vs-idp-ielts-5-key-facts-you-should-know">British Council: British Council vs IDP</a> · <a href="https://ielts.idp.com/bangladesh/about/which-test-do-i-take/ielts-for-ukvi-academic">IDP Bangladesh: IELTS for UKVI</a> · <a href="https://takeielts.britishcouncil.org/en-gb/what-is-ielts/how-it-works/test-types">British Council: test types</a> · <a href="https://ielts.org/take-a-test/booking-your-test/one-skill-retake">IELTS: One Skill Retake</a> · <a href="https://www.thedailystar.net/campus/education/news/british-council-ielts-launches-one-skill-retake-bangladesh-3428586">The Daily Star: One Skill Retake in Bangladesh</a> · <a href="https://ielts.idp.com/bangladesh/about/ielts-exam-fee">IDP Bangladesh: fees</a> · <a href="https://ielts.org/news-and-insights/how-secure-is-your-english-test">IELTS: test security</a> · <a href="https://www.hotcoursesabroad.com/study-abroad-info/applying-to-university/what-ielts-scores-do-you-need-for-top-universities/">Hotcourses: scores for top universities</a>. Checked November 2026.</p>
 </div></section>
 
+
+<section id="scores"><div class="wrap">
+  <div class="kicker">Scores and targets</div>
+  <h2>How IELTS is marked</h2>
+  <p class="lead">Know exactly how your band is made, so you can set a clear target for each skill.</p>
+  <h3 class="sub">What each band means</h3>
+  <table class="tbl tight">
+    <tr><th>Band</th><th>Level</th><th>In simple words</th></tr>
+    <tr><td><b>9</b></td><td>Expert</td><td>Full command of English: accurate, fluent and fully understood.</td></tr>
+    <tr><td><b>8</b></td><td>Very good</td><td>Very good command with only occasional small errors.</td></tr>
+    <tr><td><b>7</b></td><td>Good</td><td>Good command; some mistakes, but handles complex language well.</td></tr>
+    <tr><td><b>6</b></td><td>Competent</td><td>Effective command in familiar situations, with some errors and misunderstandings.</td></tr>
+    <tr><td><b>5</b></td><td>Modest</td><td>Partial command; gets the overall meaning but makes many mistakes.</td></tr>
+    <tr><td><b>4</b></td><td>Limited</td><td>Basic competence only in familiar situations; frequent problems.</td></tr>
+    <tr><td><b>3 to 1</b></td><td>Extremely limited to non-user</td><td>Very little or no useful English. Band 0 means the test was not attempted.</td></tr>
+  </table>
+  <h3 class="sub">Listening and Reading: correct answers to band</h3>
+  <p>One mark per question, 40 marks each. The tables below are the typical conversions published for IELTS; the exact cut-offs can move slightly between test versions so that every version is equally fair. Notice that <b>General Training Reading needs more correct answers</b> than Academic Reading for the same band, because its texts are easier.</p>
+  <div class="cols3"><div><table class="tbl tight"><tr><th>Listening<br><span style="font-weight:400">correct /40</span></th><th>Band</th></tr><tr><td>39–40</td><td><b>9</b></td></tr><tr><td>37–38</td><td><b>8.5</b></td></tr><tr><td>35–36</td><td><b>8</b></td></tr><tr><td>32–34</td><td><b>7.5</b></td></tr><tr><td>30–31</td><td><b>7</b></td></tr><tr><td>26–29</td><td><b>6.5</b></td></tr><tr><td>23–25</td><td><b>6</b></td></tr><tr><td>18–22</td><td><b>5.5</b></td></tr><tr><td>16–17</td><td><b>5</b></td></tr><tr><td>13–15</td><td><b>4.5</b></td></tr><tr><td>10–12</td><td><b>4</b></td></tr></table></div><div><table class="tbl tight"><tr><th>Academic Reading<br><span style="font-weight:400">correct /40</span></th><th>Band</th></tr><tr><td>39–40</td><td><b>9</b></td></tr><tr><td>37–38</td><td><b>8.5</b></td></tr><tr><td>35–36</td><td><b>8</b></td></tr><tr><td>33–34</td><td><b>7.5</b></td></tr><tr><td>30–32</td><td><b>7</b></td></tr><tr><td>27–29</td><td><b>6.5</b></td></tr><tr><td>23–26</td><td><b>6</b></td></tr><tr><td>19–22</td><td><b>5.5</b></td></tr><tr><td>15–18</td><td><b>5</b></td></tr><tr><td>13–14</td><td><b>4.5</b></td></tr><tr><td>10–12</td><td><b>4</b></td></tr></table></div><div><table class="tbl tight"><tr><th>General Training Reading<br><span style="font-weight:400">correct /40</span></th><th>Band</th></tr><tr><td>40</td><td><b>9</b></td></tr><tr><td>39</td><td><b>8.5</b></td></tr><tr><td>37–38</td><td><b>8</b></td></tr><tr><td>36</td><td><b>7.5</b></td></tr><tr><td>34–35</td><td><b>7</b></td></tr><tr><td>32–33</td><td><b>6.5</b></td></tr><tr><td>30–31</td><td><b>6</b></td></tr><tr><td>27–29</td><td><b>5.5</b></td></tr><tr><td>23–26</td><td><b>5</b></td></tr><tr><td>19–22</td><td><b>4.5</b></td></tr><tr><td>15–18</td><td><b>4</b></td></tr></table></div></div>
+  <h3 class="sub">Writing and Speaking: the four criteria</h3>
+  <p>Trained examiners mark Writing and Speaking with public band descriptors. Each criterion counts <b>equally (25%)</b>. In Writing, <b>Task 2 counts twice as much as Task 1</b>.</p>
+  <table class="tbl tight">
+    <tr><th>Writing</th><th>What the examiner checks</th></tr>
+    <tr><td>Task Achievement (Task 1) / Task Response (Task 2)</td><td>Did you answer every part of the task, with a clear overview (Task 1) or a clear position (Task 2), and enough support?</td></tr>
+    <tr><td>Coherence and Cohesion</td><td>Logical order, clear paragraphs, natural linking words.</td></tr>
+    <tr><td>Lexical Resource</td><td>Range and accuracy of vocabulary, collocations, spelling.</td></tr>
+    <tr><td>Grammatical Range and Accuracy</td><td>Variety of sentence structures and how many sentences are error-free.</td></tr>
+    <tr><th>Speaking</th><th>What the examiner checks</th></tr>
+    <tr><td>Fluency and Coherence</td><td>Speaking at length without long pauses, with ideas that connect.</td></tr>
+    <tr><td>Lexical Resource</td><td>Range of words, idiomatic language, ability to paraphrase.</td></tr>
+    <tr><td>Grammatical Range and Accuracy</td><td>Complex sentences used correctly.</td></tr>
+    <tr><td>Pronunciation</td><td>Easy to understand: sounds, word stress, intonation. Accent itself is not penalized.</td></tr>
+  </table>
+  <h3 class="sub">Set your target</h3>
+  <div class="calc2">
+    <div class="tool"><h4>Overall band calculator</h4>
+      <label>Listening</label><input id="bL" type="number" step="0.5" min="0" max="9" value="7"><label>Reading</label><input id="bR" type="number" step="0.5" min="0" max="9" value="7"><br>
+      <label>Writing</label><input id="bW" type="number" step="0.5" min="0" max="9" value="6.5"><label>Speaking</label><input id="bS" type="number" step="0.5" min="0" max="9" value="6.5">
+      <div class="out" id="bOut"></div></div>
+    <div class="tool"><h4>Correct answers to band</h4>
+      <label>Section</label><select id="rT"><option value="L">Listening</option><option value="ac">Academic Reading</option><option value="gt">General Training Reading</option></select>
+      <label>Correct</label><input id="rN" type="number" min="0" max="40" value="30">
+      <div class="out" id="rOut"></div></div>
+  </div>
+  <div class="callout"><b>Example target:</b> a university asks for <b>7.0 overall, no band below 6.5</b>. Aim for about <b>30/40 in Listening</b> and <b>30/40 in Academic Reading</b> (about 34/40 in General Training Reading), and make sure Writing and Speaking are at least 6.5. Writing is often the lowest band for test takers, so practice it the most.</div>
+</div></section>
+
+<section id="history"><div class="wrap">
+  <div class="kicker">History and importance</div>
+  <h2>Why IELTS matters</h2>
+  <div class="timeline">
+    <div><b>1980</b> · The British Council and the University of Cambridge launch ELTS, the English Language Testing Service.</div>
+    <div><b>1989</b> · IDP (Australia) joins, and the test is relaunched worldwide as IELTS, with Academic and General Training modules.</div>
+    <div><b>2017 onward</b> · IELTS on computer is introduced; results arrive in days instead of about two weeks.</div>
+    <div><b>2023 onward</b> · One Skill Retake is introduced in many countries, including Bangladesh.</div>
+    <div><b>2026</b> · Most centers, including in Bangladesh, deliver IELTS mainly on computer.</div>
+  </div>
+  <p>IELTS is one of the most widely used English tests in the world. It is accepted by universities in the UK, Australia, Canada, New Zealand, Ireland, the USA and many other countries, by immigration authorities (for example in Canada, Australia and the UK) and by professional bodies in fields such as medicine and nursing. For many Bangladeshi students it is the single test that unlocks both admission and the student visa.</p>
+  <p class="sources"><b>Sources:</b> <a href="https://ielts.org/about-ielts">IELTS: about IELTS</a> · <a href="https://ielts.org/cdn/ielts-downloadable-assets/ielts-guidance-and-support/ielts-guides/ielts-writing-band-descriptors.pdf">IELTS: Writing band descriptors (PDF)</a> · <a href="https://takeielts.britishcouncil.org/sites/default/files/IELTS_task_2_Writing_band_descriptors">British Council: Task 2 descriptors</a> · <a href="https://manhattanreview.com/ielts-history">History of IELTS</a> · <a href="https://en.wikipedia.org/wiki/IELTS">Wikipedia: IELTS</a>.</p>
+</div></section>
+
 <section id="features"><div class="wrap">
   <div class="kicker">Features</div>
   <h2>Built for real progress</h2>
@@ -339,6 +414,24 @@ function copyCoffee(b) {
     try { document.execCommand("copy"); done(); } catch (e) { alert("Copy this email: " + to); } t.remove(); };
   try { if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(to).then(done, fallback); else fallback(); } catch (e) { fallback(); }
 }
+</script>
+
+<script>
+(function () {
+  const T = { L: [[39,9],[37,8.5],[35,8],[32,7.5],[30,7],[26,6.5],[23,6],[18,5.5],[16,5],[13,4.5],[10,4],[8,3.5],[6,3],[4,2.5],[0,0]],
+              ac: [[39,9],[37,8.5],[35,8],[33,7.5],[30,7],[27,6.5],[23,6],[19,5.5],[15,5],[13,4.5],[10,4],[8,3.5],[6,3],[4,2.5],[0,0]],
+              gt: [[40,9],[39,8.5],[37,8],[36,7.5],[34,7],[32,6.5],[30,6],[27,5.5],[23,5],[19,4.5],[15,4],[12,3.5],[9,3],[6,2.5],[0,0]] };
+  const $ = id => document.getElementById(id);
+  function overall() {
+    const v = ["bL","bR","bW","bS"].map(i => Math.min(9, Math.max(0, parseFloat($(i).value) || 0)));
+    const avg = v.reduce((a, b) => a + b, 0) / 4, f = avg - Math.floor(avg);
+    const r = f < 0.25 ? Math.floor(avg) : f < 0.75 ? Math.floor(avg) + 0.5 : Math.floor(avg) + 1;
+    $("bOut").textContent = "Average " + avg.toFixed(2) + " → Overall band " + r;
+  }
+  function raw() { const n = Math.min(40, Math.max(0, parseInt($("rN").value) || 0)); const b = T[$("rT").value].find(([m]) => n >= m)[1]; $("rOut").textContent = n + "/40 → about band " + b; }
+  ["bL","bR","bW","bS"].forEach(i => $(i).addEventListener("input", overall)); ["rT","rN"].forEach(i => $(i).addEventListener("input", raw));
+  overall(); raw();
+})();
 </script>
 </body>
 </html>
