@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IELTS Practice: Free Academic and General Training App</title>
+<meta name="description" content="Free, offline IELTS practice app: 4 full tests of Listening, Reading (Academic and General Training), Writing and Speaking, with explanations and Bangla meanings.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root { --ink: #0E3B2C; --green: #1F7A4D; --green-2: #2E9A63; --yellow: #F6C945; --yellow-2: #EDB92A; --paper: #F3F6EA; --card: #FFFFFF; --line: #D7E2CF; --muted: #4B6157; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+html, body { overflow-x: hidden; }
+body { margin: 0; font-family: Inter, "Segoe UI", Arial, sans-serif; color: var(--ink); background: var(--paper); line-height: 1.6; }
+h1, h2, h3 { font-family: "Space Grotesk", Inter, sans-serif; line-height: 1.2; margin: 0 0 12px; }
+a { color: var(--green); }
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+/* nav */
+nav { position: sticky; top: 0; z-index: 20; background: rgba(14,59,44,.97); color: #fff; }
+nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+.logo { display: flex; align-items: center; gap: 10px; font-family: "Space Grotesk"; font-weight: 700; font-size: 20px; color: #fff; text-decoration: none; }
+.logo .mark { width: 34px; height: 34px; border-radius: 9px; background: var(--yellow); color: var(--ink); display: grid; place-items: center; font-size: 15px; font-weight: 700; }
+.links { display: flex; gap: 22px; align-items: center; }
+.links a { color: #DDEBDF; text-decoration: none; font-weight: 500; font-size: 15px; }
+.links a:hover { color: #fff; }
+/* buttons */
+.btn { display: inline-flex; align-items: center; gap: 8px; border-radius: 10px; padding: 12px 20px; font-weight: 600; font-size: 15px; text-decoration: none; border: 2px solid transparent; cursor: pointer; font-family: inherit; transition: transform .1s, background .15s; }
+.btn:hover { transform: translateY(-1px); }
+.btn.primary { background: var(--yellow); color: var(--ink); }
+.btn.primary:hover { background: var(--yellow-2); }
+.btn.green { background: var(--green); color: #fff; }
+.btn.green:hover { background: var(--green-2); }
+.btn.ghost { border-color: var(--green); color: var(--green); background: transparent; }
+.btn.ghost:hover { background: #E8F1E2; }
+.btn.light { border-color: rgba(255,255,255,.5); color: #fff; background: transparent; }
+.btn.small { padding: 8px 14px; font-size: 14px; }
+/* hero */
+.hero { background: radial-gradient(1200px 400px at 85% -10%, rgba(246,201,69,.35), transparent 60%), linear-gradient(160deg, #0E3B2C 0%, #155C40 70%, #1F7A4D 100%); color: #fff; padding: 84px 0 96px; }
+.hero .tag { display: inline-block; background: rgba(246,201,69,.18); color: var(--yellow); border: 1px solid rgba(246,201,69,.5); padding: 4px 12px; border-radius: 99px; font-size: 13px; font-weight: 600; margin-bottom: 18px; }
+.hero h1 { font-size: clamp(34px, 5vw, 56px); max-width: 760px; }
+.hero h1 span { color: var(--yellow); }
+.hero p { font-size: 19px; max-width: 640px; color: #D9EADF; margin: 0 0 30px; }
+.hero .cta { display: flex; gap: 12px; flex-wrap: wrap; }
+/* stats */
+.stats { margin-top: -44px; }
+.stats .grid { display: grid; grid-template-columns: repeat(4, 1fr); background: var(--card); border-radius: 16px; box-shadow: 0 10px 30px rgba(14,59,44,.12); overflow: hidden; }
+.stat { padding: 22px; text-align: center; border-right: 1px solid var(--line); }
+.stat:last-child { border-right: none; }
+.stat b { display: block; font-family: "Space Grotesk"; font-size: 32px; color: var(--green); }
+.stat span { color: var(--muted); font-size: 14px; }
+/* sections */
+section { padding: 80px 0 20px; }
+.kicker { color: var(--green); font-weight: 700; font-size: 13px; letter-spacing: 1.2px; text-transform: uppercase; }
+.lead { color: var(--muted); max-width: 680px; margin: 0 0 34px; font-size: 17px; }
+.apps { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+.app { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 28px; display: flex; flex-direction: column; position: relative; overflow: hidden; }
+.app::before { content: ""; position: absolute; left: 0; top: 0; right: 0; height: 6px; background: linear-gradient(90deg, var(--green), var(--yellow)); }
+.app .icon { width: 52px; height: 52px; border-radius: 14px; background: #E8F1E2; display: grid; place-items: center; font-size: 26px; margin-bottom: 14px; }
+.app h3 { font-size: 26px; }
+.app ul { padding: 0; margin: 6px 0 22px; list-style: none; }
+.app li { padding: 6px 0 6px 28px; position: relative; color: #23463A; }
+.app li::before { content: "✓"; position: absolute; left: 0; top: 6px; width: 20px; height: 20px; border-radius: 50%; background: var(--yellow); color: var(--ink); font-size: 12px; font-weight: 700; display: grid; place-items: center; }
+.app .actions { margin-top: auto; display: flex; gap: 10px; flex-wrap: wrap; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 8px; }
+.chip { background: var(--paper); border: 1px solid var(--line); border-radius: 99px; padding: 2px 10px; font-size: 12.5px; color: var(--muted); }
+.features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.feat { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 22px; }
+.feat .e { font-size: 24px; }
+.feat h3 { font-size: 18px; margin: 8px 0 6px; }
+.feat p { margin: 0; color: var(--muted); font-size: 15px; }
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; counter-reset: s; }
+.step { background: var(--ink); color: #fff; border-radius: 14px; padding: 24px; position: relative; }
+.step::before { counter-increment: s; content: counter(s); position: absolute; top: -14px; left: 20px; width: 32px; height: 32px; border-radius: 50%; background: var(--yellow); color: var(--ink); font-weight: 700; display: grid; place-items: center; }
+.step h3 { font-size: 18px; margin-top: 8px; }
+.step p { margin: 0; color: #CFE2D6; font-size: 15px; }
+.faq details { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px 20px; margin-bottom: 10px; }
+.faq summary { cursor: pointer; font-weight: 600; }
+.faq p { margin: 10px 0 0; color: var(--muted); }
+.support { background: linear-gradient(135deg, var(--yellow), #FBE08A); border-radius: 20px; padding: 40px; display: flex; align-items: center; justify-content: space-between; gap: 24px; flex-wrap: wrap; margin-top: 70px; }
+.support h2 { font-size: 28px; }
+.support p { margin: 0; color: #3D4A1C; }
+footer { margin-top: 70px; background: var(--ink); color: #BFD6C8; padding: 36px 0; font-size: 14px; }
+footer .wrap { display: flex; justify-content: space-between; gap: 20px; flex-wrap: wrap; }
+footer a { color: var(--yellow); }
+/* modal */
+.modal-bg { position: fixed; inset: 0; background: rgba(8,30,22,.6); display: none; align-items: center; justify-content: center; z-index: 100; padding: 16px; }
+.modal-bg.open { display: flex; }
+.modal { background: #fff; border-radius: 16px; max-width: 440px; max-height: 92vh; overflow-y: auto; width: 100%; padding: 26px; position: relative; box-shadow: 0 16px 40px rgba(0,0,0,.3); }
+.modal-x { position: absolute; top: 10px; right: 12px; border: none; background: none; font-size: 20px; color: #555; cursor: pointer; }
+.modal ol { padding-left: 20px; line-height: 2; }
+.copyrow { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.copyrow code { background: var(--paper); border: 1px solid var(--line); border-radius: 6px; padding: 5px 9px; font-size: 15px; }
+@media (max-width: 860px) {
+  .apps, .features, .steps { grid-template-columns: 1fr; }
+  .stats .grid { grid-template-columns: 1fr 1fr; }
+  .stat:nth-child(2) { border-right: none; }
+  .stat:nth-child(-n+2) { border-bottom: 1px solid var(--line); }
+  .links a:not(.coffee) { display: none; }
+  .support { padding: 28px; }
+}
+.modal h3 { font-size: 17px; margin: 14px 0 4px; color: var(--green); }
+.qrimg { display: block; width: 300px; max-width: 85%; margin: 8px auto 4px; border-radius: 10px; border: 1px solid var(--line); }
+.verify { background: #FFFBEA; border: 1px solid #F6C945; border-radius: 8px; padding: 6px 10px; font-size: 14px; color: #3D4A1C; }
+</style>
+</head>
+<body>
+<nav><div class="wrap">
+  <a class="logo" href="#"><span class="mark">IE</span> IELTS Practice</a>
+  <div class="links"><a href="#app">App</a><a href="#features">Features</a><a href="#how">How it works</a><a href="#faq">FAQ</a>
+    <a class="btn primary small coffee" href="#" onclick="openCoffee();return false;">☕ Buy me a coffee</a></div>
+</div></nav>
+
+<header class="hero"><div class="wrap">
+  <span class="tag">Free · Offline · Academic and General Training</span>
+  <h1>Practice IELTS with <span>four full tests</span> and clear explanations.</h1>
+  <p>Listening, Reading, Writing and Speaking in the current IELTS format. Every answer is explained in easy English, with a Bangla meaning.</p>
+  <div class="cta"><a class="btn primary" href="https://debapriyoguha.github.io/ielts-practice/" target="_blank" rel="noopener">Open the app</a><a class="btn light" href="https://github.com/DebaPriyoGuha/ielts-practice/archive/refs/heads/main.zip">⬇ Download ZIP</a></div>
+</div></header>
+
+<div class="stats"><div class="wrap"><div class="grid">
+  <div class="stat"><b>160</b><span>Listening questions</span></div>
+  <div class="stat"><b>320</b><span>Reading questions (both modules)</span></div>
+  <div class="stat"><b>12</b><span>Writing tasks with model answers</span></div>
+  <div class="stat"><b>4</b><span>Speaking sets with recording</span></div>
+</div></div></div>
+
+<section id="app"><div class="wrap">
+  <div class="kicker">The app</div>
+  <h2>Everything for all four skills</h2>
+  <p class="lead">Choose your module once. Listening and Speaking are shared; Reading and Writing Task 1 follow your module.</p>
+  <div class="apps">
+    <article class="app">
+      <div class="icon">🎧</div><h3>Listening and Reading</h3>
+      <div class="chips"><span class="chip">4 Listening tests</span><span class="chip">4 Academic Reading</span><span class="chip">4 General Reading</span></div>
+      <ul>
+        <li>40 questions per test, official timing (about 30 and 60 minutes)</li>
+        <li>Form, note and summary completion, multiple choice, matching, headings, True/False/Not Given</li>
+        <li>Listening audio played once in test mode, replay in practice mode</li>
+        <li>Approximate band score from the published conversion tables</li>
+        <li>Full review with explanation, Bangla meaning and audio script</li>
+      </ul>
+    </article>
+    <article class="app">
+      <div class="icon">✍️</div><h3>Writing and Speaking</h3>
+      <div class="chips"><span class="chip">12 Writing tasks</span><span class="chip">4 Speaking sets</span><span class="chip">Timers</span></div>
+      <ul>
+        <li>Academic Task 1 with line, bar, pie and process diagrams</li>
+        <li>General Training letters: formal, semi-formal and informal</li>
+        <li>Task 2 essays: opinion, discussion, problem-solution, advantages</li>
+        <li>Model answers, scoring tips and live word count</li>
+        <li>Speaking Parts 1 to 3 with cue cards, timers and voice recording</li>
+      </ul>
+    </article>
+  </div>
+  <p style="margin-top:22px"><a class="btn green" href="https://debapriyoguha.github.io/ielts-practice/" target="_blank" rel="noopener">Open online</a>
+  <a class="btn primary" href="https://github.com/DebaPriyoGuha/ielts-practice/archive/refs/heads/main.zip">⬇ Download ZIP</a>
+  <a class="btn ghost" href="https://github.com/DebaPriyoGuha/ielts-practice" target="_blank" rel="noopener">GitHub</a></p>
+</div></section>
+
+<section id="features"><div class="wrap">
+  <div class="kicker">Features</div>
+  <h2>Built for real progress</h2>
+  <p class="lead">Practice in the format you will see on test day, then learn from every mistake.</p>
+  <div class="features">
+    <div class="feat"><div class="e">⏱️</div><h3>Real test format</h3><p>Official question types, section sizes and timing for every skill.</p></div>
+    <div class="feat"><div class="e">🎯</div><h3>Band estimate</h3><p>See your approximate Listening and Reading band after each test.</p></div>
+    <div class="feat"><div class="e">🧾</div><h3>Clear explanations</h3><p>Each answer shows exactly where it comes from in the text or script.</p></div>
+    <div class="feat"><div class="e">অ</div><h3>Bangla meaning</h3><p>Every question explained in Bangla as well as easy English.</p></div>
+    <div class="feat"><div class="e">🎙️</div><h3>Record yourself</h3><p>Record Speaking answers and listen back. Nothing leaves your device.</p></div>
+    <div class="feat"><div class="e">💾</div><h3>Auto-save</h3><p>Answers and essays save in your browser. Export a backup any time.</p></div>
+  </div>
+</div></section>
+
+<section id="how"><div class="wrap">
+  <div class="kicker">How it works</div>
+  <h2>Start in a minute</h2>
+  <p class="lead">No installation, no account, no payment.</p>
+  <div class="steps">
+    <div class="step"><h3>Open or download</h3><p>Click "Open online", or download the ZIP and unzip it.</p></div>
+    <div class="step"><h3>Choose your module</h3><p>Academic or General Training, then pick a skill and a test.</p></div>
+    <div class="step"><h3>Practice and review</h3><p>Take timed tests, check your band, and study each explanation.</p></div>
+  </div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <div class="kicker">FAQ</div>
+  <h2>Questions</h2>
+  <div class="faq">
+    <details><summary>Is it really free?</summary><p>Yes. The app is free and open source under the MIT license.</p></details>
+    <details><summary>How does the Listening audio work?</summary><p>The app reads each script aloud with your computer's built-in English voices, so it works offline. It sounds less natural than real recordings, so also practice with official materials.</p></details>
+    <details><summary>Is my voice recording uploaded?</summary><p>No. Recordings stay in your browser on your device. You can download them as a file if you want to keep them.</p></details>
+    <details><summary>Are these official IELTS tests?</summary><p>No. All texts and questions are original practice material written in the IELTS style. Band scores are estimates.</p></details>
+    <details><summary>Which browser should I use?</summary><p>Chrome or Edge on Windows, macOS or Linux, for the best audio and recording support.</p></details>
+  </div>
+  <div class="support">
+    <div><h2>☕ Enjoying the app?</h2><p>A small coffee helps keep it free and growing.</p></div>
+    <button class="btn green" onclick="openCoffee()">Buy me a coffee</button>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <div>Free practice apps · <a href="https://github.com/DebaPriyoGuha/ielts-practice">IELTS Practice</a> · <a href="https://debapriyoguha.github.io/gre/">GRE Practice</a></div>
+  <div>Not affiliated with the British Council, IDP or Cambridge University Press &amp; Assessment.</div>
+</div></footer>
+
+<div class="modal-bg" id="coffeeModal" onclick="if(event.target===this)closeCoffee()">
+  <div class="modal" role="dialog" aria-label="Buy me a coffee">
+    <button class="modal-x" onclick="closeCoffee()" title="Close">✕</button>
+    <h2>☕ Buy me a coffee</h2>
+    <p>If this app helped your preparation, you can send any amount in one of two ways.</p>
+    <h3 class="opt1">From anywhere: Airtm</h3>
+    <ol>
+      <li>Open Airtm Send: <a class="btn green small" href="https://app.airtm.com/send-or-request/send" target="_blank" rel="noopener">Open Airtm ↗</a></li>
+      <li>Send to this email:<div class="copyrow"><code id="coffeeTo">debapriyoguha@gmail.com</code><button class="btn ghost small" onclick="copyCoffee(this)">Copy</button></div></li>
+      <li>Choose any amount and confirm.</li>
+    </ol>
+    <h3 class="opt2">From Bangladesh: Bangla QR</h3><p class="small">Scan with bKash or any bank app, then choose Send Money.</p><img class="qrimg" src="assets/bangla-qr.png" alt="Bangla QR code for bKash Send Money"><p class="small verify">To check: after scanning, bKash shows the receiver as <b>D*** P**** G***</b> (<b>018******459</b>). Please make sure these match before you send.</p>
+    <p style="color:#4B6157;font-size:14px;margin:0">Thank you for your support!</p>
+  </div>
+</div>
+
+<script>
+function openCoffee() { document.getElementById("coffeeModal").classList.add("open"); }
+function closeCoffee() { document.getElementById("coffeeModal").classList.remove("open"); }
+document.addEventListener("keydown", e => { if (e.key === "Escape") closeCoffee(); });
+function copyCoffee(b) {
+  const to = document.getElementById("coffeeTo").textContent;
+  const done = () => { b.textContent = "Copied ✓"; setTimeout(() => (b.textContent = "Copy"), 1500); };
+  const fallback = () => { const t = document.createElement("textarea"); t.value = to; document.body.appendChild(t); t.select();
+    try { document.execCommand("copy"); done(); } catch (e) { alert("Copy this email: " + to); } t.remove(); };
+  try { if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(to).then(done, fallback); else fallback(); } catch (e) { fallback(); }
+}
+</script>
+</body>
+</html>
