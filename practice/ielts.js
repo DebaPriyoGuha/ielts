@@ -396,7 +396,7 @@ function openCoffee() {
     <h2>☕ Buy me a coffee</h2><p>If this app helped your preparation, you can send any amount in one of two ways.</p><h3 class="opt1">From anywhere: Airtm</h3>
     <ol><li>Open Airtm Send: <a class="btn" href="${SUPPORT.url}" target="_blank" rel="noopener">Open Airtm ↗</a></li>
     <li>Send to this email:<div class="copyrow"><code>${SUPPORT.to}</code> <button class="btn alt" onclick="copyCoffee(this)">Copy</button></div></li>
-    <li>Choose any amount and confirm.</li></ol><h3 class="opt2">From Bangladesh: Bangla QR</h3><p class="small">Scan with bKash or any bank app, then choose Send Money.</p><img class="qrimg" src="assets/bangla-qr.png" alt="Bangla QR code for bKash Send Money"><p class="small verify">To check: after scanning, bKash shows the receiver as <b>D*** P**** G***</b> (<b>018******459</b>). Please make sure these match before you send.</p><p class="small">Thank you for your support!</p></div>`;
+    <li>Choose any amount and confirm.</li></ol><h3 class="opt2">From Bangladesh: Bangla QR</h3><p class="small">Scan with bKash, any bank app, Nagad, Rocket or any other app that supports Bangla QR, then choose Send Money.</p><img class="qrimg" src="assets/bangla-qr.png" alt="Bangla QR code for bKash Send Money"><p class="small verify">To check: the receiver is <b>Deba Priyo Guha</b> (bKash <b>01820886459</b>). Please make sure these match before you send.</p><p class="small">Thank you for your support!</p></div>`;
   document.body.appendChild(m);
 }
 function closeCoffee() { const m = document.getElementById("coffeeModal"); if (m) m.remove(); }
@@ -408,7 +408,7 @@ function copyCoffee(b) {
 document.addEventListener("keydown", e => { if (e.key === "Escape") closeCoffee(); });
 
 /* ---------- update checker ---------- */
-const APP_VERSION = "2026.12.20.1";
+const APP_VERSION = "2026.12.20.2";
 const REPO = "ielts";
 const ONLINE_URL = "https://debapriyoguha.github.io/ielts/practice/";
 const ZIP_URL = "https://github.com/DebaPriyoGuha/ielts/releases/latest/download/ielts-practice.zip";
