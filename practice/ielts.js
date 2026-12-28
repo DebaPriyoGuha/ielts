@@ -407,7 +407,7 @@ function copyCoffee(b) {
 document.addEventListener("keydown", e => { if (e.key === "Escape") closeCoffee(); });
 
 /* ---------- update checker ---------- */
-const APP_VERSION = "2026.12.29.6";
+const APP_VERSION = "2026.12.29.7";
 const REPO = "ielts";
 const ONLINE_URL = "https://debapriyoguha.github.io/ielts/practice/";
 const ZIP_URL = "https://github.com/DebaPriyoGuha/ielts/releases/latest/download/ielts-practice.zip";

@@ -8456,6 +8456,905 @@ window.IELTS = {
 ]
 }
 ]
+},
+{
+"id": "L10",
+"title": "Test 10",
+"parts": [
+{
+"title": "Part 1: Arranging a home repair",
+"context": "A woman phones a repair company about a problem with her washing machine.",
+"speakers": {
+"Agent": "m",
+"Mrs Okafor": "f"
+},
+"script": [
+[
+"Agent",
+"Good morning, FixIt Home Repairs. How can I help you?"
+],
+[
+"Mrs Okafor",
+"Hello. My washing machine has stopped working, and I'd like someone to come and look at it."
+],
+[
+"Agent",
+"Certainly. Can I have your name, please?"
+],
+[
+"Mrs Okafor",
+"Grace Okafor. O, K, A, F, O, R."
+],
+[
+"Agent",
+"Thank you. And what's the problem exactly?"
+],
+[
+"Mrs Okafor",
+"It fills with water, but the drum doesn't turn, and there's a burning smell."
+],
+[
+"Agent",
+"I see. Please don't use it until the engineer has checked it. How old is the machine?"
+],
+[
+"Mrs Okafor",
+"About six years. It's a Brightwash model."
+],
+[
+"Agent",
+"OK. Our call-out charge is forty-five pounds, which includes the first thirty minutes of work. After that, it's twenty pounds for every extra quarter of an hour, plus the cost of any parts."
+],
+[
+"Mrs Okafor",
+"That's fine. When could someone come?"
+],
+[
+"Agent",
+"The earliest is Thursday. We have a morning slot between eight and twelve or an afternoon slot between one and five."
+],
+[
+"Mrs Okafor",
+"The afternoon, please. I'm at work in the morning."
+],
+[
+"Agent",
+"Right. What's the address?"
+],
+[
+"Mrs Okafor",
+"Flat 3, 19 Kingfisher Road. The postcode is BR4 7TD."
+],
+[
+"Agent",
+"Is there parking nearby? Our engineers carry heavy tools."
+],
+[
+"Mrs Okafor",
+"There's a visitors' parking space behind the building. They'll need to tell the caretaker when they arrive."
+],
+[
+"Agent",
+"Noted. The engineer will call you about thirty minutes before arriving. Can I have your mobile number?"
+],
+[
+"Mrs Okafor",
+"It's 07831 662 450."
+],
+[
+"Agent",
+"Thank you. And finally, we offer a one-year guarantee on all repairs."
+]
+],
+"groups": [
+{
+"instr": "Questions 1 to 10. Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+"items": [
+{
+"kind": "gap",
+"q": "Name: Grace ___",
+"ans": [
+"Okafor"
+],
+"expl": "She spells it: O, K, A, F, O, R.",
+"bn": "নাম গ্রেস ওকাফোর।",
+"id": "L10_1",
+"n": 1
+},
+{
+"kind": "gap",
+"q": "Problem: the drum doesn't turn and there's a burning ___",
+"ans": [
+"smell"
+],
+"expl": "'There's a burning smell.'",
+"bn": "সমস্যা: ড্রাম ঘোরে না, পোড়া গন্ধ।",
+"id": "L10_2",
+"n": 2
+},
+{
+"kind": "gap",
+"q": "Age of machine: about ___ years",
+"ans": [
+"6",
+"six"
+],
+"expl": "'About six years.'",
+"bn": "যন্ত্রের বয়স প্রায় ছয় বছর।",
+"id": "L10_3",
+"n": 3
+},
+{
+"kind": "gap",
+"q": "Call-out charge: £___",
+"ans": [
+"45",
+"forty-five"
+],
+"expl": "'Our call-out charge is forty-five pounds.'",
+"bn": "কল-আউট চার্জ ৪৫ পাউন্ড।",
+"id": "L10_4",
+"n": 4
+},
+{
+"kind": "gap",
+"q": "Extra work: £20 per ___ of an hour",
+"ans": [
+"quarter"
+],
+"expl": "'Twenty pounds for every extra quarter of an hour.'",
+"bn": "অতিরিক্ত প্রতি পনেরো মিনিটে ২০ পাউন্ড।",
+"id": "L10_5",
+"n": 5
+},
+{
+"kind": "gap",
+"q": "Appointment day: ___",
+"ans": [
+"Thursday"
+],
+"expl": "'The earliest is Thursday.'",
+"bn": "অ্যাপয়েন্টমেন্ট বৃহস্পতিবার।",
+"id": "L10_6",
+"n": 6
+},
+{
+"kind": "gap",
+"q": "Address: Flat 3, 19 ___ Road",
+"ans": [
+"Kingfisher"
+],
+"expl": "'19 Kingfisher Road.'",
+"bn": "ঠিকানা ১৯ কিংফিশার রোড।",
+"id": "L10_7",
+"n": 7
+},
+{
+"kind": "gap",
+"q": "Engineer should tell the ___ on arrival",
+"ans": [
+"caretaker"
+],
+"expl": "'They'll need to tell the caretaker when they arrive.'",
+"bn": "পৌঁছে কেয়ারটেকারকে জানাতে হবে।",
+"id": "L10_8",
+"n": 8
+},
+{
+"kind": "gap",
+"q": "Engineer will phone about ___ minutes before arriving",
+"ans": [
+"30",
+"thirty"
+],
+"expl": "'About thirty minutes before arriving.'",
+"bn": "পৌঁছানোর প্রায় ৩০ মিনিট আগে ফোন করবেন।",
+"id": "L10_9",
+"n": 9
+},
+{
+"kind": "gap",
+"q": "Guarantee on repairs: one ___",
+"ans": [
+"year"
+],
+"expl": "'A one-year guarantee on all repairs.'",
+"bn": "মেরামতে এক বছরের গ্যারান্টি।",
+"id": "L10_10",
+"n": 10
+}
+]
+}
+]
+},
+{
+"title": "Part 2: Welcome to Brookfield University Library",
+"context": "A librarian gives a talk to new students.",
+"speakers": {
+"Librarian": "f"
+},
+"script": [
+[
+"Librarian",
+"Good morning, everyone, and welcome to Brookfield University Library. I'm going to give you a quick introduction so that you can make the most of our services."
+],
+[
+"Librarian",
+"The library is open twenty-four hours a day during term time, although the help desk is staffed only from eight in the morning until eight at night. Outside those hours you'll need your student card to get in."
+],
+[
+"Librarian",
+"Undergraduates can borrow up to fifteen books at a time. Most books can be kept for four weeks, but books marked with a red label are in high demand and can only be borrowed for three days."
+],
+[
+"Librarian",
+"We don't charge fines for late books any more. Instead, if you keep a book after its due date, you won't be able to borrow anything else until you return it."
+],
+[
+"Librarian",
+"Now, a quick guide to the building. On the ground floor you'll find the help desk and the self-service machines for borrowing and returning books. The silent study area is on the top floor, the fourth, where phones must be switched off. Group study rooms are on the second floor and can be booked online for up to three hours. Computers and printers are on the first floor. And the basement holds the special collections, including old maps and manuscripts, which can be viewed by appointment only."
+]
+],
+"groups": [
+{
+"instr": "Questions 11 to 15. Choose the correct letter, A, B or C.",
+"items": [
+{
+"kind": "mcq",
+"q": "When is the help desk staffed?",
+"opts": [
+[
+"A",
+"24 hours a day"
+],
+[
+"B",
+"8 am to 8 pm"
+],
+[
+"C",
+"9 am to 5 pm"
+]
+],
+"ans": [
+"B"
+],
+"expl": "'Staffed only from eight in the morning until eight at night.'",
+"bn": "হেল্প ডেস্ক সকাল ৮টা থেকে রাত ৮টা।",
+"id": "L10_11",
+"n": 11
+},
+{
+"kind": "mcq",
+"q": "How many books can undergraduates borrow at a time?",
+"opts": [
+[
+"A",
+"five"
+],
+[
+"B",
+"ten"
+],
+[
+"C",
+"fifteen"
+]
+],
+"ans": [
+"C"
+],
+"expl": "'Up to fifteen books at a time.'",
+"bn": "একসাথে পনেরোটি বই।",
+"id": "L10_12",
+"n": 12
+},
+{
+"kind": "mcq",
+"q": "How long can red-label books be borrowed?",
+"opts": [
+[
+"A",
+"three days"
+],
+[
+"B",
+"one week"
+],
+[
+"C",
+"four weeks"
+]
+],
+"ans": [
+"A"
+],
+"expl": "'Can only be borrowed for three days.'",
+"bn": "লাল লেবেলের বই তিন দিন।",
+"id": "L10_13",
+"n": 13
+},
+{
+"kind": "mcq",
+"q": "What happens if a book is returned late?",
+"opts": [
+[
+"A",
+"A fine is charged."
+],
+[
+"B",
+"The student cannot borrow more until it is returned."
+],
+[
+"C",
+"The student's card is canceled."
+]
+],
+"ans": [
+"B"
+],
+"expl": "'You won't be able to borrow anything else until you return it.'",
+"bn": "দেরি হলে ফেরত না দেওয়া পর্যন্ত আর বই নেওয়া যাবে না।",
+"id": "L10_14",
+"n": 14
+},
+{
+"kind": "mcq",
+"q": "How long can group study rooms be booked for?",
+"opts": [
+[
+"A",
+"up to one hour"
+],
+[
+"B",
+"up to three hours"
+],
+[
+"C",
+"a whole day"
+]
+],
+"ans": [
+"B"
+],
+"expl": "'Can be booked online for up to three hours.'",
+"bn": "গ্রুপ স্টাডি রুম তিন ঘণ্টা পর্যন্ত।",
+"id": "L10_15",
+"n": 15
+}
+]
+},
+{
+"instr": "Questions 16 to 20. On which floor is each facility? Choose the correct letter, A to F.",
+"items": [
+{
+"kind": "match",
+"q": "Self-service machines",
+"ans": [
+"B"
+],
+"expl": "'On the ground floor... the self-service machines.'",
+"bn": "সেলফ-সার্ভিস মেশিন নিচতলায়।",
+"id": "L10_16",
+"n": 16
+},
+{
+"kind": "match",
+"q": "Silent study area",
+"ans": [
+"F"
+],
+"expl": "'The silent study area is on the top floor, the fourth.'",
+"bn": "নীরব পড়ার জায়গা চতুর্থ তলায়।",
+"id": "L10_17",
+"n": 17
+},
+{
+"kind": "match",
+"q": "Group study rooms",
+"ans": [
+"D"
+],
+"expl": "'Group study rooms are on the second floor.'",
+"bn": "গ্রুপ স্টাডি রুম দ্বিতীয় তলায়।",
+"id": "L10_18",
+"n": 18
+},
+{
+"kind": "match",
+"q": "Computers and printers",
+"ans": [
+"C"
+],
+"expl": "'Computers and printers are on the first floor.'",
+"bn": "কম্পিউটার ও প্রিন্টার প্রথম তলায়।",
+"id": "L10_19",
+"n": 19
+},
+{
+"kind": "match",
+"q": "Special collections",
+"ans": [
+"A"
+],
+"expl": "'The basement holds the special collections.'",
+"bn": "বিশেষ সংগ্রহ বেসমেন্টে।",
+"id": "L10_20",
+"n": 20
+}
+],
+"options": [
+[
+"A",
+"basement"
+],
+[
+"B",
+"ground floor"
+],
+[
+"C",
+"first floor"
+],
+[
+"D",
+"second floor"
+],
+[
+"E",
+"third floor"
+],
+[
+"F",
+"fourth floor"
+]
+]
+}
+]
+},
+{
+"title": "Part 3: Planning a field trip",
+"context": "Two environmental science students, Hana and Leo, plan a field trip with their tutor.",
+"speakers": {
+"Tutor": "f",
+"Hana": "f",
+"Leo": "m"
+},
+"script": [
+[
+"Tutor",
+"So, you're planning the field trip to study water quality in the River Elm. Where have you decided to take samples?"
+],
+[
+"Leo",
+"At three points: near the source in the hills, below the farmland in the middle section, and just after the town."
+],
+[
+"Tutor",
+"Good choice. Why those three?"
+],
+[
+"Hana",
+"Because we expect the water quality to change as the river passes farmland and then the town. Fertilizers from the farms may increase nutrients, and the town may add other pollutants."
+],
+[
+"Tutor",
+"What will you measure?"
+],
+[
+"Leo",
+"Temperature, oxygen levels and acidity. And we'll count the small insects living on the riverbed, because some species can only survive in clean water."
+],
+[
+"Tutor",
+"That's an excellent idea. Insects give a picture of conditions over weeks, not just on the day you visit. Now, what about safety?"
+],
+[
+"Hana",
+"We'll always work in pairs, and we'll wear waterproof boots and gloves. We won't enter the water if it's above knee height."
+],
+[
+"Tutor",
+"Also, check the weather forecast the day before. Heavy rain can make rivers rise very quickly."
+],
+[
+"Leo",
+"We hoped to go next Tuesday. Is that OK?"
+],
+[
+"Tutor",
+"Tuesday is fine, but you need to submit a risk assessment form to the department at least five working days before the trip."
+],
+[
+"Hana",
+"And how should we divide the report?"
+],
+[
+"Leo",
+"I'll write the method section. Hana is better at statistics, so she'll analyze the data, and we'll both write the conclusion."
+]
+],
+"groups": [
+{
+"instr": "Questions 21 and 22. Choose TWO letters, A to E. Which TWO things will the students measure in the water?",
+"items": [
+{
+"kind": "multi2",
+"q": "Which TWO are mentioned?",
+"opts": [
+[
+"A",
+"oxygen levels"
+],
+[
+"B",
+"the speed of the river"
+],
+[
+"C",
+"acidity"
+],
+[
+"D",
+"the color of the water"
+],
+[
+"E",
+"the number of fish"
+]
+],
+"ans": [
+"A",
+"C"
+],
+"expl": "'Temperature, oxygen levels and acidity.'",
+"bn": "তারা অক্সিজেনের মাত্রা ও অম্লতা মাপবে।",
+"id": "L10_21",
+"n": 21
+}
+]
+},
+{
+"instr": "Questions 23 to 27. Choose the correct letter, A, B or C.",
+"items": [
+{
+"kind": "mcq",
+"q": "Why did the students choose the three sampling points?",
+"opts": [
+[
+"A",
+"They are easy to reach."
+],
+[
+"B",
+"Water quality may change after farmland and the town."
+],
+[
+"C",
+"The tutor chose them."
+]
+],
+"ans": [
+"B"
+],
+"expl": "'We expect the water quality to change as the river passes farmland and then the town.'",
+"bn": "খামার ও শহর পার হওয়ার পর পানির মান বদলাতে পারে।",
+"id": "L10_23",
+"n": 23
+},
+{
+"kind": "mcq",
+"q": "Why are insects useful for the study?",
+"opts": [
+[
+"A",
+"They are easy to count."
+],
+[
+"B",
+"They show conditions over weeks."
+],
+[
+"C",
+"They live only in towns."
+]
+],
+"ans": [
+"B"
+],
+"expl": "'Insects give a picture of conditions over weeks.'",
+"bn": "পোকামাকড় কয়েক সপ্তাহের অবস্থার চিত্র দেয়।",
+"id": "L10_24",
+"n": 24
+},
+{
+"kind": "mcq",
+"q": "When will the students not enter the water?",
+"opts": [
+[
+"A",
+"when it is above knee height"
+],
+[
+"B",
+"when it is cold"
+],
+[
+"C",
+"when it is cloudy"
+]
+],
+"ans": [
+"A"
+],
+"expl": "'We won't enter the water if it's above knee height.'",
+"bn": "পানি হাঁটুর উপরে হলে নামবে না।",
+"id": "L10_25",
+"n": 25
+},
+{
+"kind": "mcq",
+"q": "Why does the tutor advise checking the weather forecast?",
+"opts": [
+[
+"A",
+"Heavy rain can make rivers rise quickly."
+],
+[
+"B",
+"Sun affects the measurements."
+],
+[
+"C",
+"Buses may be canceled."
+]
+],
+"ans": [
+"A"
+],
+"expl": "'Heavy rain can make rivers rise very quickly.'",
+"bn": "ভারী বৃষ্টিতে নদী দ্রুত ফুলে ওঠে।",
+"id": "L10_26",
+"n": 26
+},
+{
+"kind": "mcq",
+"q": "When must the risk assessment form be submitted?",
+"opts": [
+[
+"A",
+"on the day of the trip"
+],
+[
+"B",
+"at least five working days before"
+],
+[
+"C",
+"after the trip"
+]
+],
+"ans": [
+"B"
+],
+"expl": "'At least five working days before the trip.'",
+"bn": "অন্তত পাঁচ কর্মদিবস আগে।",
+"id": "L10_27",
+"n": 27
+}
+]
+},
+{
+"instr": "Questions 28 to 30. Who will write each section? Choose A, B or C.",
+"items": [
+{
+"kind": "match",
+"q": "Method",
+"ans": [
+"B"
+],
+"expl": "'I'll write the method section.' (Leo)",
+"bn": "পদ্ধতি: লিও।",
+"id": "L10_28",
+"n": 28
+},
+{
+"kind": "match",
+"q": "Data analysis",
+"ans": [
+"A"
+],
+"expl": "'Hana... she'll analyze the data.'",
+"bn": "তথ্য বিশ্লেষণ: হানা।",
+"id": "L10_29",
+"n": 29
+},
+{
+"kind": "match",
+"q": "Conclusion",
+"ans": [
+"C"
+],
+"expl": "'We'll both write the conclusion.'",
+"bn": "উপসংহার: দুজনে মিলে।",
+"id": "L10_30",
+"n": 30
+}
+],
+"options": [
+[
+"A",
+"Hana"
+],
+[
+"B",
+"Leo"
+],
+[
+"C",
+"both students"
+]
+]
+}
+]
+},
+{
+"title": "Part 4: The science of happiness",
+"context": "A lecture in a psychology course.",
+"speakers": {
+"Lecturer": "m"
+},
+"script": [
+[
+"Lecturer",
+"Today we'll look at what research tells us about happiness, a topic that psychologists once avoided but now study seriously."
+],
+[
+"Lecturer",
+"First, money. Studies across many countries show that people with higher incomes generally report greater satisfaction with their lives. However, the effect becomes smaller as income rises: an extra hundred dollars matters far more to a poor family than to a rich one."
+],
+[
+"Lecturer",
+"One reason money brings less happiness than people expect is adaptation. When something good happens, such as a pay rise or a new car, we quickly get used to it, and our happiness returns to its earlier level."
+],
+[
+"Lecturer",
+"Relationships seem to matter more than almost anything else. One study that has followed the same group of men in the United States since the 1930s found that the quality of people's close relationships was a better predictor of a long, healthy life than wealth or fame."
+],
+[
+"Lecturer",
+"Our actions matter too. In experiments, people who were given money and asked to spend it on others reported feeling happier than people who spent the same amount on themselves."
+],
+[
+"Lecturer",
+"Another reliable finding concerns gratitude. People who regularly write down a few things they are thankful for tend to report a more positive mood after several weeks."
+],
+[
+"Lecturer",
+"Finally, it's worth noting that happiness is partly inherited. Twin studies suggest that genes explain a substantial part of the differences between people. But that still leaves plenty of room for our choices and circumstances to make a difference."
+]
+],
+"groups": [
+{
+"instr": "Questions 31 to 40. Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+"items": [
+{
+"kind": "gap",
+"q": "Higher incomes are linked to greater life ___",
+"ans": [
+"satisfaction"
+],
+"expl": "'Greater satisfaction with their lives.'",
+"bn": "উচ্চ আয় জীবনে বেশি সন্তুষ্টির সাথে যুক্ত।",
+"id": "L10_31",
+"n": 31
+},
+{
+"kind": "gap",
+"q": "The effect of money gets ___ as income rises",
+"ans": [
+"smaller"
+],
+"expl": "'The effect becomes smaller as income rises.'",
+"bn": "আয় বাড়লে প্রভাব ছোট হয়।",
+"id": "L10_32",
+"n": 32
+},
+{
+"kind": "gap",
+"q": "We quickly get used to good things: this is called ___",
+"ans": [
+"adaptation"
+],
+"expl": "'One reason... is adaptation.'",
+"bn": "ভালো জিনিসে দ্রুত অভ্যস্ত হওয়াকে অভিযোজন বলে।",
+"id": "L10_33",
+"n": 33
+},
+{
+"kind": "gap",
+"q": "Examples: a pay rise or a new ___",
+"ans": [
+"car"
+],
+"expl": "'Such as a pay rise or a new car.'",
+"bn": "উদাহরণ: বেতন বৃদ্ধি বা নতুন গাড়ি।",
+"id": "L10_34",
+"n": 34
+},
+{
+"kind": "gap",
+"q": "A long-term study has followed a group of men since the ___",
+"ans": [
+"1930s"
+],
+"expl": "'Since the 1930s.'",
+"bn": "দীর্ঘমেয়াদি গবেষণা ১৯৩০-এর দশক থেকে।",
+"id": "L10_35",
+"n": 35
+},
+{
+"kind": "gap",
+"q": "Close relationships predicted a long, healthy life better than wealth or ___",
+"ans": [
+"fame"
+],
+"expl": "'A better predictor... than wealth or fame.'",
+"bn": "সম্পর্ক সম্পদ বা খ্যাতির চেয়ে ভালো পূর্বাভাস দেয়।",
+"id": "L10_36",
+"n": 36
+},
+{
+"kind": "gap",
+"q": "Spending money on ___ made people happier",
+"ans": [
+"others"
+],
+"expl": "'Spend it on others.'",
+"bn": "অন্যের জন্য খরচ করলে মানুষ বেশি খুশি হয়।",
+"id": "L10_37",
+"n": 37
+},
+{
+"kind": "gap",
+"q": "Writing down things you are thankful for: ___",
+"ans": [
+"gratitude"
+],
+"expl": "'Another reliable finding concerns gratitude.'",
+"bn": "কৃতজ্ঞতা লিখে রাখা।",
+"id": "L10_38",
+"n": 38
+},
+{
+"kind": "gap",
+"q": "This improves mood after several ___",
+"ans": [
+"weeks"
+],
+"expl": "'A more positive mood after several weeks.'",
+"bn": "কয়েক সপ্তাহ পর মেজাজ ভালো হয়।",
+"id": "L10_39",
+"n": 39
+},
+{
+"kind": "gap",
+"q": "Twin studies suggest happiness is partly explained by ___",
+"ans": [
+"genes"
+],
+"expl": "'Genes explain a substantial part of the differences.'",
+"bn": "যমজ গবেষণা অনুযায়ী সুখের একাংশ জিনের কারণে।",
+"id": "L10_40",
+"n": 40
+}
+]
+}
+]
+}
+]
 }
 ],
 "reading": {
@@ -15655,6 +16554,803 @@ window.IELTS = {
 ]
 }
 ]
+},
+{
+"id": "RAC10",
+"title": "Test 10",
+"parts": [
+{
+"passage": {
+"title": "The Story of Rubber",
+"sub": null,
+"paras": [
+[
+"",
+"Rubber is so common today, in tires, shoes, gloves and countless other products, that it is easy to forget its origins in the rainforests of Central and South America. Long before Europeans arrived, peoples such as the Olmec and later the Maya collected the milky sap, or latex, of rubber trees and used it to make waterproof cloth, containers and the heavy balls used in their ritual ball games, some of which date back more than three thousand years."
+],
+[
+"",
+"European explorers were fascinated by the bouncing balls, but for centuries rubber had few practical uses in Europe. Natural rubber has a serious weakness: it becomes sticky and smelly in hot weather and hard and brittle in the cold. Early raincoats made with rubber were famously unpleasant to wear in summer."
+],
+[
+"",
+"The breakthrough came in 1839, when the American inventor Charles Goodyear, after years of failed experiments, found that heating rubber with sulfur made it strong, elastic and stable at different temperatures. The process became known as vulcanization, after the Roman god of fire. Goodyear, however, gained little from his discovery; he spent years in legal disputes and died in debt."
+],
+[
+"",
+"Demand for rubber exploded in the late nineteenth century with the invention of the bicycle and then the car, both of which needed rubber tires. At first, almost all rubber came from wild trees in the Amazon, and the trade made some people enormously rich while the workers who collected it were often treated brutally. In 1876, an Englishman named Henry Wickham took tens of thousands of rubber tree seeds from Brazil to London. Seedlings grown from them were sent to British colonies in Southeast Asia, where vast plantations were established, and within a few decades Asia had replaced the Amazon as the world's main source of natural rubber."
+],
+[
+"",
+"During the Second World War, Japan occupied much of Southeast Asia, cutting off most of the Allied countries' supply. In response, the United States launched a huge program to produce synthetic rubber from oil. Today more than half of the rubber used worldwide is synthetic, although natural rubber is still preferred for some products, such as aircraft tires, because of its strength and resistance to heat."
+],
+[
+"",
+"Rubber production now faces new challenges. Plantations have replaced large areas of tropical forest, and most rubber trees grown in Asia are genetically very similar, which makes them vulnerable to disease. Researchers are therefore looking for alternative sources, including a type of dandelion whose roots contain latex."
+]
+]
+},
+"groups": [
+{
+"instr": "Do the following statements agree with the information in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+"items": [
+{
+"kind": "tfng",
+"q": "The Maya used rubber to make waterproof items.",
+"ans": [
+"TRUE"
+],
+"expl": "'Used it to make waterproof cloth, containers...'",
+"bn": "মায়ারা রাবার দিয়ে জলরোধী জিনিস বানাত: সত্য।",
+"id": "RAC10_1",
+"n": 1
+},
+{
+"kind": "tfng",
+"q": "Natural rubber performs well in both hot and cold weather.",
+"ans": [
+"FALSE"
+],
+"expl": "'It becomes sticky... in hot weather and hard and brittle in the cold.'",
+"bn": "প্রাকৃতিক রাবার গরম ও ঠান্ডা দুই আবহাওয়ায় ভালো কাজ করে: মিথ্যা।",
+"id": "RAC10_2",
+"n": 2
+},
+{
+"kind": "tfng",
+"q": "Goodyear became very rich from vulcanization.",
+"ans": [
+"FALSE"
+],
+"expl": "'Goodyear, however, gained little from his discovery... and died in debt.'",
+"bn": "ভালকানাইজেশন থেকে গুডইয়ার খুব ধনী হন: মিথ্যা।",
+"id": "RAC10_3",
+"n": 3
+},
+{
+"kind": "tfng",
+"q": "Rubber workers in the Amazon were often badly treated.",
+"ans": [
+"TRUE"
+],
+"expl": "'The workers who collected it were often treated brutally.'",
+"bn": "আমাজনের রাবার শ্রমিকদের সাথে প্রায়ই খারাপ আচরণ করা হত: সত্য।",
+"id": "RAC10_4",
+"n": 4
+},
+{
+"kind": "tfng",
+"q": "Wickham was paid by the British government to collect the seeds.",
+"ans": [
+"NOT GIVEN"
+],
+"expl": "Who paid Wickham is not mentioned.",
+"bn": "উইকহ্যামকে ব্রিটিশ সরকার টাকা দিয়েছিল কিনা: উল্লেখ নেই।",
+"id": "RAC10_5",
+"n": 5
+},
+{
+"kind": "tfng",
+"q": "Most rubber used today is synthetic.",
+"ans": [
+"TRUE"
+],
+"expl": "'Today more than half of the rubber used worldwide is synthetic.'",
+"bn": "আজকের বেশিরভাগ রাবার কৃত্রিম: সত্য।",
+"id": "RAC10_6",
+"n": 6
+},
+{
+"kind": "tfng",
+"q": "Asian rubber trees have a lot of genetic variety.",
+"ans": [
+"FALSE"
+],
+"expl": "'Most rubber trees grown in Asia are genetically very similar.'",
+"bn": "এশিয়ার রাবার গাছে জিনগত বৈচিত্র্য অনেক: মিথ্যা।",
+"id": "RAC10_7",
+"n": 7
+}
+]
+},
+{
+"instr": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+"items": [
+{
+"kind": "gap",
+"q": "The milky sap of rubber trees is called ___.",
+"ans": [
+"latex"
+],
+"expl": "'The milky sap, or latex, of rubber trees.'",
+"bn": "রাবার গাছের দুধের মতো রসকে ল্যাটেক্স বলে।",
+"id": "RAC10_8",
+"n": 8
+},
+{
+"kind": "gap",
+"q": "Goodyear heated rubber with ___.",
+"ans": [
+"sulfur"
+],
+"expl": "'Heating rubber with sulfur.'",
+"bn": "গুডইয়ার রাবার সালফারের সাথে গরম করেন।",
+"id": "RAC10_9",
+"n": 9
+},
+{
+"kind": "gap",
+"q": "Vulcanization is named after the Roman god of ___.",
+"ans": [
+"fire"
+],
+"expl": "'After the Roman god of fire.'",
+"bn": "ভালকানাইজেশন রোমান আগুনের দেবতার নামে।",
+"id": "RAC10_10",
+"n": 10
+},
+{
+"kind": "gap",
+"q": "Demand grew with the bicycle and the car, which needed rubber ___.",
+"ans": [
+"tires",
+"tyres"
+],
+"expl": "'Both of which needed rubber tires.'",
+"bn": "সাইকেল ও গাড়ির টায়ারের জন্য চাহিদা বেড়েছিল।",
+"id": "RAC10_11",
+"n": 11
+},
+{
+"kind": "gap",
+"q": "In the war, the United States made synthetic rubber from ___.",
+"ans": [
+"oil"
+],
+"expl": "'To produce synthetic rubber from oil.'",
+"bn": "যুদ্ধে যুক্তরাষ্ট্র তেল থেকে কৃত্রিম রাবার তৈরি করে।",
+"id": "RAC10_12",
+"n": 12
+},
+{
+"kind": "gap",
+"q": "One possible new source is a type of ___.",
+"ans": [
+"dandelion"
+],
+"expl": "'A type of dandelion whose roots contain latex.'",
+"bn": "নতুন একটি সম্ভাব্য উৎস এক ধরনের ড্যান্ডেলিয়ন।",
+"id": "RAC10_13",
+"n": 13
+}
+]
+}
+]
+},
+{
+"passage": {
+"title": "Science by the Public",
+"sub": null,
+"paras": [
+[
+"A",
+"For most of history, science was done by a small number of professionals and wealthy amateurs. Today, millions of ordinary people contribute to real research through 'citizen science' projects, collecting data, classifying images or solving puzzles on their computers and phones."
+],
+[
+"B",
+"Some of these projects have a long history. In the United States, the Christmas Bird Count, in which volunteers count the birds they see over a single day, began in 1900 and still runs every winter. Its records, gathered over more than a century, have helped scientists show how the ranges of many bird species have shifted northwards as the climate has warmed."
+],
+[
+"C",
+"The internet has made citizen science far larger. In 2007, astronomers launched Galaxy Zoo, a website that asked the public to classify images of galaxies by their shape. They expected the task to take years, but more than a hundred thousand volunteers classified around a million galaxies within the first year. Volunteers also made unexpected discoveries: a Dutch schoolteacher noticed a strange glowing green cloud in one image, which turned out to be a previously unknown type of object."
+],
+[
+"D",
+"Other projects use games. In Foldit, players compete to fold virtual proteins into their most stable shapes. In 2011, players worked out in about three weeks the structure of an enzyme from a virus related to HIV, a problem that had puzzled scientists for many years. Their success showed that human intuition, combined with computers, can sometimes solve problems that computers alone cannot."
+],
+[
+"E",
+"Citizen science has limitations. Data collected by volunteers can be less consistent than data from trained researchers, for example because people count birds with different levels of skill. Scientists deal with this by giving clear instructions, asking several volunteers to classify the same item and using statistical methods to check for errors."
+],
+[
+"F",
+"There are also questions about who takes part. Volunteers tend to be older, better educated and wealthier than the general population, and they often live in particular regions. As a result, some areas, especially in poorer countries, are poorly covered. Projects that use simple mobile phone apps are trying to widen participation."
+],
+[
+"G",
+"Beyond the data, many researchers value the effect citizen science has on participants. Volunteers often report learning a great deal and feeling more connected to nature or to science. In this way, citizen science may help to build public trust in research at a time when that trust cannot be taken for granted."
+]
+]
+},
+"groups": [
+{
+"instr": "The passage has seven paragraphs, A to G. Which paragraph contains the following information? You may use any letter more than once.",
+"items": [
+{
+"kind": "match",
+"q": "ways of making volunteer data more reliable",
+"ans": [
+"E"
+],
+"expl": "'Giving clear instructions, asking several volunteers to classify the same item...'",
+"bn": "স্বেচ্ছাসেবকের তথ্য নির্ভরযোগ্য করার উপায়: E।",
+"id": "RAC10_14",
+"n": 14
+},
+{
+"kind": "match",
+"q": "an example of a discovery made by a non-scientist",
+"ans": [
+"C"
+],
+"expl": "'A Dutch schoolteacher noticed a strange glowing green cloud.'",
+"bn": "অবিজ্ঞানীর আবিষ্কারের উদাহরণ: C।",
+"id": "RAC10_15",
+"n": 15
+},
+{
+"kind": "match",
+"q": "evidence of a long-term effect of climate change",
+"ans": [
+"B"
+],
+"expl": "'The ranges of many bird species have shifted northwards as the climate has warmed.'",
+"bn": "জলবায়ু পরিবর্তনের দীর্ঘমেয়াদি প্রমাণ: B।",
+"id": "RAC10_16",
+"n": 16
+},
+{
+"kind": "match",
+"q": "a description of who usually takes part",
+"ans": [
+"F"
+],
+"expl": "'Volunteers tend to be older, better educated and wealthier.'",
+"bn": "সাধারণত কারা অংশ নেয়: F।",
+"id": "RAC10_17",
+"n": 17
+},
+{
+"kind": "match",
+"q": "a benefit for the volunteers themselves",
+"ans": [
+"G"
+],
+"expl": "'Volunteers often report learning a great deal and feeling more connected.'",
+"bn": "স্বেচ্ছাসেবকদের নিজেদের লাভ: G।",
+"id": "RAC10_18",
+"n": 18
+}
+],
+"options": [
+[
+"A",
+"Paragraph A"
+],
+[
+"B",
+"Paragraph B"
+],
+[
+"C",
+"Paragraph C"
+],
+[
+"D",
+"Paragraph D"
+],
+[
+"E",
+"Paragraph E"
+],
+[
+"F",
+"Paragraph F"
+],
+[
+"G",
+"Paragraph G"
+]
+]
+},
+{
+"instr": "Choose the correct letter, A, B, C or D.",
+"items": [
+{
+"kind": "mcq",
+"q": "When did the Christmas Bird Count begin?",
+"opts": [
+[
+"A",
+"in 1900"
+],
+[
+"B",
+"in 1950"
+],
+[
+"C",
+"in 2007"
+],
+[
+"D",
+"in 2011"
+]
+],
+"ans": [
+"A"
+],
+"expl": "'Began in 1900.'",
+"bn": "ক্রিসমাস বার্ড কাউন্ট ১৯০০ সালে শুরু।",
+"id": "RAC10_19",
+"n": 19
+},
+{
+"kind": "mcq",
+"q": "What surprised the Galaxy Zoo astronomers?",
+"opts": [
+[
+"A",
+"Nobody took part."
+],
+[
+"B",
+"Volunteers worked much faster than expected."
+],
+[
+"C",
+"The galaxies were all the same shape."
+],
+[
+"D",
+"The website was too expensive."
+]
+],
+"ans": [
+"B"
+],
+"expl": "'They expected the task to take years, but... around a million galaxies within the first year.'",
+"bn": "স্বেচ্ছাসেবকরা প্রত্যাশার চেয়ে অনেক দ্রুত কাজ করে।",
+"id": "RAC10_20",
+"n": 20
+},
+{
+"kind": "mcq",
+"q": "What did the Foldit result show?",
+"opts": [
+[
+"A",
+"Computers are always better than people."
+],
+[
+"B",
+"Human intuition with computers can solve some hard problems."
+],
+[
+"C",
+"Games are not useful for science."
+],
+[
+"D",
+"HIV has been cured."
+]
+],
+"ans": [
+"B"
+],
+"expl": "'Human intuition, combined with computers, can sometimes solve problems that computers alone cannot.'",
+"bn": "মানুষের অন্তর্দৃষ্টি ও কম্পিউটার মিলে কঠিন সমস্যা সমাধান করতে পারে।",
+"id": "RAC10_21",
+"n": 21
+},
+{
+"kind": "mcq",
+"q": "Why are some areas poorly covered by citizen science?",
+"opts": [
+[
+"A",
+"Birds do not live there."
+],
+[
+"B",
+"Volunteers often come from particular groups and regions."
+],
+[
+"C",
+"Scientists exclude them."
+],
+[
+"D",
+"The internet is banned there."
+]
+],
+"ans": [
+"B"
+],
+"expl": "'They often live in particular regions... some areas, especially in poorer countries, are poorly covered.'",
+"bn": "স্বেচ্ছাসেবকরা নির্দিষ্ট গোষ্ঠী ও অঞ্চলের হওয়ায়।",
+"id": "RAC10_22",
+"n": 22
+}
+]
+},
+{
+"instr": "Complete the summary below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+"items": [
+{
+"kind": "gap",
+"q": "Galaxy Zoo asked the public to classify galaxies by their ___.",
+"ans": [
+"shape"
+],
+"expl": "'Classify images of galaxies by their shape.'",
+"bn": "গ্যালাক্সি জু আকার অনুযায়ী গ্যালাক্সি বাছাই করতে বলে।",
+"id": "RAC10_23",
+"n": 23
+},
+{
+"kind": "gap",
+"q": "Foldit players fold virtual ___.",
+"ans": [
+"proteins"
+],
+"expl": "'Players compete to fold virtual proteins.'",
+"bn": "ফোল্ডইট খেলোয়াড়রা ভার্চুয়াল প্রোটিন ভাঁজ করে।",
+"id": "RAC10_24",
+"n": 24
+},
+{
+"kind": "gap",
+"q": "Volunteer data can be less ___ than professional data.",
+"ans": [
+"consistent"
+],
+"expl": "'Can be less consistent than data from trained researchers.'",
+"bn": "স্বেচ্ছাসেবকের তথ্য কম সামঞ্জস্যপূর্ণ হতে পারে।",
+"id": "RAC10_25",
+"n": 25
+},
+{
+"kind": "gap",
+"q": "Citizen science may help to build public ___ in research.",
+"ans": [
+"trust"
+],
+"expl": "'Help to build public trust in research.'",
+"bn": "নাগরিক বিজ্ঞান গবেষণায় জনআস্থা গড়তে পারে।",
+"id": "RAC10_26",
+"n": 26
+}
+]
+}
+]
+},
+{
+"passage": {
+"title": "Do We Still Need Zoos?",
+"sub": null,
+"paras": [
+[
+"",
+"Zoos have changed enormously since the days when animals were kept in bare cages for the entertainment of visitors. Many modern zoos describe themselves as centers for conservation, education and research. Yet critics argue that keeping wild animals in captivity can never be justified. Having considered both sides, I believe that good zoos still have an important role, but that many animals should not be kept in them at all."
+],
+[
+"",
+"The strongest argument for zoos is their contribution to saving species. Several animals that had disappeared from the wild survived only because of breeding programs in captivity. The Arabian oryx, a desert antelope, was hunted to extinction in the wild by 1972, but animals bred in zoos were later released in Oman and other countries. Similarly, the California condor fell to just 22 birds in the 1980s; all of them were taken into captivity, and today there are several hundred, many flying free."
+],
+[
+"",
+"Critics respond that such successes are rare, and that most animals in zoos belong to species that are not endangered. This is a fair criticism. Too many zoos still keep animals mainly because they attract visitors, rather than because their presence helps conservation."
+],
+[
+"",
+"Some animals clearly suffer in captivity. Elephants, which in the wild may walk many kilometers a day and live in large family groups, often show signs of stress in zoos, such as repeated swaying. Large predators that roam widely, such as polar bears, face similar problems. In my view, zoos should stop keeping such animals unless they can provide very large, natural spaces."
+],
+[
+"",
+"The argument from education is weaker than zoos often claim. It is true that seeing a living animal can make a strong impression, especially on children. But studies of what visitors actually learn have produced mixed results, and high-quality documentaries can now show animals' natural behavior far better than any enclosure."
+],
+[
+"",
+"Perhaps the most valuable role of modern zoos is one that visitors rarely see: research and funding for conservation in the wild. Some zoos support projects to protect habitats, train rangers and study diseases that threaten wild populations. If zoos are to have a future, it should be built on this work, with fewer species, better conditions and a clear link to protecting animals in their natural homes."
+]
+]
+},
+"groups": [
+{
+"instr": "Do the following statements agree with the views of the writer? Choose YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+"items": [
+{
+"kind": "ynng",
+"q": "Keeping wild animals in captivity can never be justified.",
+"ans": [
+"NO"
+],
+"expl": "The writer believes 'good zoos still have an important role'.",
+"bn": "বন্য প্রাণী বন্দি রাখা কখনো যুক্তিসঙ্গত নয়: না।",
+"id": "RAC10_27",
+"n": 27
+},
+{
+"kind": "ynng",
+"q": "Breeding programs have saved some species from extinction.",
+"ans": [
+"YES"
+],
+"expl": "'Several animals... survived only because of breeding programs in captivity.'",
+"bn": "প্রজনন কর্মসূচি কিছু প্রজাতিকে বাঁচিয়েছে: হ্যাঁ।",
+"id": "RAC10_28",
+"n": 28
+},
+{
+"kind": "ynng",
+"q": "Most animals kept in zoos belong to endangered species.",
+"ans": [
+"NO"
+],
+"expl": "The writer accepts as 'a fair criticism' that most animals in zoos are not endangered.",
+"bn": "চিড়িয়াখানার বেশিরভাগ প্রাণী বিপন্ন প্রজাতির: না।",
+"id": "RAC10_29",
+"n": 29
+},
+{
+"kind": "ynng",
+"q": "Zoos should stop keeping elephants unless they can provide very large, natural spaces.",
+"ans": [
+"YES"
+],
+"expl": "'Zoos should stop keeping such animals unless they can provide very large, natural spaces.'",
+"bn": "বড় প্রাকৃতিক জায়গা না থাকলে হাতি রাখা বন্ধ করা উচিত: হ্যাঁ।",
+"id": "RAC10_30",
+"n": 30
+},
+{
+"kind": "ynng",
+"q": "Children learn more from zoos than adults do.",
+"ans": [
+"NOT GIVEN"
+],
+"expl": "The writer does not compare what children and adults learn.",
+"bn": "শিশুরা বড়দের চেয়ে বেশি শেখে কিনা: উল্লেখ নেই।",
+"id": "RAC10_31",
+"n": 31
+}
+]
+},
+{
+"instr": "Choose the correct letter, A, B, C or D.",
+"items": [
+{
+"kind": "mcq",
+"q": "What happened to the Arabian oryx?",
+"opts": [
+[
+"A",
+"It was never in danger."
+],
+[
+"B",
+"It was released into the wild after breeding in zoos."
+],
+[
+"C",
+"It still lives only in zoos."
+],
+[
+"D",
+"It was moved from Oman to zoos."
+]
+],
+"ans": [
+"B"
+],
+"expl": "'Animals bred in zoos were later released in Oman and other countries.'",
+"bn": "চিড়িয়াখানায় জন্মানো অরিক্স পরে বনে ছাড়া হয়।",
+"id": "RAC10_32",
+"n": 32
+},
+{
+"kind": "mcq",
+"q": "How many California condors were left in the 1980s?",
+"opts": [
+[
+"A",
+"12"
+],
+[
+"B",
+"22"
+],
+[
+"C",
+"several hundred"
+],
+[
+"D",
+"over a thousand"
+]
+],
+"ans": [
+"B"
+],
+"expl": "'The California condor fell to just 22 birds in the 1980s.'",
+"bn": "১৯৮০-এর দশকে মাত্র ২২টি কনডর বাকি ছিল।",
+"id": "RAC10_33",
+"n": 33
+},
+{
+"kind": "mcq",
+"q": "What sign of stress in elephants does the writer mention?",
+"opts": [
+[
+"A",
+"loss of appetite"
+],
+[
+"B",
+"repeated swaying"
+],
+[
+"C",
+"aggression toward visitors"
+],
+[
+"D",
+"sleeping all day"
+]
+],
+"ans": [
+"B"
+],
+"expl": "'Such as repeated swaying.'",
+"bn": "বারবার দোলা মানসিক চাপের লক্ষণ।",
+"id": "RAC10_34",
+"n": 34
+},
+{
+"kind": "mcq",
+"q": "Why does the writer consider the education argument weak?",
+"opts": [
+[
+"A",
+"Children dislike zoos."
+],
+[
+"B",
+"Research on visitor learning shows mixed results."
+],
+[
+"C",
+"Zoos have no information signs."
+],
+[
+"D",
+"Documentaries are too expensive."
+]
+],
+"ans": [
+"B"
+],
+"expl": "'Studies of what visitors actually learn have produced mixed results.'",
+"bn": "দর্শনার্থীরা কী শেখে তা নিয়ে গবেষণার ফল মিশ্র।",
+"id": "RAC10_35",
+"n": 35
+}
+]
+},
+{
+"instr": "Complete each sentence with the correct ending, A to G.",
+"items": [
+{
+"kind": "match",
+"q": "Modern zoos often describe themselves",
+"ans": [
+"D"
+],
+"expl": "'Many modern zoos describe themselves as centers for conservation, education and research.'",
+"bn": "আধুনিক চিড়িয়াখানা নিজেদের সংরক্ষণ কেন্দ্র বলে।",
+"id": "RAC10_36",
+"n": 36
+},
+{
+"kind": "match",
+"q": "Many zoos keep animals mainly",
+"ans": [
+"A"
+],
+"expl": "'Mainly because they attract visitors.'",
+"bn": "অনেক চিড়িয়াখানা দর্শক টানতে প্রাণী রাখে।",
+"id": "RAC10_37",
+"n": 37
+},
+{
+"kind": "match",
+"q": "Polar bears",
+"ans": [
+"G"
+],
+"expl": "'Large predators that roam widely, such as polar bears, face similar problems.'",
+"bn": "মেরু ভালুকও একই সমস্যায় পড়ে।",
+"id": "RAC10_38",
+"n": 38
+},
+{
+"kind": "match",
+"q": "High-quality documentaries",
+"ans": [
+"C"
+],
+"expl": "'Can now show animals' natural behavior far better than any enclosure.'",
+"bn": "ভালো প্রামাণ্যচিত্র প্রাণীর স্বাভাবিক আচরণ ভালো দেখায়।",
+"id": "RAC10_39",
+"n": 39
+},
+{
+"kind": "match",
+"q": "The future of zoos should be based on",
+"ans": [
+"F"
+],
+"expl": "'It should be built on this work... a clear link to protecting animals in their natural homes.'",
+"bn": "চিড়িয়াখানার ভবিষ্যৎ বন্য প্রাণী সংরক্ষণের কাজের উপর।",
+"id": "RAC10_40",
+"n": 40
+}
+],
+"options": [
+[
+"A",
+"because they attract visitors."
+],
+[
+"B",
+"are the best way to teach children."
+],
+[
+"C",
+"can show natural behavior better than enclosures."
+],
+[
+"D",
+"as centers for conservation, education and research."
+],
+[
+"E",
+"should be released into cities."
+],
+[
+"F",
+"conservation work in the wild."
+],
+[
+"G",
+"face problems similar to elephants in captivity."
+]
+]
+}
+]
+}
+]
 }
 ],
 "gt": [
@@ -22129,6 +23825,722 @@ window.IELTS = {
 ]
 }
 ]
+},
+{
+"id": "RGT10",
+"title": "Test 10",
+"parts": [
+{
+"passage": {
+"title": "Section 1: Weekend Markets in Riverton",
+"sub": null,
+"paras": [
+[
+"A",
+"<b>Old Town Farmers' Market.</b> Saturdays, 8 am to 1 pm. Fruit, vegetables, cheese and bread, all from farms within 50 kilometers. Bring your own bags, as stallholders do not provide plastic ones."
+],
+[
+"B",
+"<b>Harbor Street Food Market.</b> Fridays and Saturdays, 5 pm to 11 pm. Over 40 food stalls from around the world, with live music on Saturday nights. Seating is limited, so arrive early."
+],
+[
+"C",
+"<b>Station Square Antiques Fair.</b> First Sunday of every month, 9 am to 4 pm. Furniture, jewelry, old books and records. Most traders accept cards, but some take cash only."
+],
+[
+"D",
+"<b>Green Park Crafts Market.</b> Sundays, 10 am to 5 pm, April to October only. Handmade gifts, pottery and clothing by local artists. Free face painting for children."
+],
+[
+"E",
+"<b>Riverside Flea Market.</b> Saturdays and Sundays, 7 am to 2 pm. Secondhand clothes, tools and household goods. Anyone can rent a table to sell their own items for $15 a day."
+]
+]
+},
+"groups": [
+{
+"instr": "Look at the five markets, A to E. For which market are the following statements true? You may use any letter more than once.",
+"items": [
+{
+"kind": "match",
+"q": "It only takes place once a month.",
+"ans": [
+"C"
+],
+"expl": "'First Sunday of every month.'",
+"bn": "মাসে একবারই হয়: C।",
+"id": "RGT10_1",
+"n": 1
+},
+{
+"kind": "match",
+"q": "It is closed for part of the year.",
+"ans": [
+"D"
+],
+"expl": "'April to October only.'",
+"bn": "বছরের কিছু সময় বন্ধ থাকে: D।",
+"id": "RGT10_2",
+"n": 2
+},
+{
+"kind": "match",
+"q": "Members of the public can sell things there.",
+"ans": [
+"E"
+],
+"expl": "'Anyone can rent a table to sell their own items.'",
+"bn": "সাধারণ মানুষ জিনিস বিক্রি করতে পারে: E।",
+"id": "RGT10_3",
+"n": 3
+},
+{
+"kind": "match",
+"q": "It is open in the evening.",
+"ans": [
+"B"
+],
+"expl": "'5 pm to 11 pm.'",
+"bn": "সন্ধ্যায় খোলা থাকে: B।",
+"id": "RGT10_4",
+"n": 4
+},
+{
+"kind": "match",
+"q": "All the food is produced locally.",
+"ans": [
+"A"
+],
+"expl": "'All from farms within 50 kilometers.'",
+"bn": "সব খাবার স্থানীয়ভাবে উৎপাদিত: A।",
+"id": "RGT10_5",
+"n": 5
+},
+{
+"kind": "match",
+"q": "Visitors may need to bring money in notes and coins.",
+"ans": [
+"C"
+],
+"expl": "'Some take cash only.'",
+"bn": "নগদ টাকা আনতে হতে পারে: C।",
+"id": "RGT10_6",
+"n": 6
+},
+{
+"kind": "match",
+"q": "There is free entertainment for children.",
+"ans": [
+"D"
+],
+"expl": "'Free face painting for children.'",
+"bn": "শিশুদের জন্য বিনামূল্যে বিনোদন: D।",
+"id": "RGT10_7",
+"n": 7
+}
+],
+"options": [
+[
+"A",
+"Old Town Farmers' Market"
+],
+[
+"B",
+"Harbor Street Food Market"
+],
+[
+"C",
+"Station Square Antiques Fair"
+],
+[
+"D",
+"Green Park Crafts Market"
+],
+[
+"E",
+"Riverside Flea Market"
+]
+]
+}
+]
+},
+{
+"passage": {
+"title": "Section 1 (continued): CityBike: How the Scheme Works",
+"sub": null,
+"paras": [
+[
+"",
+"CityBike lets you rent a bicycle from any of our 120 docking stations across the city. To use the scheme, download the CityBike app and register with a credit or debit card. You must be at least 16 years old."
+],
+[
+"",
+"Choose between a pay-as-you-go plan, which costs $2 to unlock a bike plus 10 cents per minute, and an annual membership for $90, which includes unlimited rides of up to 45 minutes each."
+],
+[
+"",
+"When you finish your ride, return the bike to any docking station and wait for the green light, which confirms that it has been locked. If a station is full, the app will show you the nearest station with free spaces and give you an extra 15 minutes at no cost."
+],
+[
+"",
+"Helmets are not provided, but we strongly recommend wearing one. Bikes have lights that switch on automatically when you start riding."
+],
+[
+"",
+"If you notice a fault, report it in the app before you start your ride. Bikes not returned within 24 hours will be treated as stolen, and a charge of up to $500 may be made."
+]
+]
+},
+"groups": [
+{
+"instr": "Do the following statements agree with the information in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+"items": [
+{
+"kind": "tfng",
+"q": "A 15-year-old can register for CityBike.",
+"ans": [
+"FALSE"
+],
+"expl": "'You must be at least 16 years old.'",
+"bn": "১৫ বছর বয়সী নিবন্ধন করতে পারে: মিথ্যা।",
+"id": "RGT10_8",
+"n": 8
+},
+{
+"kind": "tfng",
+"q": "Pay-as-you-go riders pay a fee to unlock each bike.",
+"ans": [
+"TRUE"
+],
+"expl": "'Costs $2 to unlock a bike plus 10 cents per minute.'",
+"bn": "পে-অ্যাজ-ইউ-গো গ্রাহকরা প্রতিবার আনলক ফি দেন: সত্য।",
+"id": "RGT10_9",
+"n": 9
+},
+{
+"kind": "tfng",
+"q": "Annual members can ride for as long as they like without extra charges.",
+"ans": [
+"FALSE"
+],
+"expl": "Membership includes rides 'of up to 45 minutes each'.",
+"bn": "বার্ষিক সদস্যরা যতক্ষণ খুশি বিনা খরচে চালাতে পারেন: মিথ্যা।",
+"id": "RGT10_10",
+"n": 10
+},
+{
+"kind": "tfng",
+"q": "A green light shows that the bike has been locked correctly.",
+"ans": [
+"TRUE"
+],
+"expl": "'Wait for the green light, which confirms that it has been locked.'",
+"bn": "সবুজ আলো দেখায় সাইকেল ঠিকমতো লক হয়েছে: সত্য।",
+"id": "RGT10_11",
+"n": 11
+},
+{
+"kind": "tfng",
+"q": "Riders are charged for the extra time needed to find a free station.",
+"ans": [
+"FALSE"
+],
+"expl": "The app gives 'an extra 15 minutes at no cost'.",
+"bn": "খালি স্টেশন খুঁজতে বাড়তি সময়ের জন্য টাকা লাগে: মিথ্যা।",
+"id": "RGT10_12",
+"n": 12
+},
+{
+"kind": "tfng",
+"q": "Helmets can be borrowed at the larger docking stations.",
+"ans": [
+"FALSE"
+],
+"expl": "'Helmets are not provided.'",
+"bn": "বড় স্টেশনে হেলমেট ধার পাওয়া যায়: মিথ্যা।",
+"id": "RGT10_13",
+"n": 13
+},
+{
+"kind": "tfng",
+"q": "Most CityBike users are commuters.",
+"ans": [
+"NOT GIVEN"
+],
+"expl": "Who uses the scheme most is not stated.",
+"bn": "বেশিরভাগ ব্যবহারকারী অফিসযাত্রী কিনা: উল্লেখ নেই।",
+"id": "RGT10_14",
+"n": 14
+}
+]
+}
+]
+},
+{
+"passage": {
+"title": "Section 2: Setting Up Your IT Account",
+"sub": null,
+"paras": [
+[
+"",
+"On your first day, the IT service desk will give you a temporary password for your computer account. You must change it the first time you log in. Your new password must be at least 12 characters long and must not include your name."
+],
+[
+"",
+"For security, all staff use two-step verification. After entering your password, you will be asked to confirm your identity using the authenticator app on your work phone. If you do not have a work phone, a code can be sent to your personal mobile instead."
+],
+[
+"",
+"Your account gives you access to email, the shared drive and the staff website. Access to other systems, such as the finance or customer databases, must be requested by your line manager."
+],
+[
+"",
+"Never share your password with anyone, including IT staff, who will never ask for it. If you receive a suspicious email asking for your details, do not click any links; forward it to the security team and then delete it."
+],
+[
+"",
+"Files should be saved on the shared drive rather than on your computer, as the shared drive is backed up every night."
+]
+]
+},
+"groups": [
+{
+"instr": "Complete the sentences below. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the text for each answer.",
+"items": [
+{
+"kind": "gap",
+"q": "The temporary password must be changed the first time you ___.",
+"ans": [
+"log in",
+"login",
+"log on"
+],
+"expl": "'You must change it the first time you log in.'",
+"bn": "প্রথমবার লগ ইন করেই অস্থায়ী পাসওয়ার্ড বদলাতে হবে।",
+"id": "RGT10_15",
+"n": 15
+},
+{
+"kind": "gap",
+"q": "New passwords need at least ___ characters.",
+"ans": [
+"12",
+"twelve"
+],
+"expl": "'At least 12 characters long.'",
+"bn": "নতুন পাসওয়ার্ডে কমপক্ষে ১২টি অক্ষর।",
+"id": "RGT10_16",
+"n": 16
+},
+{
+"kind": "gap",
+"q": "Staff confirm their identity with the ___ on their work phone.",
+"ans": [
+"authenticator app"
+],
+"expl": "'Using the authenticator app on your work phone.'",
+"bn": "কাজের ফোনের অথেন্টিকেটর অ্যাপ দিয়ে পরিচয় নিশ্চিত করতে হয়।",
+"id": "RGT10_17",
+"n": 17
+},
+{
+"kind": "gap",
+"q": "Access to the finance database must be requested by your ___.",
+"ans": [
+"line manager"
+],
+"expl": "'Must be requested by your line manager.'",
+"bn": "ফাইন্যান্স ডেটাবেসে প্রবেশের অনুরোধ করবেন লাইন ম্যানেজার।",
+"id": "RGT10_18",
+"n": 18
+},
+{
+"kind": "gap",
+"q": "Suspicious emails should be forwarded to the ___.",
+"ans": [
+"security team"
+],
+"expl": "'Forward it to the security team.'",
+"bn": "সন্দেহজনক ইমেইল সিকিউরিটি টিমে পাঠাতে হবে।",
+"id": "RGT10_19",
+"n": 19
+},
+{
+"kind": "gap",
+"q": "The shared drive is backed up every ___.",
+"ans": [
+"night"
+],
+"expl": "'The shared drive is backed up every night.'",
+"bn": "শেয়ার্ড ড্রাইভ প্রতি রাতে ব্যাকআপ হয়।",
+"id": "RGT10_20",
+"n": 20
+}
+]
+}
+]
+},
+{
+"passage": {
+"title": "Section 2 (continued): Claiming Travel Expenses",
+"sub": null,
+"paras": [
+[
+"",
+"Staff traveling on company business can claim back reasonable costs. All trips must be approved by your manager before you book."
+],
+[
+"",
+"Train travel should be in standard class. First-class tickets are allowed only for journeys of more than three hours, or if they cost no more than a standard ticket."
+],
+[
+"",
+"If you use your own car, you can claim 45 cents per kilometer. Parking and road tolls can also be claimed, but parking fines cannot."
+],
+[
+"",
+"Hotels should be booked through the company's travel portal, which offers agreed rates. The maximum allowance for an evening meal is $40, and alcohol cannot be claimed."
+],
+[
+"",
+"Submit your claim within one month of the trip, attaching photographs of all receipts. Claims are paid with your monthly salary."
+]
+]
+},
+"groups": [
+{
+"instr": "Complete the notes below. Choose ONE WORD ONLY from the text for each answer.",
+"items": [
+{
+"kind": "gap",
+"q": "All trips need the manager's ___ before booking",
+"ans": [
+"approval"
+],
+"expl": "'Must be approved by your manager before you book.'",
+"bn": "বুকিংয়ের আগে ম্যানেজারের অনুমোদন লাগে।",
+"id": "RGT10_21",
+"n": 21
+},
+{
+"kind": "gap",
+"q": "Train travel should normally be in ___ class",
+"ans": [
+"standard"
+],
+"expl": "'Train travel should be in standard class.'",
+"bn": "ট্রেনে সাধারণত স্ট্যান্ডার্ড ক্লাসে যেতে হবে।",
+"id": "RGT10_22",
+"n": 22
+},
+{
+"kind": "gap",
+"q": "Own car: 45 cents per ___",
+"ans": [
+"kilometer",
+"kilometre"
+],
+"expl": "'You can claim 45 cents per kilometer.'",
+"bn": "নিজের গাড়ি: প্রতি কিলোমিটারে ৪৫ সেন্ট।",
+"id": "RGT10_23",
+"n": 23
+},
+{
+"kind": "gap",
+"q": "Parking ___ cannot be claimed",
+"ans": [
+"fines"
+],
+"expl": "'Parking fines cannot.'",
+"bn": "পার্কিং জরিমানা দাবি করা যায় না।",
+"id": "RGT10_24",
+"n": 24
+},
+{
+"kind": "gap",
+"q": "Book hotels through the travel ___",
+"ans": [
+"portal"
+],
+"expl": "'Through the company's travel portal.'",
+"bn": "হোটেল ট্রাভেল পোর্টালে বুক করতে হবে।",
+"id": "RGT10_25",
+"n": 25
+},
+{
+"kind": "gap",
+"q": "___ cannot be claimed with an evening meal",
+"ans": [
+"Alcohol"
+],
+"expl": "'Alcohol cannot be claimed.'",
+"bn": "রাতের খাবারের সাথে মদ দাবি করা যায় না।",
+"id": "RGT10_26",
+"n": 26
+},
+{
+"kind": "gap",
+"q": "Attach photographs of all ___",
+"ans": [
+"receipts"
+],
+"expl": "'Attaching photographs of all receipts.'",
+"bn": "সব রসিদের ছবি সংযুক্ত করুন।",
+"id": "RGT10_27",
+"n": 27
+}
+]
+}
+]
+},
+{
+"passage": {
+"title": "Section 3: Reading with the Fingers",
+"sub": null,
+"paras": [
+[
+"",
+"Louis Braille was born in 1809 in a small town near Paris, the son of a leather worker. When he was three years old, he was playing in his father's workshop when a sharp tool slipped and injured his eye. The wound became infected, the infection spread to his other eye, and by the age of five he was completely blind."
+],
+[
+"",
+"At ten, Braille won a place at the Royal Institute for Blind Youth in Paris, one of the first schools of its kind. Students there learned to read from books printed with large raised letters. These books were heavy and expensive, and reading them was slow, because it was difficult to tell many of the letters apart by touch. Writing was almost impossible."
+],
+[
+"",
+"In 1821, a former army captain named Charles Barbier visited the school. He had developed a system called 'night writing', which used raised dots and dashes so that soldiers could read messages in the dark without using a light that might reveal their position. The army had rejected it as too complicated, but Barbier hoped it might help blind people."
+],
+[
+"",
+"Braille, then only twelve, immediately saw the value of raised dots, but also the weaknesses of Barbier's system, whose symbols used up to twelve dots and represented sounds rather than letters. Over the next three years, he simplified it into a code based on a cell of just six dots, arranged in two columns of three. Each letter could be felt with a single touch of the fingertip. He published his system in 1829."
+],
+[
+"",
+"Surprisingly, the school was slow to accept it. Some teachers, who were themselves sighted, preferred raised letters that they could read with their eyes, and for a time the new system was even banned. Students, however, continued to use it secretly. Braille, who became a teacher at the school, died of tuberculosis in 1852, aged 43. Two years later, his system was officially adopted in France, and it gradually spread around the world."
+],
+[
+"",
+"Today, braille is used in dozens of languages and for music and mathematics. Although audio books and screen readers have reduced its use, many blind people argue that braille remains essential for literacy, because it allows readers to understand spelling and punctuation in a way that listening alone does not."
+]
+]
+},
+"groups": [
+{
+"instr": "Do the following statements agree with the information in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+"items": [
+{
+"kind": "tfng",
+"q": "Braille lost his sight in an accident at his father's workshop.",
+"ans": [
+"TRUE"
+],
+"expl": "A sharp tool injured his eye in his father's workshop, and he became blind after infection.",
+"bn": "বাবার কারখানায় দুর্ঘটনায় ব্রেইল দৃষ্টি হারান: সত্য।",
+"id": "RGT10_28",
+"n": 28
+},
+{
+"kind": "tfng",
+"q": "Books with raised letters were cheap to produce.",
+"ans": [
+"FALSE"
+],
+"expl": "'These books were heavy and expensive.'",
+"bn": "উঁচু অক্ষরের বই তৈরি সস্তা ছিল: মিথ্যা।",
+"id": "RGT10_29",
+"n": 29
+},
+{
+"kind": "tfng",
+"q": "The army adopted Barbier's night writing system.",
+"ans": [
+"FALSE"
+],
+"expl": "'The army had rejected it as too complicated.'",
+"bn": "সেনাবাহিনী বারবিয়ের পদ্ধতি গ্রহণ করেছিল: মিথ্যা।",
+"id": "RGT10_30",
+"n": 30
+},
+{
+"kind": "tfng",
+"q": "Barbier and Braille later worked together on the new code.",
+"ans": [
+"NOT GIVEN"
+],
+"expl": "Whether they worked together later is not mentioned.",
+"bn": "বারবিয়ে ও ব্রেইল পরে একসাথে কাজ করেছিলেন কিনা: উল্লেখ নেই।",
+"id": "RGT10_31",
+"n": 31
+},
+{
+"kind": "tfng",
+"q": "Each braille letter can be felt with one touch of a fingertip.",
+"ans": [
+"TRUE"
+],
+"expl": "'Each letter could be felt with a single touch of the fingertip.'",
+"bn": "প্রতিটি ব্রেইল অক্ষর আঙুলের এক স্পর্শে বোঝা যায়: সত্য।",
+"id": "RGT10_32",
+"n": 32
+},
+{
+"kind": "tfng",
+"q": "Braille's system was immediately welcomed by all teachers at the school.",
+"ans": [
+"FALSE"
+],
+"expl": "'The school was slow to accept it... for a time the new system was even banned.'",
+"bn": "সব শিক্ষক তৎক্ষণাৎ পদ্ধতিটি গ্রহণ করেন: মিথ্যা।",
+"id": "RGT10_33",
+"n": 33
+}
+]
+},
+{
+"instr": "Choose the correct letter, A, B, C or D.",
+"items": [
+{
+"kind": "mcq",
+"q": "Why did Barbier develop night writing?",
+"opts": [
+[
+"A",
+"to help blind children"
+],
+[
+"B",
+"so soldiers could read in the dark without a light"
+],
+[
+"C",
+"to write music"
+],
+[
+"D",
+"to save paper"
+]
+],
+"ans": [
+"B"
+],
+"expl": "'So that soldiers could read messages in the dark without using a light.'",
+"bn": "যাতে সৈন্যরা আলো ছাড়া অন্ধকারে পড়তে পারে।",
+"id": "RGT10_34",
+"n": 34
+},
+{
+"kind": "mcq",
+"q": "What was one weakness of Barbier's system?",
+"opts": [
+[
+"A",
+"It used only two dots."
+],
+[
+"B",
+"Its symbols used up to twelve dots and represented sounds."
+],
+[
+"C",
+"It could not be read at night."
+],
+[
+"D",
+"It was printed in ink."
+]
+],
+"ans": [
+"B"
+],
+"expl": "'Symbols used up to twelve dots and represented sounds rather than letters.'",
+"bn": "চিহ্নে বারোটি পর্যন্ত বিন্দু ও শব্দ, অক্ষর নয়।",
+"id": "RGT10_35",
+"n": 35
+},
+{
+"kind": "mcq",
+"q": "Why do many blind people say braille is still essential?",
+"opts": [
+[
+"A",
+"Audio books are too expensive."
+],
+[
+"B",
+"It helps readers understand spelling and punctuation."
+],
+[
+"C",
+"Screen readers are illegal."
+],
+[
+"D",
+"It is faster than listening."
+]
+],
+"ans": [
+"B"
+],
+"expl": "'It allows readers to understand spelling and punctuation in a way that listening alone does not.'",
+"bn": "বানান ও যতিচিহ্ন বুঝতে ব্রেইল দরকার।",
+"id": "RGT10_36",
+"n": 36
+}
+]
+},
+{
+"instr": "Complete the summary below. Choose ONE WORD AND/OR A NUMBER from the text for each answer.",
+"items": [
+{
+"kind": "gap",
+"q": "Braille's father was a ___ worker.",
+"ans": [
+"leather"
+],
+"expl": "'The son of a leather worker.'",
+"bn": "ব্রেইলের বাবা চামড়ার কারিগর ছিলেন।",
+"id": "RGT10_37",
+"n": 37
+},
+{
+"kind": "gap",
+"q": "Braille's code is based on a cell of ___ dots.",
+"ans": [
+"six",
+"6"
+],
+"expl": "'A cell of just six dots.'",
+"bn": "ব্রেইল কোড ছয় বিন্দুর ঘরে ভিত্তি করে।",
+"id": "RGT10_38",
+"n": 38
+},
+{
+"kind": "gap",
+"q": "He published his system in ___.",
+"ans": [
+"1829"
+],
+"expl": "'He published his system in 1829.'",
+"bn": "তিনি ১৮২৯ সালে পদ্ধতিটি প্রকাশ করেন।",
+"id": "RGT10_39",
+"n": 39
+},
+{
+"kind": "gap",
+"q": "Braille died of ___ in 1852.",
+"ans": [
+"tuberculosis"
+],
+"expl": "'Died of tuberculosis in 1852.'",
+"bn": "ব্রেইল ১৮৫২ সালে যক্ষ্মায় মারা যান।",
+"id": "RGT10_40",
+"n": 40
+}
+]
+}
+]
+}
+]
 }
 ]
 },
@@ -22492,6 +24904,52 @@ window.IELTS = {
 "model": "The diagram illustrates the stages involved in making instant coffee, from harvesting the coffee cherries to packing the final product.\n\nOverall, there are seven main stages. The process begins with agricultural steps on the farm, continues with roasting and grinding, and ends in a factory where liquid coffee is turned into granules and packed.\n\nFirst, the coffee cherries are picked from the plants. The beans are then removed from the cherries and spread out to dry in the sun. Once dry, they are roasted in large ovens, which gives them their dark color and flavor, and afterwards they are ground into a fine powder.\n\nIn the next stage, hot water is added to the ground coffee to produce a strong liquid. This liquid is then dried, either by freezing it or by spraying it into hot air, which turns it into small granules. Finally, the granules are packed into jars, ready to be sold.",
 "tips": "<b>Structure:</b> 1) paraphrase the question; 2) an overview of the 2 or 3 main trends (no numbers needed here); 3) two body paragraphs with key figures and comparisons. <b>Do not</b> give opinions or explain causes. Use a range of comparison language: <i>rose sharply, remained stable, twice as high as, the largest share</i>. Aim for 170 to 190 words.",
 "bn": "প্রশ্ন: ইনস্ট্যান্ট কফি তৈরির ধাপের ডায়াগ্রাম বর্ণনা। ধাপগুলো ক্রমানুসারে লিখুন, passive voice (are picked, is added) এবং first, then, finally ব্যবহার করুন।"
+},
+{
+"id": "WA10",
+"task": 1,
+"title": "Task 1 (Academic): A town then and now",
+"prompt": "The table below summarizes how the village of Fenton changed between 2000 and today.",
+"instr": "Summarize the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+"visual": {
+"type": "table",
+"title": "Fenton village: main features in 2000 and today",
+"head": [
+"Area",
+"2000",
+"Today"
+],
+"rows": [
+[
+"North of the main road",
+"Farmland",
+"Housing estate (120 homes)"
+],
+[
+"Main road",
+"Two-lane road through the center",
+"Bypass built to the east; old road is now a pedestrian street"
+],
+[
+"Village center",
+"Small shop and post office",
+"Supermarket, café and health center"
+],
+[
+"South-west",
+"Woodland",
+"Woodland (unchanged) with a new footpath"
+],
+[
+"East",
+"Fields",
+"Bypass and a small industrial park"
+]
+]
+},
+"model": "The table compares the main features of the village of Fenton in 2000 and today.\n\nOverall, Fenton has developed from a small farming village into a larger settlement with more housing, services and employment, while traffic has been moved away from the center. Only the woodland has remained largely unchanged.\n\nThe most significant change has taken place north of the main road, where farmland has been replaced by a housing estate of 120 homes. To the east, the fields have also disappeared, making way for a bypass and a small industrial park.\n\nAs a result of the bypass, the old two-lane road that once ran through the center has been turned into a pedestrian street. The village center itself has expanded considerably: in 2000 it had only a small shop and a post office, but it now contains a supermarket, a café and a health center. The woodland in the south-west has been kept, and the only addition there is a new footpath.",
+"tips": "<b>Structure:</b> 1) paraphrase the question; 2) an overview of the 2 or 3 main trends (no numbers needed here); 3) two body paragraphs with key figures and comparisons. <b>Do not</b> give opinions or explain causes. Use a range of comparison language: <i>rose sharply, remained stable, twice as high as, the largest share</i>. Aim for 170 to 190 words.",
+"bn": "প্রশ্ন: ফেন্টন গ্রামের 2000 ও বর্তমান অবস্থার তুলনা (ম্যাপ-ধরনের প্রশ্ন, এখানে টেবিল আকারে)। passive voice ব্যবহার করুন: has been replaced, has been turned into।"
 }
 ],
 "gt1": [
@@ -22593,6 +25051,17 @@ window.IELTS = {
 "model": "Dear Editor,\n\nI am writing to express my concern about the council's plan to close Green Lane Park and replace it with a car park.\n\nThe park is used by a wide range of people every day. In the mornings, older residents walk there and meet friends on the benches, and after school it is full of children playing on the swings and football field. At weekends, families have picnics and local clubs hold events. For many people living in flats without gardens, it is the only green space they can easily reach.\n\nI strongly disagree with the plan because losing the park would harm both the health and the sense of community in our neighborhood. More parking would also bring more traffic and pollution to streets that are already busy, and it would encourage people to drive rather than walk or take the bus.\n\nIf more parking is truly needed, the council could instead build a multi-story car park on the empty land behind the shopping center, which has been unused for years.\n\nYours faithfully,\nKarim Uddin",
 "tips": "<b>Structure:</b> greeting, purpose in the first lines, one paragraph for each bullet point, a clear closing. Match the tone: formal (Dear Sir or Madam / Yours faithfully), semi-formal (Dear Mr Brown / Yours sincerely), informal (Hi Sam / Best wishes). Cover <b>all three bullet points</b> fully. Aim for 160 to 190 words.",
 "bn": "প্রশ্ন: পার্ক বন্ধ করে পার্কিং বানানোর পরিকল্পনার বিরুদ্ধে স্থানীয় পত্রিকায় চিঠি। আনুষ্ঠানিক (Dear Editor / Yours faithfully): ব্যবহার, আপত্তির কারণ, বিকল্প প্রস্তাব।"
+},
+{
+"id": "WG10",
+"task": 1,
+"title": "Task 1 (General): Thanking a host family",
+"visual": null,
+"prompt": "You recently stayed with a family in another country while you were studying there. Write a letter to the family. In your letter:<ul><li>thank them for their hospitality</li><li>describe something you especially enjoyed during your stay</li><li>invite them to visit you</li></ul>Begin your letter: <i>Dear ...,</i>",
+"instr": "Write at least 150 words. You do NOT need to write any addresses.",
+"model": "Dear Mr and Mrs Walker,\n\nI arrived home safely last week, and I wanted to write straight away to thank you both for making my three months in Brighton so special. From the first evening, when you met me at the station in the rain, you made me feel like part of the family rather than a guest.\n\nOf all the wonderful moments, I think I enjoyed our Sunday walks along the cliffs most of all. I loved listening to Mr Walker's stories about the town's history, and I will never forget the picnic we had when we finally saw the seals. Your Sunday roasts were also a highlight, and I have already tried to cook one for my parents, although it was not as good as yours!\n\nI would be delighted if you could come and visit me in Dhaka one day. The best time would be between November and February, when the weather is cool and dry. You would be very welcome to stay with my family, and I would love to show you our city and take you to try some of our food.\n\nWith warmest wishes and thanks,\nTanvir",
+"tips": "<b>Structure:</b> greeting, purpose in the first lines, one paragraph for each bullet point, a clear closing. Match the tone: formal (Dear Sir or Madam / Yours faithfully), semi-formal (Dear Mr Brown / Yours sincerely), informal (Hi Sam / Best wishes). Cover <b>all three bullet points</b> fully. Aim for 160 to 190 words.",
+"bn": "প্রশ্ন: হোস্ট পরিবারকে ধন্যবাদ জানিয়ে অনানুষ্ঠানিক চিঠি। ধন্যবাদ, বিশেষ ভালো লাগা স্মৃতি ও আমন্ত্রণ, তিনটিই বিস্তারিত লিখুন।"
 }
 ],
 "t2": [
@@ -22694,6 +25163,17 @@ window.IELTS = {
 "model": "In many countries, it is now common for children of nine or ten to own a smartphone. While some people see this as a danger to children's development, others argue that phones have become essential. In my view, phones are useful for older children, but their use by younger children should be limited and supervised.\n\nThose who think smartphones are harmful point to several risks. Children may spend hours on games and social media instead of playing outside, reading or sleeping. Some studies have linked heavy social media use with anxiety and low self-esteem, particularly among teenage girls. There are also dangers online, such as contact with strangers and exposure to unsuitable content.\n\nOn the other hand, supporters argue that a phone helps parents stay in touch with their children, especially when they travel to school alone. Phones also give access to useful learning tools, from dictionaries to educational apps, and children without them may feel excluded from their friends' conversations and plans.\n\nI believe both views contain some truth, which is why the age and the rules matter more than the phone itself. A basic phone for calls and messages can meet safety needs for younger children, while a smartphone could be introduced in the teenage years with clear limits on screen time and the apps that can be used. Parents also need to set a good example by not using their own phones constantly.\n\nIn conclusion, smartphones are neither simply harmful nor simply necessary. With sensible limits and parental guidance, children can enjoy their benefits while avoiding the most serious risks.",
 "tips": "<b>Structure:</b> introduction (paraphrase + clear position), two body paragraphs (one main idea each, explained and supported with an example), conclusion (restate your position). Answer every part of the question. Use linking words naturally, not mechanically, and vary sentence structures. Aim for 270 to 300 words in 40 minutes.",
 "bn": "প্রশ্ন: শিশুদের স্মার্টফোন ক্ষতিকর নাকি প্রয়োজনীয়, দুই মত আলোচনা করে নিজের মত। প্রতিটি মতের জন্য আলাদা অনুচ্ছেদ এবং শেষে স্পষ্ট অবস্থান দিন।"
+},
+{
+"id": "WT10",
+"task": 2,
+"title": "Task 2: Older people and technology (problem and solution)",
+"visual": null,
+"prompt": "Many older people find it difficult to use modern technology such as smartphones and online services. What problems does this cause, and what can be done to help them?",
+"instr": "Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+"model": "As more and more services move online, from banking to booking a doctor's appointment, people who are not comfortable with technology risk being left behind. Many of these people are older. This essay will outline the main problems this causes and suggest some practical solutions.\n\nThe first problem is access to essential services. When banks close branches and government offices ask people to apply online, older people who cannot use the internet may struggle to manage their money or receive benefits they are entitled to. They may also pay more, because the cheapest prices for energy, insurance or travel are often available only online.\n\nA second problem is isolation. In recent years, many families have kept in touch through video calls and messaging apps. Older people who cannot use these tools may feel cut off from their children and grandchildren, especially if they live far away. Finally, a lack of digital skills can make older people more vulnerable to online fraud.\n\nSeveral steps could help. Libraries and community centers can offer free, patient training in small groups, ideally led by volunteers, including young people. Technology companies should design devices and websites that are simple to use, with larger text and clear instructions. Most importantly, governments and businesses should continue to provide non-digital alternatives, such as telephone lines and face-to-face services, so that no one is forced online.\n\nIn conclusion, the digital gap can leave older people without access to services, contact with family and protection from fraud. Training, better design and keeping offline options available would allow them to benefit from technology rather than be excluded by it.",
+"tips": "<b>Structure:</b> introduction (paraphrase + clear position), two body paragraphs (one main idea each, explained and supported with an example), conclusion (restate your position). Answer every part of the question. Use linking words naturally, not mechanically, and vary sentence structures. Aim for 270 to 300 words in 40 minutes.",
+"bn": "প্রশ্ন: বয়স্কদের প্রযুক্তি ব্যবহারে অসুবিধা, সমস্যা ও সমাধান। এক অনুচ্ছেদে সমস্যা (সেবা, একাকিত্ব, প্রতারণা), আরেকটিতে সমাধান লিখুন।"
 }
 ]
 },
@@ -23173,6 +25653,59 @@ window.IELTS = {
 ],
 "words": "<i>get to know</i>, <i>neighborly ties</i>, <i>shared spaces</i>, <i>the same faces</i>, <i>trust tends to grow</i>",
 "bn": "পার্ট 3: সম্প্রদায়ের জীবন নিয়ে আলোচনা। শহর ও গ্রামের তুলনা করুন এবং বাস্তব প্রস্তাব দিন।"
+}
+},
+{
+"id": "S10",
+"title": "Set 10: Work and study, a goal you achieved, success and ambition",
+"p1": {
+"topic": "Work or study",
+"qs": [
+"Do you work or are you a student?",
+"Why did you choose that job or subject?",
+"What do you enjoy most about it?",
+"Is there anything you find difficult?",
+"What would you like to do in the future?"
+],
+"sample": [
+"<b>Q: Why did you choose your subject?</b> I chose civil engineering mainly because I've always been curious about how big structures like bridges stay up. My uncle is an engineer, too, and visiting his building sites when I was younger made it seem like a real, practical career.",
+"<b>Q: Is there anything you find difficult?</b> Balancing everything, to be honest. The course has a lot of lab work and group projects, so managing my time and still getting enough sleep is a constant challenge."
+],
+"words": "<i>mainly because</i>, <i>curious about</i>, <i>to be honest</i>, <i>balancing everything</i>, <i>a constant challenge</i>",
+"bn": "পার্ট 1: কাজ বা পড়াশোনা নিয়ে সহজ প্রশ্ন। কারণ ও ব্যক্তিগত উদাহরণ দিয়ে উত্তর দিন।"
+},
+"p2": {
+"topic": "A goal you achieved",
+"card": "Describe a goal you worked hard to achieve.",
+"bullets": [
+"what the goal was",
+"why you set it",
+"what you did to achieve it"
+],
+"last": "and explain how you felt when you achieved it.",
+"sample": [
+"I'd like to talk about getting a scholarship for my undergraduate studies, which was the biggest goal I've ever set myself.",
+"My family couldn't easily afford university fees, and I knew that without financial support I might have to delay my studies or work full-time instead. So, in my final year of school, I decided that winning a scholarship was my main priority.",
+"To achieve it, I made a strict study timetable and followed it for almost a year. I joined a study group with three friends, practiced past exam papers every weekend and asked my teachers for extra feedback on my essays. I also had to prepare for an interview, so I practiced answering questions in English with my older cousin, who had been through the same process.",
+"When I received the email saying I had been awarded the scholarship, I couldn't believe it at first. I read it three times before telling my parents. I felt proud, but mostly relieved, because I knew it would make my family's life much easier. It also taught me that long-term effort really does pay off."
+],
+"words": "<i>set myself a goal</i>, <i>my main priority</i>, <i>a strict timetable</i>, <i>been through the same process</i>, <i>pay off</i>",
+"bn": "পার্ট 2: কঠোর পরিশ্রমে অর্জিত একটি লক্ষ্যের বর্ণনা: লক্ষ্য কী, কেন, কী করেছেন, অর্জনের পর অনুভূতি। 1 থেকে 2 মিনিট বলুন।"
+},
+"p3": {
+"topic": "Success and ambition",
+"qs": [
+"What does success mean to you?",
+"Is it good for young people to be very ambitious?",
+"Do people in your country value success at work more than happiness?",
+"Is luck as important as hard work?"
+],
+"sample": [
+"<b>Q: Is it good to be very ambitious?</b> Ambition is generally positive, because it pushes young people to develop their skills and aim high. But if it becomes extreme, it can lead to stress and a fear of failure. I think the healthiest ambition is one that focuses on growth, not just on being better than others.",
+"<b>Q: Is luck as important as hard work?</b> I'd say both matter. Luck, like the family you're born into or meeting the right person at the right time, can open doors. But hard work determines whether you're ready to walk through those doors when they open."
+],
+"words": "<i>aim high</i>, <i>a fear of failure</i>, <i>focuses on growth</i>, <i>open doors</i>, <i>walk through those doors</i>",
+"bn": "পার্ট 3: সাফল্য ও উচ্চাকাঙ্ক্ষা নিয়ে আলোচনা। দুই দিক বিবেচনা করে নিজের ভারসাম্যপূর্ণ মত দিন।"
 }
 }
 ]
