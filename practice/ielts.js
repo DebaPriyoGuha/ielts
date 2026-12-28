@@ -32,12 +32,9 @@ let VOICES = [];
 function loadVoices() { try { VOICES = (speechSynthesis.getVoices() || []).filter(v => /^en/i.test(v.lang)); } catch (e) { VOICES = []; } }
 try { loadVoices(); speechSynthesis.onvoiceschanged = loadVoices; } catch (e) {}
 function voiceFor(gender, idx) {
+  if (window.PracticeVoice) return PracticeVoice.pick(gender, idx, "en-GB");
   if (!VOICES.length) return null;
-  const female = /zira|hazel|susan|aria|jenny|libby|sonia|female|samantha|karen|catherine|linda|eva|emma|natasha|clara/i;
-  const male = /david|mark|george|guy|ryan|male|daniel|james|richard|william|thomas|brian|christopher/i;
-  const pool = VOICES.filter(v => (gender === "f" ? female : male).test(v.name));
-  const list = pool.length ? pool : VOICES;
-  return list[idx % list.length];
+  return VOICES[idx % VOICES.length];
 }
 function speak(text) {
   try { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(text); u.lang = "en-GB"; u.rate = 0.9; const v = voiceFor("f", 0); if (v) u.voice = v; speechSynthesis.speak(u); }
@@ -47,6 +44,7 @@ function speak(text) {
 const AUDIO = { playing: false, idx: 0, part: null, onEnd: null };
 function playScript(part, from, onEnd) {
   try { speechSynthesis.cancel(); } catch (e) { alert("This browser cannot play audio. Try Chrome or Edge."); return; }
+  if (window.PracticeVoice) PracticeVoice.setVariant(Math.max(0, (D.listening || []).findIndex(t => (t.parts || []).includes(part))));  /* each test has its own voices */
   AUDIO.playing = true; AUDIO.part = part; AUDIO.idx = from || 0; AUDIO.onEnd = onEnd || null;
   const names = Object.keys(part.speakers || {});
   const next = () => {
@@ -58,7 +56,8 @@ function playScript(part, from, onEnd) {
     const sameG = names.filter(n => (part.speakers[n] || "f") === g);
     const v = voiceFor(g, Math.max(0, sameG.indexOf(spk)));
     if (v) u.voice = v;
-    u.lang = v ? v.lang : "en-GB"; u.rate = 0.92; u.pitch = g === "f" ? 1.05 + 0.1 * Math.max(0, sameG.indexOf(spk)) : 0.95 - 0.1 * Math.max(0, sameG.indexOf(spk));
+    const nat = v && /natural|neural|online|google/i.test(v.name), k = Math.max(0, sameG.indexOf(spk));
+    u.lang = v ? v.lang : "en-GB"; u.rate = nat ? 0.95 : 0.92; u.pitch = nat && !k ? 1 : g === "f" ? 1.05 + 0.1 * k : 0.95 - 0.1 * k;
     u.onend = () => { AUDIO.idx++; updateAudioUI(); setTimeout(next, 350); };
     u.onerror = () => { AUDIO.idx++; setTimeout(next, 100); };
     speechSynthesis.speak(u); updateAudioUI();
@@ -198,7 +197,7 @@ function showRunner(reveal) {
       ${T.practice || reveal ? `<button class="btn" onclick="AUDIO.pausedAt=null;playScript(curTest().parts[S.current.part],0)">▶ Play from start</button> <button class="btn alt" onclick="pauseAudio()">⏸ Pause</button> <button class="btn alt" onclick="resumeAudio()">▶ Resume</button> <button class="btn alt" onclick="backLine()">⏮ Back one line</button> <button class="btn alt" onclick="AUDIO.pausedAt=null;stopAudio()">■ Stop</button>`
         : heard ? `<span class="note">You have already heard this part. In the real test, audio plays only once.</span>`
         : `<button class="btn" onclick="S.current.heard[S.current.part]=1;save();playScript(curTest().parts[S.current.part],0);showRunnerKeepAudio()">▶ Play (once)</button>`}
-      <span id="audioState" class="small"></span>
+      <span id="audioState" class="small"></span>${window.PracticeVoice && (T.practice || reveal) ? `<details class="voices"><summary class="small">🗣️ Voices</summary>${PracticeVoice.settingsHTML()}</details>` : ""}
       ${reveal ? `<details class="script"><summary>Show audio script</summary>${P.script.map(([s, t]) => `<p><b>${esc(s)}:</b> ${esc(t)}</p>`).join("")}</details>` : ""}</div>`;
   }
   const qs = P.groups.map(g => groupHTML(g, T.ans, reveal)).join("");
@@ -408,7 +407,7 @@ function copyCoffee(b) {
 document.addEventListener("keydown", e => { if (e.key === "Escape") closeCoffee(); });
 
 /* ---------- update checker ---------- */
-const APP_VERSION = "2026.12.20.5";
+const APP_VERSION = "2026.12.29.1";
 const REPO = "ielts";
 const ONLINE_URL = "https://debapriyoguha.github.io/ielts/practice/";
 const ZIP_URL = "https://github.com/DebaPriyoGuha/ielts/releases/latest/download/ielts-practice.zip";
