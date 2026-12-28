@@ -6663,6 +6663,898 @@ window.IELTS = {
 ]
 }
 ]
+},
+{
+"id": "L8",
+"title": "Test 8",
+"parts": [
+{
+"title": "Part 1: Reporting a lost bag",
+"context": "A woman calls a train company's lost property office about a bag she left on a train.",
+"speakers": {
+"Officer": "m",
+"Ms Chen": "f"
+},
+"script": [
+[
+"Officer",
+"Lost property office, good morning."
+],
+[
+"Ms Chen",
+"Hello. I think I left my bag on a train yesterday evening."
+],
+[
+"Officer",
+"I'm sorry to hear that. Let me take some details. What's your name?"
+],
+[
+"Ms Chen",
+"Lily Chen. That's C, H, E, N."
+],
+[
+"Officer",
+"And which train were you on?"
+],
+[
+"Ms Chen",
+"The 6.40 from Central Station to Kingsport. I got off at Ashford, which is the fourth stop."
+],
+[
+"Officer",
+"Can you describe the bag?"
+],
+[
+"Ms Chen",
+"It's a small backpack, dark green, with a brown leather strap on the top."
+],
+[
+"Officer",
+"What was inside it?"
+],
+[
+"Ms Chen",
+"A laptop, which is the main thing I'm worried about, a blue umbrella and a book. Oh, and my glasses in a black case."
+],
+[
+"Officer",
+"Was there anything with your name on it?"
+],
+[
+"Ms Chen",
+"Yes, the book has my name written inside the front cover."
+],
+[
+"Officer",
+"Good. Where were you sitting?"
+],
+[
+"Ms Chen",
+"In the front carriage, near the door. I put the bag on the luggage rack above my seat."
+],
+[
+"Officer",
+"Right. Items found on trains usually arrive here within two days. If we find it, you'll need to collect it in person from our office at Central Station and bring some photo ID."
+],
+[
+"Ms Chen",
+"Is there a charge?"
+],
+[
+"Officer",
+"There's a handling fee of five pounds for items like bags. What's the best number to contact you on?"
+],
+[
+"Ms Chen",
+"My mobile is 07954 228 613."
+],
+[
+"Officer",
+"Thank you. Your reference number is LP 4471. Please quote that if you call again."
+]
+],
+"groups": [
+{
+"instr": "Questions 1 to 10. Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+"items": [
+{
+"kind": "gap",
+"q": "Name: Lily ___",
+"ans": [
+"Chen"
+],
+"expl": "She spells it: C, H, E, N.",
+"bn": "নাম লিলি চেন।",
+"id": "L8_1",
+"n": 1
+},
+{
+"kind": "gap",
+"q": "Train time: ___ from Central Station",
+"ans": [
+"6.40",
+"6:40"
+],
+"expl": "'The 6.40 from Central Station.'",
+"bn": "ট্রেন সেন্ট্রাল স্টেশন থেকে ৬টা ৪০।",
+"id": "L8_2",
+"n": 2
+},
+{
+"kind": "gap",
+"q": "Got off at: ___",
+"ans": [
+"Ashford"
+],
+"expl": "'I got off at Ashford.'",
+"bn": "নেমেছিলেন অ্যাশফোর্ডে।",
+"id": "L8_3",
+"n": 3
+},
+{
+"kind": "gap",
+"q": "Bag: small dark green ___",
+"ans": [
+"backpack"
+],
+"expl": "'It's a small backpack, dark green.'",
+"bn": "ব্যাগ: ছোট গাঢ় সবুজ ব্যাকপ্যাক।",
+"id": "L8_4",
+"n": 4
+},
+{
+"kind": "gap",
+"q": "Strap made of brown ___",
+"ans": [
+"leather"
+],
+"expl": "'A brown leather strap on the top.'",
+"bn": "স্ট্র্যাপ বাদামি চামড়ার।",
+"id": "L8_5",
+"n": 5
+},
+{
+"kind": "gap",
+"q": "Contents: laptop, blue ___, book, glasses",
+"ans": [
+"umbrella"
+],
+"expl": "'A blue umbrella.'",
+"bn": "ভেতরে নীল ছাতা।",
+"id": "L8_6",
+"n": 6
+},
+{
+"kind": "gap",
+"q": "Name written inside the ___",
+"ans": [
+"book"
+],
+"expl": "'The book has my name written inside.'",
+"bn": "বইয়ের ভেতরে নাম লেখা।",
+"id": "L8_7",
+"n": 7
+},
+{
+"kind": "gap",
+"q": "Bag was on the luggage rack in the ___ carriage",
+"ans": [
+"front"
+],
+"expl": "'In the front carriage, near the door.'",
+"bn": "সামনের বগিতে লাগেজ র‍্যাকে।",
+"id": "L8_8",
+"n": 8
+},
+{
+"kind": "gap",
+"q": "Handling fee: £___",
+"ans": [
+"5",
+"five"
+],
+"expl": "'A handling fee of five pounds.'",
+"bn": "হ্যান্ডলিং ফি ৫ পাউন্ড।",
+"id": "L8_9",
+"n": 9
+},
+{
+"kind": "gap",
+"q": "Reference number: LP ___",
+"ans": [
+"4471"
+],
+"expl": "'Your reference number is LP 4471.'",
+"bn": "রেফারেন্স নম্বর LP 4471।",
+"id": "L8_10",
+"n": 10
+}
+]
+}
+]
+},
+{
+"title": "Part 2: A guide to the city's summer festival",
+"context": "A festival organizer talks about this year's summer festival on local radio.",
+"speakers": {
+"Organizer": "f"
+},
+"script": [
+[
+"Organizer",
+"Thanks for having me. This year's summer festival runs for ten days, starting on the first Friday of July, and it's bigger than ever, with over two hundred events."
+],
+[
+"Organizer",
+"The biggest change this year is location. In the past, everything happened in Central Park, but this year events are spread across five areas of the city, so more neighborhoods can take part."
+],
+[
+"Organizer",
+"Most events are free. The only ones you have to pay for are the evening concerts at the open-air theater, and tickets for those go on sale online next Monday. Last year they sold out in a single day, so I'd advise people to book early."
+],
+[
+"Organizer",
+"We've also listened to feedback about rubbish. This year there'll be no plastic cups or plates at any food stall. Instead, we're asking people to bring their own bottles, and there'll be free water refill points across the city."
+],
+[
+"Organizer",
+"Let me run through the main events by area. In the Old Town, there's the street theater program, with performers from twelve countries. Down at the harbor, you can see the boat parade on the opening Saturday. The University Quarter is hosting the science fair, which is aimed at families with children. Riverside Park is where you'll find the food market, with dishes from over thirty local restaurants. And finally, the North Hill area will host the outdoor film screenings on the last three evenings."
+]
+],
+"groups": [
+{
+"instr": "Questions 11 to 15. Choose the correct letter, A, B or C.",
+"items": [
+{
+"kind": "mcq",
+"q": "How long does the festival last?",
+"opts": [
+[
+"A",
+"seven days"
+],
+[
+"B",
+"ten days"
+],
+[
+"C",
+"two weeks"
+]
+],
+"ans": [
+"B"
+],
+"expl": "'This year's summer festival runs for ten days.'",
+"bn": "উৎসব দশ দিন চলে।",
+"id": "L8_11",
+"n": 11
+},
+{
+"kind": "mcq",
+"q": "What is the biggest change this year?",
+"opts": [
+[
+"A",
+"Events are spread across the city."
+],
+[
+"B",
+"All events are free."
+],
+[
+"C",
+"It starts in August."
+]
+],
+"ans": [
+"A"
+],
+"expl": "'Events are spread across five areas of the city.'",
+"bn": "এ বছর অনুষ্ঠান শহরের পাঁচটি এলাকায় ছড়ানো।",
+"id": "L8_12",
+"n": 12
+},
+{
+"kind": "mcq",
+"q": "Which events must people pay for?",
+"opts": [
+[
+"A",
+"the food market"
+],
+[
+"B",
+"the evening concerts"
+],
+[
+"C",
+"the street theater"
+]
+],
+"ans": [
+"B"
+],
+"expl": "'The only ones you have to pay for are the evening concerts.'",
+"bn": "শুধু সন্ধ্যার কনসার্টে টাকা লাগে।",
+"id": "L8_13",
+"n": 13
+},
+{
+"kind": "mcq",
+"q": "What happened to concert tickets last year?",
+"opts": [
+[
+"A",
+"They were free."
+],
+[
+"B",
+"They sold out in one day."
+],
+[
+"C",
+"They were sold only at the gate."
+]
+],
+"ans": [
+"B"
+],
+"expl": "'Last year they sold out in a single day.'",
+"bn": "গত বছর টিকিট এক দিনে শেষ হয়েছিল।",
+"id": "L8_14",
+"n": 14
+},
+{
+"kind": "mcq",
+"q": "What are visitors asked to bring?",
+"opts": [
+[
+"A",
+"their own plates"
+],
+[
+"B",
+"their own bottles"
+],
+[
+"C",
+"their own chairs"
+]
+],
+"ans": [
+"B"
+],
+"expl": "'We're asking people to bring their own bottles.'",
+"bn": "দর্শনার্থীদের নিজের বোতল আনতে বলা হয়েছে।",
+"id": "L8_15",
+"n": 15
+}
+]
+},
+{
+"instr": "Questions 16 to 20. Where will each event take place? Choose the correct letter, A to G.",
+"items": [
+{
+"kind": "match",
+"q": "Street theater",
+"ans": [
+"A"
+],
+"expl": "'In the Old Town, there's the street theater program.'",
+"bn": "রাস্তার নাটক ওল্ড টাউনে।",
+"id": "L8_16",
+"n": 16
+},
+{
+"kind": "match",
+"q": "Boat parade",
+"ans": [
+"B"
+],
+"expl": "'Down at the harbor, you can see the boat parade.'",
+"bn": "নৌকা শোভাযাত্রা বন্দরে।",
+"id": "L8_17",
+"n": 17
+},
+{
+"kind": "match",
+"q": "Science fair",
+"ans": [
+"D"
+],
+"expl": "'The University Quarter is hosting the science fair.'",
+"bn": "বিজ্ঞান মেলা ইউনিভার্সিটি কোয়ার্টারে।",
+"id": "L8_18",
+"n": 18
+},
+{
+"kind": "match",
+"q": "Food market",
+"ans": [
+"E"
+],
+"expl": "'Riverside Park is where you'll find the food market.'",
+"bn": "খাবারের বাজার রিভারসাইড পার্কে।",
+"id": "L8_19",
+"n": 19
+},
+{
+"kind": "match",
+"q": "Film screenings",
+"ans": [
+"F"
+],
+"expl": "'The North Hill area will host the outdoor film screenings.'",
+"bn": "চলচ্চিত্র প্রদর্শনী নর্থ হিলে।",
+"id": "L8_20",
+"n": 20
+}
+],
+"options": [
+[
+"A",
+"Old Town"
+],
+[
+"B",
+"the harbor"
+],
+[
+"C",
+"Central Park"
+],
+[
+"D",
+"University Quarter"
+],
+[
+"E",
+"Riverside Park"
+],
+[
+"F",
+"North Hill"
+],
+[
+"G",
+"the train station"
+]
+]
+}
+]
+},
+{
+"title": "Part 3: Choosing a dissertation topic",
+"context": "A student, Ben, discusses his dissertation plans with his tutor, Dr Ahmed, and a classmate, Zara.",
+"speakers": {
+"Dr Ahmed": "f",
+"Ben": "m",
+"Zara": "f"
+},
+"script": [
+[
+"Dr Ahmed",
+"So, Ben, have you decided on a topic for your geography dissertation?"
+],
+[
+"Ben",
+"Nearly. I'm interested in flooding in our city. I'd like to look at how new housing developments affect flood risk."
+],
+[
+"Dr Ahmed",
+"That's very relevant. What made you choose it?"
+],
+[
+"Ben",
+"Partly because my own street flooded two winters ago. But mainly because there's good local data available from the council."
+],
+[
+"Zara",
+"I did something similar last year for a project. The council's flood maps are very detailed, but they're not easy to understand at first."
+],
+[
+"Dr Ahmed",
+"Ben, you'll need to narrow the topic. The whole city is too big for a dissertation."
+],
+[
+"Ben",
+"I was thinking of comparing two neighborhoods: one with a lot of new building and one that's hardly changed."
+],
+[
+"Dr Ahmed",
+"Good. That gives you a clear comparison. How will you collect your own data?"
+],
+[
+"Ben",
+"I'll do a survey of residents about their experience of flooding, and I'd also like to interview a planner at the council."
+],
+[
+"Zara",
+"Try to arrange the interview early. When I did mine, it took six weeks to get an appointment."
+],
+[
+"Dr Ahmed",
+"That's good advice. And remember that your literature review needs to be finished by the end of January. The full draft is due in April."
+],
+[
+"Ben",
+"What length should the dissertation be?"
+],
+[
+"Dr Ahmed",
+"Ten thousand words, not including the appendices and references. Zara, you might show Ben how you organized your survey questions."
+],
+[
+"Zara",
+"Sure. The main lesson I learned was to test the questions on a few friends first. Some of mine were confusing."
+]
+],
+"groups": [
+{
+"instr": "Questions 21 and 22. Choose TWO letters, A to E. Which TWO reasons does Ben give for choosing his topic?",
+"items": [
+{
+"kind": "multi2",
+"q": "Which TWO reasons does Ben give?",
+"opts": [
+[
+"A",
+"His own street flooded."
+],
+[
+"B",
+"His tutor suggested it."
+],
+[
+"C",
+"Good local data is available."
+],
+[
+"D",
+"It is an easy topic."
+],
+[
+"E",
+"Zara recommended it."
+]
+],
+"ans": [
+"A",
+"C"
+],
+"expl": "'My own street flooded two winters ago' and 'there's good local data available'.",
+"bn": "নিজের রাস্তা প্লাবিত হয়েছিল এবং ভালো স্থানীয় তথ্য পাওয়া যায়।",
+"id": "L8_21",
+"n": 21
+}
+]
+},
+{
+"instr": "Questions 23 to 27. Choose the correct letter, A, B or C.",
+"items": [
+{
+"kind": "mcq",
+"q": "What does Zara say about the council's flood maps?",
+"opts": [
+[
+"A",
+"They are out of date."
+],
+[
+"B",
+"They are detailed but hard to understand at first."
+],
+[
+"C",
+"They are not available to students."
+]
+],
+"ans": [
+"B"
+],
+"expl": "'Very detailed, but they're not easy to understand at first.'",
+"bn": "মানচিত্র বিস্তারিত কিন্তু প্রথমে বোঝা কঠিন।",
+"id": "L8_23",
+"n": 23
+},
+{
+"kind": "mcq",
+"q": "How does Ben plan to narrow his topic?",
+"opts": [
+[
+"A",
+"by studying one street"
+],
+[
+"B",
+"by comparing two neighborhoods"
+],
+[
+"C",
+"by looking only at one year"
+]
+],
+"ans": [
+"B"
+],
+"expl": "'Comparing two neighborhoods.'",
+"bn": "দুটি এলাকা তুলনা করে বিষয় সংকুচিত করবে।",
+"id": "L8_24",
+"n": 24
+},
+{
+"kind": "mcq",
+"q": "Why does Zara advise arranging the interview early?",
+"opts": [
+[
+"A",
+"Planners are often on holiday."
+],
+[
+"B",
+"Her appointment took six weeks to get."
+],
+[
+"C",
+"Interviews must be approved by the university."
+]
+],
+"ans": [
+"B"
+],
+"expl": "'It took six weeks to get an appointment.'",
+"bn": "তার সাক্ষাৎকারের সময় পেতে ছয় সপ্তাহ লেগেছিল।",
+"id": "L8_25",
+"n": 25
+},
+{
+"kind": "mcq",
+"q": "When must the literature review be finished?",
+"opts": [
+[
+"A",
+"by the end of January"
+],
+[
+"B",
+"in April"
+],
+[
+"C",
+"by Christmas"
+]
+],
+"ans": [
+"A"
+],
+"expl": "'Your literature review needs to be finished by the end of January.'",
+"bn": "সাহিত্য পর্যালোচনা জানুয়ারির শেষে শেষ করতে হবে।",
+"id": "L8_26",
+"n": 26
+},
+{
+"kind": "mcq",
+"q": "What does Zara recommend about survey questions?",
+"opts": [
+[
+"A",
+"using as many as possible"
+],
+[
+"B",
+"testing them on a few people first"
+],
+[
+"C",
+"copying questions from the council"
+]
+],
+"ans": [
+"B"
+],
+"expl": "'Test the questions on a few friends first.'",
+"bn": "প্রশ্ন আগে কয়েকজনের উপর পরীক্ষা করতে বলে।",
+"id": "L8_27",
+"n": 27
+}
+]
+},
+{
+"instr": "Questions 28 to 30. Complete the sentences below. Write ONE WORD AND/OR A NUMBER for each answer.",
+"items": [
+{
+"kind": "gap",
+"q": "Ben will interview a ___ at the council.",
+"ans": [
+"planner"
+],
+"expl": "'Interview a planner at the council.'",
+"bn": "কাউন্সিলের একজন পরিকল্পনাবিদের সাক্ষাৎকার নেবে।",
+"id": "L8_28",
+"n": 28
+},
+{
+"kind": "gap",
+"q": "The full draft is due in ___.",
+"ans": [
+"April"
+],
+"expl": "'The full draft is due in April.'",
+"bn": "পূর্ণ খসড়া এপ্রিলে জমা।",
+"id": "L8_29",
+"n": 29
+},
+{
+"kind": "gap",
+"q": "The dissertation must be ___ words long.",
+"ans": [
+"10,000",
+"10000",
+"ten thousand"
+],
+"expl": "'Ten thousand words.'",
+"bn": "গবেষণাপত্র দশ হাজার শব্দের।",
+"id": "L8_30",
+"n": 30
+}
+]
+}
+]
+},
+{
+"title": "Part 4: The history of maps",
+"context": "A lecture in a geography course.",
+"speakers": {
+"Lecturer": "m"
+},
+"script": [
+[
+"Lecturer",
+"In today's lecture, I'll give a brief history of maps and how they have shaped the way we see the world."
+],
+[
+"Lecturer",
+"Some of the oldest surviving maps come from ancient Babylon. One famous example, carved on a clay tablet about two and a half thousand years ago, shows the world as a flat disc surrounded by a ring of ocean."
+],
+[
+"Lecturer",
+"The ancient Greeks made great progress. In the third century BCE, the scholar Eratosthenes calculated the circumference of the Earth with surprising accuracy, by comparing the angle of the sun's shadow in two Egyptian cities. Later, Ptolemy wrote a guide to mapmaking that used a grid of lines, similar to latitude and longitude."
+],
+[
+"Lecturer",
+"In 1569, the Flemish mapmaker Gerardus Mercator published a world map designed for sailors. On his map, a straight line represents a constant compass direction, which made navigation much easier. However, the map greatly distorts the size of areas near the poles. Greenland, for example, looks about as large as Africa, although Africa is actually around fourteen times bigger."
+],
+[
+"Lecturer",
+"In the twentieth century, aerial photography and then satellites transformed mapmaking. Today, satellite navigation systems use signals from satellites to work out your position to within a few meters."
+],
+[
+"Lecturer",
+"One important lesson from this history is that every flat map involves a choice. Because the Earth is round, it's impossible to show it on flat paper without distorting either shape, area or distance. So when you look at a map, it's worth asking what the mapmaker chose to keep accurate, and why."
+]
+],
+"groups": [
+{
+"instr": "Questions 31 to 40. Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+"items": [
+{
+"kind": "gap",
+"q": "A Babylonian map was carved on a ___ tablet",
+"ans": [
+"clay"
+],
+"expl": "'Carved on a clay tablet.'",
+"bn": "ব্যাবিলনীয় মানচিত্র মাটির ফলকে খোদাই করা।",
+"id": "L8_31",
+"n": 31
+},
+{
+"kind": "gap",
+"q": "It shows the world as a flat ___",
+"ans": [
+"disc"
+],
+"expl": "'Shows the world as a flat disc.'",
+"bn": "পৃথিবীকে চ্যাপ্টা চাকতি হিসেবে দেখায়।",
+"id": "L8_32",
+"n": 32
+},
+{
+"kind": "gap",
+"q": "Eratosthenes calculated the Earth's ___",
+"ans": [
+"circumference"
+],
+"expl": "'Calculated the circumference of the Earth.'",
+"bn": "এরাটোসথেনিস পৃথিবীর পরিধি নির্ণয় করেন।",
+"id": "L8_33",
+"n": 33
+},
+{
+"kind": "gap",
+"q": "He compared the angle of the sun's ___ in two cities",
+"ans": [
+"shadow"
+],
+"expl": "'The angle of the sun's shadow in two Egyptian cities.'",
+"bn": "দুই শহরে সূর্যের ছায়ার কোণ তুলনা করেন।",
+"id": "L8_34",
+"n": 34
+},
+{
+"kind": "gap",
+"q": "Ptolemy's guide used a ___ of lines",
+"ans": [
+"grid"
+],
+"expl": "'Used a grid of lines.'",
+"bn": "টলেমির নির্দেশিকায় রেখার গ্রিড।",
+"id": "L8_35",
+"n": 35
+},
+{
+"kind": "gap",
+"q": "Mercator's map was published in ___",
+"ans": [
+"1569"
+],
+"expl": "'In 1569... Mercator published a world map.'",
+"bn": "মার্কেটরের মানচিত্র ১৫৬৯ সালে প্রকাশিত।",
+"id": "L8_36",
+"n": 36
+},
+{
+"kind": "gap",
+"q": "It was designed for ___",
+"ans": [
+"sailors"
+],
+"expl": "'A world map designed for sailors.'",
+"bn": "এটি নাবিকদের জন্য তৈরি।",
+"id": "L8_37",
+"n": 37
+},
+{
+"kind": "gap",
+"q": "Africa is about ___ times bigger than Greenland",
+"ans": [
+"14",
+"fourteen"
+],
+"expl": "'Africa is actually around fourteen times bigger.'",
+"bn": "আফ্রিকা গ্রিনল্যান্ডের প্রায় চৌদ্দ গুণ বড়।",
+"id": "L8_38",
+"n": 38
+},
+{
+"kind": "gap",
+"q": "Satellite navigation finds a position to within a few ___",
+"ans": [
+"meters",
+"metres"
+],
+"expl": "'To within a few meters.'",
+"bn": "স্যাটেলাইট নেভিগেশন কয়েক মিটারের মধ্যে অবস্থান বের করে।",
+"id": "L8_39",
+"n": 39
+},
+{
+"kind": "gap",
+"q": "Every flat map distorts shape, area or ___",
+"ans": [
+"distance"
+],
+"expl": "'Distorting either shape, area or distance.'",
+"bn": "প্রতিটি সমতল মানচিত্র আকার, ক্ষেত্রফল বা দূরত্ব বিকৃত করে।",
+"id": "L8_40",
+"n": 40
+}
+]
+}
+]
+}
+]
 }
 ],
 "reading": {
@@ -12270,6 +13162,802 @@ window.IELTS = {
 ]
 }
 ]
+},
+{
+"id": "RAC8",
+"title": "Test 8",
+"parts": [
+{
+"passage": {
+"title": "The Humble Pencil",
+"sub": null,
+"paras": [
+[
+"",
+"Few objects are as ordinary as the pencil, yet its history involves geology, war and clever chemistry. The story begins in the sixteenth century in Borrowdale, in the north of England, where local people discovered an unusually pure deposit of a soft, black mineral. Shepherds used it to mark their sheep, and it soon became valued for writing and drawing."
+],
+[
+"",
+"People at the time believed the mineral was a form of lead, and called it 'plumbago', from the Latin word for lead. It was in fact a form of carbon, later named graphite, from a Greek word meaning 'to write'. Nevertheless, the name stuck, and even today people speak of pencil 'lead', although pencils have never contained the metal."
+],
+[
+"",
+"Borrowdale graphite was so valuable that the mine was guarded, and at times it was opened only a few weeks a year to keep prices high. Pure sticks of graphite were wrapped in string or sheepskin, and later inserted into wooden holders, to keep fingers clean."
+],
+[
+"",
+"Elsewhere, graphite was much less pure. The crucial breakthrough came in France in the 1790s. During the wars between France and Britain, French artists and engineers could no longer obtain English graphite. The scientist Nicolas-Jacques Conté solved the problem by grinding lower-quality graphite into powder, mixing it with clay and water, and baking the mixture in a kiln. By changing the proportion of clay, he could make pencils harder or softer, a system that is still used today in grades such as HB."
+],
+[
+"",
+"Pencil making became an industry in the nineteenth century, especially in Germany and later the United States. In 1858, an American inventor received a patent for attaching an eraser to the end of a pencil. Around 1890, a European manufacturer began painting its best pencils yellow, a color that suggested quality and was soon copied by many other companies."
+],
+[
+"",
+"Despite computers and tablets, billions of pencils are still made every year. They are cheap, they work in any temperature and they never need charging. Some astronauts have used them, although broken tips and graphite dust can be a problem in zero gravity."
+]
+]
+},
+"groups": [
+{
+"instr": "Do the following statements agree with the information in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+"items": [
+{
+"kind": "tfng",
+"q": "The Borrowdale mineral was first used by shepherds.",
+"ans": [
+"TRUE"
+],
+"expl": "'Shepherds used it to mark their sheep.'",
+"bn": "বোরোডেলের খনিজ প্রথমে মেষপালকরা ব্যবহার করত: সত্য।",
+"id": "RAC8_1",
+"n": 1
+},
+{
+"kind": "tfng",
+"q": "Graphite is a form of lead.",
+"ans": [
+"FALSE"
+],
+"expl": "'It was in fact a form of carbon.'",
+"bn": "গ্রাফাইট সীসার একটি রূপ: মিথ্যা।",
+"id": "RAC8_2",
+"n": 2
+},
+{
+"kind": "tfng",
+"q": "Modern pencils contain a small amount of lead.",
+"ans": [
+"FALSE"
+],
+"expl": "'Pencils have never contained the metal.'",
+"bn": "আধুনিক পেন্সিলে সামান্য সীসা থাকে: মিথ্যা।",
+"id": "RAC8_3",
+"n": 3
+},
+{
+"kind": "tfng",
+"q": "The Borrowdale mine was sometimes opened for only a few weeks a year.",
+"ans": [
+"TRUE"
+],
+"expl": "'At times it was opened only a few weeks a year to keep prices high.'",
+"bn": "খনিটি কখনো বছরে মাত্র কয়েক সপ্তাহ খোলা থাকত: সত্য।",
+"id": "RAC8_4",
+"n": 4
+},
+{
+"kind": "tfng",
+"q": "Conté was trained as an artist before becoming a scientist.",
+"ans": [
+"NOT GIVEN"
+],
+"expl": "His training is not described.",
+"bn": "কন্তে বিজ্ঞানী হওয়ার আগে শিল্পী ছিলেন কিনা: উল্লেখ নেই।",
+"id": "RAC8_5",
+"n": 5
+},
+{
+"kind": "tfng",
+"q": "Adding more clay to the mixture changes the hardness of a pencil.",
+"ans": [
+"TRUE"
+],
+"expl": "'By changing the proportion of clay, he could make pencils harder or softer.'",
+"bn": "কাদার পরিমাণ বদলালে পেন্সিলের কাঠিন্য বদলায়: সত্য।",
+"id": "RAC8_6",
+"n": 6
+},
+{
+"kind": "tfng",
+"q": "Pencils do not work well in very cold temperatures.",
+"ans": [
+"FALSE"
+],
+"expl": "'They work in any temperature.'",
+"bn": "খুব ঠান্ডায় পেন্সিল ভালো কাজ করে না: মিথ্যা।",
+"id": "RAC8_7",
+"n": 7
+}
+]
+},
+{
+"instr": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+"items": [
+{
+"kind": "gap",
+"q": "The name graphite comes from a Greek word meaning 'to ___'.",
+"ans": [
+"write"
+],
+"expl": "'From a Greek word meaning \"to write\".'",
+"bn": "গ্রাফাইট নামটি গ্রিক শব্দ 'লেখা' থেকে।",
+"id": "RAC8_8",
+"n": 8
+},
+{
+"kind": "gap",
+"q": "Early graphite sticks were wrapped in string or ___.",
+"ans": [
+"sheepskin"
+],
+"expl": "'Wrapped in string or sheepskin.'",
+"bn": "প্রথম দিকের কাঠি সুতা বা ভেড়ার চামড়ায় মোড়ানো হত।",
+"id": "RAC8_9",
+"n": 9
+},
+{
+"kind": "gap",
+"q": "Conté baked graphite and clay in a ___.",
+"ans": [
+"kiln"
+],
+"expl": "'Baking the mixture in a kiln.'",
+"bn": "কন্তে গ্রাফাইট ও কাদার মিশ্রণ চুল্লিতে পোড়ান।",
+"id": "RAC8_10",
+"n": 10
+},
+{
+"kind": "gap",
+"q": "In 1858 a patent was given for attaching an ___.",
+"ans": [
+"eraser"
+],
+"expl": "'A patent for attaching an eraser to the end of a pencil.'",
+"bn": "১৮৫৮ সালে পেন্সিলে ইরেজার লাগানোর পেটেন্ট দেওয়া হয়।",
+"id": "RAC8_11",
+"n": 11
+},
+{
+"kind": "gap",
+"q": "Yellow paint was used to suggest ___.",
+"ans": [
+"quality"
+],
+"expl": "'A color that suggested quality.'",
+"bn": "হলুদ রং মান বোঝাতে ব্যবহৃত হত।",
+"id": "RAC8_12",
+"n": 12
+},
+{
+"kind": "gap",
+"q": "In space, graphite ___ can cause problems.",
+"ans": [
+"dust"
+],
+"expl": "'Broken tips and graphite dust can be a problem in zero gravity.'",
+"bn": "মহাকাশে গ্রাফাইটের গুঁড়া সমস্যা করতে পারে।",
+"id": "RAC8_13",
+"n": 13
+}
+]
+}
+]
+},
+{
+"passage": {
+"title": "Forests Between Land and Sea",
+"sub": null,
+"paras": [
+[
+"A",
+"Mangroves are trees and shrubs that grow along tropical and subtropical coasts, where the land meets the sea. Unlike most plants, they can survive in salty water and in soil that is flooded twice a day by the tide. They are found in more than a hundred countries, and the largest single mangrove forest, the Sundarbans, stretches across the border between Bangladesh and India."
+],
+[
+"B",
+"Life in such a place requires special adaptations. Some mangroves filter out most of the salt at their roots; others take it in and get rid of it through their leaves. Because waterlogged mud contains very little oxygen, many species send up aerial roots, which stick out of the mud like pencils and allow the roots below to breathe."
+],
+[
+"C",
+"Mangroves protect coastlines. Their dense tangle of roots slows down waves and traps sediment, reducing erosion and the damage caused by storms. After the Indian Ocean tsunami of 2004, several studies reported that villages behind healthy mangrove belts suffered less damage than those on exposed coasts, although scientists continue to debate how large this effect was."
+],
+[
+"D",
+"They are also nurseries for marine life. The calm, sheltered water among the roots provides food and protection for young fish, crabs and shrimp, many of which later move out to the open sea. Local fishing communities therefore depend heavily on mangroves, even if they fish far away from them."
+],
+[
+"E",
+"In recent years, mangroves have attracted attention for their role in climate change. Their waterlogged soils decay very slowly, so carbon from dead leaves and roots can remain buried for centuries. As a result, mangrove forests can store several times more carbon per hectare than many tropical forests on land."
+],
+[
+"F",
+"Despite their value, a large share of the world's mangroves has been lost in recent decades. The main causes have been clearing for shrimp farms and rice fields, and the expansion of coastal cities, ports and tourist resorts. When mangroves are cleared, much of the carbon stored in their soils is released into the atmosphere."
+],
+[
+"G",
+"Restoration projects are now under way in many countries, but they do not always succeed. In the past, many projects planted large numbers of young trees in places, such as open mudflats, where mangroves had never grown naturally, and most of the seedlings died. Experts now advise restoring the natural flow of tides and fresh water first, so that mangroves can return in suitable places on their own."
+]
+]
+},
+"groups": [
+{
+"instr": "The passage has seven paragraphs, A to G. Which paragraph contains the following information? You may use any letter more than once.",
+"items": [
+{
+"kind": "match",
+"q": "a reason why some restoration attempts have failed",
+"ans": [
+"G"
+],
+"expl": "'Planted... where mangroves had never grown naturally, and most of the seedlings died.'",
+"bn": "পুনরুদ্ধারের চেষ্টা কেন ব্যর্থ হয়েছে: G।",
+"id": "RAC8_14",
+"n": 14
+},
+{
+"kind": "match",
+"q": "a description of how mangroves deal with low oxygen",
+"ans": [
+"B"
+],
+"expl": "'Aerial roots... allow the roots below to breathe.'",
+"bn": "কম অক্সিজেনে ম্যানগ্রোভ কীভাবে টিকে থাকে: B।",
+"id": "RAC8_15",
+"n": 15
+},
+{
+"kind": "match",
+"q": "an example of a natural disaster",
+"ans": [
+"C"
+],
+"expl": "'The Indian Ocean tsunami of 2004.'",
+"bn": "প্রাকৃতিক দুর্যোগের উদাহরণ: C।",
+"id": "RAC8_16",
+"n": 16
+},
+{
+"kind": "match",
+"q": "the location of the largest mangrove forest",
+"ans": [
+"A"
+],
+"expl": "'The Sundarbans, stretches across the border between Bangladesh and India.'",
+"bn": "সবচেয়ে বড় ম্যানগ্রোভ বনের অবস্থান: A।",
+"id": "RAC8_17",
+"n": 17
+},
+{
+"kind": "match",
+"q": "the effect of clearing mangroves on the atmosphere",
+"ans": [
+"F"
+],
+"expl": "'Much of the carbon stored in their soils is released into the atmosphere.'",
+"bn": "ম্যানগ্রোভ কাটলে বায়ুমণ্ডলে প্রভাব: F।",
+"id": "RAC8_18",
+"n": 18
+}
+],
+"options": [
+[
+"A",
+"Paragraph A"
+],
+[
+"B",
+"Paragraph B"
+],
+[
+"C",
+"Paragraph C"
+],
+[
+"D",
+"Paragraph D"
+],
+[
+"E",
+"Paragraph E"
+],
+[
+"F",
+"Paragraph F"
+],
+[
+"G",
+"Paragraph G"
+]
+]
+},
+{
+"instr": "Choose the correct letter, A, B, C or D.",
+"items": [
+{
+"kind": "mcq",
+"q": "How do some mangroves get rid of salt?",
+"opts": [
+[
+"A",
+"through their flowers"
+],
+[
+"B",
+"through their leaves"
+],
+[
+"C",
+"by storing it in their trunks"
+],
+[
+"D",
+"by growing only in fresh water"
+]
+],
+"ans": [
+"B"
+],
+"expl": "'Others take it in and get rid of it through their leaves.'",
+"bn": "কিছু ম্যানগ্রোভ পাতার মাধ্যমে লবণ বের করে দেয়।",
+"id": "RAC8_19",
+"n": 19
+},
+{
+"kind": "mcq",
+"q": "What does paragraph C say about the 2004 tsunami?",
+"opts": [
+[
+"A",
+"Mangroves caused more damage."
+],
+[
+"B",
+"Villages behind mangroves may have suffered less, though this is debated."
+],
+[
+"C",
+"Scientists proved mangroves had no effect."
+],
+[
+"D",
+"All mangroves were destroyed."
+]
+],
+"ans": [
+"B"
+],
+"expl": "'Villages behind healthy mangrove belts suffered less damage... although scientists continue to debate how large this effect was.'",
+"bn": "ম্যানগ্রোভের পেছনের গ্রামে ক্ষতি কম হয়েছিল, যদিও এ নিয়ে বিতর্ক আছে।",
+"id": "RAC8_20",
+"n": 20
+},
+{
+"kind": "mcq",
+"q": "Why do fishing communities depend on mangroves?",
+"opts": [
+[
+"A",
+"They fish only among the roots."
+],
+[
+"B",
+"Young sea animals grow up there before moving to the sea."
+],
+[
+"C",
+"Mangroves produce fish food artificially."
+],
+[
+"D",
+"Mangroves keep sharks away."
+]
+],
+"ans": [
+"B"
+],
+"expl": "'Provides food and protection for young fish... which later move out to the open sea.'",
+"bn": "তরুণ সামুদ্রিক প্রাণী সেখানে বড় হয়ে পরে সাগরে যায়।",
+"id": "RAC8_21",
+"n": 21
+},
+{
+"kind": "mcq",
+"q": "Why do mangrove soils store carbon for a long time?",
+"opts": [
+[
+"A",
+"They are very dry."
+],
+[
+"B",
+"Waterlogged soils decay very slowly."
+],
+[
+"C",
+"They contain a lot of salt."
+],
+[
+"D",
+"They are often burned."
+]
+],
+"ans": [
+"B"
+],
+"expl": "'Their waterlogged soils decay very slowly.'",
+"bn": "জলাবদ্ধ মাটিতে পচন খুব ধীরে হয়।",
+"id": "RAC8_22",
+"n": 22
+}
+]
+},
+{
+"instr": "Complete the summary below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+"items": [
+{
+"kind": "gap",
+"q": "Mangrove roots slow waves and trap ___, reducing erosion.",
+"ans": [
+"sediment"
+],
+"expl": "'Slows down waves and traps sediment.'",
+"bn": "শিকড় ঢেউ ধীর করে ও পলি আটকায়।",
+"id": "RAC8_23",
+"n": 23
+},
+{
+"kind": "gap",
+"q": "The main causes of loss include clearing for ___ and rice fields.",
+"ans": [
+"shrimp farms"
+],
+"expl": "'Clearing for shrimp farms and rice fields.'",
+"bn": "চিংড়ি খামার ও ধানক্ষেতের জন্য কাটা প্রধান কারণ।",
+"id": "RAC8_24",
+"n": 24
+},
+{
+"kind": "gap",
+"q": "Many seedlings were planted on open ___ and died.",
+"ans": [
+"mudflats"
+],
+"expl": "'Such as open mudflats, where mangroves had never grown naturally.'",
+"bn": "খোলা কাদাচরে লাগানো অনেক চারা মারা যায়।",
+"id": "RAC8_25",
+"n": 25
+},
+{
+"kind": "gap",
+"q": "Experts advise restoring the natural flow of ___ and fresh water.",
+"ans": [
+"tides"
+],
+"expl": "'Restoring the natural flow of tides and fresh water first.'",
+"bn": "জোয়ার ও মিঠা পানির স্বাভাবিক প্রবাহ ফেরানোর পরামর্শ।",
+"id": "RAC8_26",
+"n": 26
+}
+]
+}
+]
+},
+{
+"passage": {
+"title": "Does Handwriting Still Matter?",
+"sub": null,
+"paras": [
+[
+"",
+"In many schools, children now spend more time typing than writing by hand. Some education systems have reduced the time spent teaching handwriting; Finland, for example, stopped requiring schools to teach joined-up cursive writing in 2016, focusing instead on clear printed letters and keyboard skills. It is easy to see handwriting as an old-fashioned skill that will soon disappear. I believe this would be a mistake."
+],
+[
+"",
+"My first argument concerns learning to read. Several studies with young children have found that those who practice forming letters by hand recognize them more easily than those who learn by typing or tracing. Writing a letter requires a child to plan and produce its shape, and this effort seems to help the brain remember it. Typing, by contrast, produces exactly the same movement for every letter."
+],
+[
+"",
+"The second argument concerns note-taking. A well-known study published in 2014 reported that university students who took notes by hand understood lectures better than those who typed, perhaps because writing is slower and forces students to summarize rather than copy word for word. Later studies have found smaller effects, so the evidence is not as strong as some headlines suggested. Still, I find it significant that typing, despite being faster, did not give students a clear advantage."
+],
+[
+"",
+"Critics argue that time spent on handwriting is time taken away from more useful skills such as coding or touch-typing. This is a fair point, and I am not suggesting that schools should return to hours of copying out sentences. But the choice is not between handwriting and technology. A few minutes of handwriting practice each day in the early years seems a small price for its benefits."
+],
+[
+"",
+"There is also the question of fairness. Many important exams around the world are still taken on paper, and students with slow or illegible handwriting may lose marks, not because they know less, but because they cannot write quickly or clearly enough. Until exams change, neglecting handwriting may disadvantage some students."
+],
+[
+"",
+"None of this means that keyboards are bad for learning. Typing is essential in modern life, and for students with certain disabilities it can be liberating. The point is that handwriting and typing do different jobs. Schools should teach both, and help students choose the right tool for each task."
+]
+]
+},
+"groups": [
+{
+"instr": "Do the following statements agree with the views of the writer? Choose YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+"items": [
+{
+"kind": "ynng",
+"q": "Handwriting is likely to disappear soon and should not be taught.",
+"ans": [
+"NO"
+],
+"expl": "'It is easy to see handwriting as an old-fashioned skill... I believe this would be a mistake.'",
+"bn": "হাতের লেখা শীঘ্রই হারিয়ে যাবে, শেখানো উচিত নয়: না।",
+"id": "RAC8_27",
+"n": 27
+},
+{
+"kind": "ynng",
+"q": "Children who practice writing letters by hand may recognize them more easily.",
+"ans": [
+"YES"
+],
+"expl": "The writer cites studies that support this and uses them as an argument.",
+"bn": "হাতে অক্ষর লেখা অনুশীলন করলে অক্ষর চেনা সহজ হয়: হ্যাঁ।",
+"id": "RAC8_28",
+"n": 28
+},
+{
+"kind": "ynng",
+"q": "The evidence about note-taking by hand is weaker than some reports claimed.",
+"ans": [
+"YES"
+],
+"expl": "'The evidence is not as strong as some headlines suggested.'",
+"bn": "হাতে নোট নেওয়ার প্রমাণ কিছু খবরের দাবির চেয়ে দুর্বল: হ্যাঁ।",
+"id": "RAC8_29",
+"n": 29
+},
+{
+"kind": "ynng",
+"q": "Schools should spend several hours a day on handwriting.",
+"ans": [
+"NO"
+],
+"expl": "'I am not suggesting that schools should return to hours of copying.' A few minutes a day is suggested.",
+"bn": "স্কুলে প্রতিদিন কয়েক ঘণ্টা হাতের লেখা শেখানো উচিত: না।",
+"id": "RAC8_30",
+"n": 30
+},
+{
+"kind": "ynng",
+"q": "Teachers prefer marking typed work to handwritten work.",
+"ans": [
+"NOT GIVEN"
+],
+"expl": "Teachers' preferences are not discussed.",
+"bn": "শিক্ষকরা টাইপ করা কাজ দেখতে বেশি পছন্দ করেন কিনা: উল্লেখ নেই।",
+"id": "RAC8_31",
+"n": 31
+}
+]
+},
+{
+"instr": "Choose the correct letter, A, B, C or D.",
+"items": [
+{
+"kind": "mcq",
+"q": "What did Finland change in 2016?",
+"opts": [
+[
+"A",
+"It banned keyboards in schools."
+],
+[
+"B",
+"It stopped requiring cursive writing to be taught."
+],
+[
+"C",
+"It made handwriting exams compulsory."
+],
+[
+"D",
+"It replaced books with tablets."
+]
+],
+"ans": [
+"B"
+],
+"expl": "'Stopped requiring schools to teach joined-up cursive writing in 2016.'",
+"bn": "২০১৬ সালে ফিনল্যান্ড টানা হাতের লেখা বাধ্যতামূলক শেখানো বন্ধ করে।",
+"id": "RAC8_32",
+"n": 32
+},
+{
+"kind": "mcq",
+"q": "According to the writer, why might handwriting help children remember letters?",
+"opts": [
+[
+"A",
+"It is faster than typing."
+],
+[
+"B",
+"Forming a letter's shape requires planning and effort."
+],
+[
+"C",
+"Children enjoy it more."
+],
+[
+"D",
+"It uses less paper."
+]
+],
+"ans": [
+"B"
+],
+"expl": "'Writing a letter requires a child to plan and produce its shape, and this effort seems to help.'",
+"bn": "অক্ষরের আকার তৈরিতে পরিকল্পনা ও প্রচেষ্টা লাগে, যা মনে রাখতে সাহায্য করে।",
+"id": "RAC8_33",
+"n": 33
+},
+{
+"kind": "mcq",
+"q": "Why might writing notes by hand improve understanding?",
+"opts": [
+[
+"A",
+"Students write more words."
+],
+[
+"B",
+"Slower writing forces students to summarize."
+],
+[
+"C",
+"Lecturers speak more slowly."
+],
+[
+"D",
+"Handwritten notes are easier to share."
+]
+],
+"ans": [
+"B"
+],
+"expl": "'Forces students to summarize rather than copy word for word.'",
+"bn": "ধীরে লেখায় সারাংশ করতে হয়।",
+"id": "RAC8_34",
+"n": 34
+},
+{
+"kind": "mcq",
+"q": "What is the writer's main conclusion?",
+"opts": [
+[
+"A",
+"Typing should replace handwriting."
+],
+[
+"B",
+"Schools should teach both and help students choose."
+],
+[
+"C",
+"Exams should all be typed."
+],
+[
+"D",
+"Handwriting matters only for young children."
+]
+],
+"ans": [
+"B"
+],
+"expl": "'Schools should teach both, and help students choose the right tool for each task.'",
+"bn": "স্কুলে দুটোই শেখানো ও সঠিক মাধ্যম বেছে নিতে সাহায্য করা উচিত।",
+"id": "RAC8_35",
+"n": 35
+}
+]
+},
+{
+"instr": "Complete each sentence with the correct ending, A to G.",
+"items": [
+{
+"kind": "match",
+"q": "Typing produces",
+"ans": [
+"C"
+],
+"expl": "'Typing... produces exactly the same movement for every letter.'",
+"bn": "টাইপ করলে প্রতিটি অক্ষরে একই নড়াচড়া হয়।",
+"id": "RAC8_36",
+"n": 36
+},
+{
+"kind": "match",
+"q": "Critics say time spent on handwriting",
+"ans": [
+"F"
+],
+"expl": "'Time taken away from more useful skills such as coding or touch-typing.'",
+"bn": "সমালোচকদের মতে হাতের লেখার সময় অন্য দক্ষতা থেকে কাটা যায়।",
+"id": "RAC8_37",
+"n": 37
+},
+{
+"kind": "match",
+"q": "Students with slow handwriting",
+"ans": [
+"A"
+],
+"expl": "'May lose marks... because they cannot write quickly or clearly enough.'",
+"bn": "ধীরে লেখা শিক্ষার্থীরা নম্বর হারাতে পারে।",
+"id": "RAC8_38",
+"n": 38
+},
+{
+"kind": "match",
+"q": "For some students with disabilities, typing",
+"ans": [
+"G"
+],
+"expl": "'For students with certain disabilities it can be liberating.'",
+"bn": "কিছু প্রতিবন্ধী শিক্ষার্থীর জন্য টাইপ করা মুক্তিদায়ক।",
+"id": "RAC8_39",
+"n": 39
+},
+{
+"kind": "match",
+"q": "Handwriting and typing",
+"ans": [
+"D"
+],
+"expl": "'Handwriting and typing do different jobs.'",
+"bn": "হাতের লেখা ও টাইপের কাজ আলাদা।",
+"id": "RAC8_40",
+"n": 40
+}
+],
+"options": [
+[
+"A",
+"may lose marks in paper exams."
+],
+[
+"B",
+"always understand lectures better."
+],
+[
+"C",
+"the same movement for every letter."
+],
+[
+"D",
+"do different jobs."
+],
+[
+"E",
+"should be banned from schools."
+],
+[
+"F",
+"takes time away from other useful skills."
+],
+[
+"G",
+"can be liberating."
+]
+]
+}
+]
+}
+]
 }
 ],
 "gt": [
@@ -17318,6 +19006,723 @@ window.IELTS = {
 ]
 }
 ]
+},
+{
+"id": "RGT8",
+"title": "Test 8",
+"parts": [
+{
+"passage": {
+"title": "Section 1: Holiday Cottages in the Lake District",
+"sub": null,
+"paras": [
+[
+"A",
+"<b>Willow Barn.</b> Sleeps 6. Converted farm building with a wood-burning stove. Ten minutes' walk to the village shop and pub. Dogs welcome (maximum two). Short breaks available outside school holidays."
+],
+[
+"B",
+"<b>Lakeside Lodge.</b> Sleeps 4. Modern lodge right on the shore, with its own small boat for guests to use. Not suitable for children under 8, as there is no fence by the water."
+],
+[
+"C",
+"<b>Rose Cottage.</b> Sleeps 2. Romantic stone cottage with a hot tub in the garden. Complimentary welcome basket of local food. No pets. Minimum stay one week."
+],
+[
+"D",
+"<b>The Old School House.</b> Sleeps 10. Ideal for large families or groups of friends. Games room with table tennis. Large garden and parking for four cars. Bed linen and towels included."
+],
+[
+"E",
+"<b>Fell View Apartment.</b> Sleeps 4. Ground-floor apartment with step-free access throughout and a wet room, suitable for wheelchair users. Close to the bus stop for walks without a car."
+]
+]
+},
+"groups": [
+{
+"instr": "Look at the five holiday cottages, A to E. For which cottage are the following statements true? You may use any letter more than once.",
+"items": [
+{
+"kind": "match",
+"q": "Guests can go out on the water.",
+"ans": [
+"B"
+],
+"expl": "'Its own small boat for guests to use.'",
+"bn": "অতিথিরা পানিতে নৌকা নিয়ে যেতে পারেন: B।",
+"id": "RGT8_1",
+"n": 1
+},
+{
+"kind": "match",
+"q": "It is suitable for someone who uses a wheelchair.",
+"ans": [
+"E"
+],
+"expl": "'Step-free access throughout... suitable for wheelchair users.'",
+"bn": "হুইলচেয়ার ব্যবহারকারীর উপযোগী: E।",
+"id": "RGT8_2",
+"n": 2
+},
+{
+"kind": "match",
+"q": "Guests receive free food on arrival.",
+"ans": [
+"C"
+],
+"expl": "'Complimentary welcome basket of local food.'",
+"bn": "পৌঁছালে বিনামূল্যে খাবার: C।",
+"id": "RGT8_3",
+"n": 3
+},
+{
+"kind": "match",
+"q": "It is not recommended for young children.",
+"ans": [
+"B"
+],
+"expl": "'Not suitable for children under 8.'",
+"bn": "ছোট শিশুদের জন্য উপযুক্ত নয়: B।",
+"id": "RGT8_4",
+"n": 4
+},
+{
+"kind": "match",
+"q": "Guests do not need to bring sheets.",
+"ans": [
+"D"
+],
+"expl": "'Bed linen and towels included.'",
+"bn": "বিছানার চাদর আনতে হয় না: D।",
+"id": "RGT8_5",
+"n": 5
+},
+{
+"kind": "match",
+"q": "Guests can bring their dog.",
+"ans": [
+"A"
+],
+"expl": "'Dogs welcome (maximum two).'",
+"bn": "কুকুর আনা যায়: A।",
+"id": "RGT8_6",
+"n": 6
+},
+{
+"kind": "match",
+"q": "You cannot book it for just a weekend.",
+"ans": [
+"C"
+],
+"expl": "'Minimum stay one week.'",
+"bn": "শুধু সপ্তাহান্তের জন্য বুক করা যায় না: C।",
+"id": "RGT8_7",
+"n": 7
+}
+],
+"options": [
+[
+"A",
+"Willow Barn"
+],
+[
+"B",
+"Lakeside Lodge"
+],
+[
+"C",
+"Rose Cottage"
+],
+[
+"D",
+"The Old School House"
+],
+[
+"E",
+"Fell View Apartment"
+]
+]
+}
+]
+},
+{
+"passage": {
+"title": "Section 1 (continued): Grand Harbor Hotel: Guest Information",
+"sub": null,
+"paras": [
+[
+"",
+"Check-in is from 3 pm and check-out is by 11 am. Late check-out until 2 pm can be arranged at reception for a charge of $25, subject to availability."
+],
+[
+"",
+"Breakfast is served in the Harbor Restaurant from 6.30 to 10 am on weekdays and until 11 am at weekends. Room service is available 24 hours a day."
+],
+[
+"",
+"Free Wi-Fi is available in all rooms and public areas. Guests can use the fitness room on the top floor at any time with their room key."
+],
+[
+"",
+"Each room has a safe for valuables. The hotel cannot accept responsibility for items left elsewhere in the room."
+],
+[
+"",
+"Parking is available in the underground car park at $18 per night. Electric vehicle charging points are available; please ask at reception for a charging card."
+],
+[
+"",
+"This is a non-smoking hotel. Guests who smoke in their rooms will be charged a cleaning fee of $200."
+]
+]
+},
+"groups": [
+{
+"instr": "Do the following statements agree with the information in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+"items": [
+{
+"kind": "tfng",
+"q": "Guests can always stay in their room until 2 pm if they pay.",
+"ans": [
+"FALSE"
+],
+"expl": "Late check-out is 'subject to availability'.",
+"bn": "টাকা দিলে সবসময় দুপুর ২টা পর্যন্ত থাকা যায়: মিথ্যা।",
+"id": "RGT8_8",
+"n": 8
+},
+{
+"kind": "tfng",
+"q": "Breakfast finishes later on Saturdays than on Mondays.",
+"ans": [
+"TRUE"
+],
+"expl": "Weekdays until 10 am; weekends until 11 am.",
+"bn": "শনিবার নাশতা সোমবারের চেয়ে দেরিতে শেষ হয়: সত্য।",
+"id": "RGT8_9",
+"n": 9
+},
+{
+"kind": "tfng",
+"q": "Guests must pay to use the Wi-Fi in their rooms.",
+"ans": [
+"FALSE"
+],
+"expl": "'Free Wi-Fi is available in all rooms.'",
+"bn": "রুমে ওয়াই-ফাই ব্যবহারে টাকা লাগে: মিথ্যা।",
+"id": "RGT8_10",
+"n": 10
+},
+{
+"kind": "tfng",
+"q": "The fitness room closes at night.",
+"ans": [
+"FALSE"
+],
+"expl": "Guests can use it 'at any time'.",
+"bn": "ফিটনেস রুম রাতে বন্ধ থাকে: মিথ্যা।",
+"id": "RGT8_11",
+"n": 11
+},
+{
+"kind": "tfng",
+"q": "The hotel is responsible for valuables left on a bedside table.",
+"ans": [
+"FALSE"
+],
+"expl": "It 'cannot accept responsibility for items left elsewhere in the room'.",
+"bn": "বিছানার পাশের টেবিলে রাখা মূল্যবান জিনিসের দায় হোটেলের: মিথ্যা।",
+"id": "RGT8_12",
+"n": 12
+},
+{
+"kind": "tfng",
+"q": "Electric car charging is free.",
+"ans": [
+"NOT GIVEN"
+],
+"expl": "The cost of charging is not stated.",
+"bn": "ইলেকট্রিক গাড়ি চার্জ বিনামূল্যে কিনা: উল্লেখ নেই।",
+"id": "RGT8_13",
+"n": 13
+},
+{
+"kind": "tfng",
+"q": "Smoking in a room results in a $200 charge.",
+"ans": [
+"TRUE"
+],
+"expl": "'Will be charged a cleaning fee of $200.'",
+"bn": "রুমে ধূমপান করলে ২০০ ডলার চার্জ: সত্য।",
+"id": "RGT8_14",
+"n": 14
+}
+]
+}
+]
+},
+{
+"passage": {
+"title": "Section 2: Staff Parking Permits",
+"sub": null,
+"paras": [
+[
+"",
+"Parking spaces at our head office are limited, so staff must hold a valid permit to park on site. Permits are allocated according to need, and not everyone who applies will receive one."
+],
+[
+"",
+"Priority is given to staff with a disability, staff who care for a dependent relative, and those whose journey by public transport would take more than 90 minutes each way. Staff who share a car with at least one colleague are also given priority."
+],
+[
+"",
+"Applications must be made using the online form by 31 August each year. You will need your vehicle registration number and, if you are applying on the grounds of disability or caring responsibilities, a supporting letter."
+],
+[
+"",
+"Permits cost $10 a month, which is taken from your salary. They are valid for one year from 1 October and must be displayed clearly behind the windscreen."
+],
+[
+"",
+"Staff without a permit may use the public car park on Bridge Street, about five minutes' walk away, where the company has arranged a discount of 20% for employees."
+]
+]
+},
+"groups": [
+{
+"instr": "Complete the sentences below. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the text for each answer.",
+"items": [
+{
+"kind": "gap",
+"q": "Permits are given according to ___.",
+"ans": [
+"need"
+],
+"expl": "'Permits are allocated according to need.'",
+"bn": "প্রয়োজন অনুযায়ী পারমিট দেওয়া হয়।",
+"id": "RGT8_15",
+"n": 15
+},
+{
+"kind": "gap",
+"q": "Staff whose public transport journey is over ___ minutes each way get priority.",
+"ans": [
+"90",
+"ninety"
+],
+"expl": "'More than 90 minutes each way.'",
+"bn": "একদিকে ৯০ মিনিটের বেশি যাত্রায় অগ্রাধিকার।",
+"id": "RGT8_16",
+"n": 16
+},
+{
+"kind": "gap",
+"q": "Staff who ___ with a colleague also get priority.",
+"ans": [
+"share a car"
+],
+"expl": "'Staff who share a car with at least one colleague.'",
+"bn": "সহকর্মীর সাথে গাড়ি ভাগ করলে অগ্রাধিকার।",
+"id": "RGT8_17",
+"n": 17
+},
+{
+"kind": "gap",
+"q": "Some applicants must include a ___.",
+"ans": [
+"supporting letter"
+],
+"expl": "'A supporting letter.'",
+"bn": "কিছু আবেদনকারীকে সমর্থনপত্র দিতে হবে।",
+"id": "RGT8_18",
+"n": 18
+},
+{
+"kind": "gap",
+"q": "The monthly cost is taken from staff members' ___.",
+"ans": [
+"salary"
+],
+"expl": "'Taken from your salary.'",
+"bn": "মাসিক খরচ বেতন থেকে কাটা হয়।",
+"id": "RGT8_19",
+"n": 19
+},
+{
+"kind": "gap",
+"q": "Employees get a ___ discount at the Bridge Street car park.",
+"ans": [
+"20%",
+"20 percent"
+],
+"expl": "'A discount of 20% for employees.'",
+"bn": "ব্রিজ স্ট্রিট পার্কিংয়ে কর্মীরা ২০% ছাড় পান।",
+"id": "RGT8_20",
+"n": 20
+}
+]
+}
+]
+},
+{
+"passage": {
+"title": "Section 2 (continued): Fire Safety Procedures",
+"sub": null,
+"paras": [
+[
+"",
+"If you discover a fire, raise the alarm immediately by breaking the glass of the nearest fire alarm point. Do not try to fight the fire unless you have been trained and it is safe to do so."
+],
+[
+"",
+"When the alarm sounds, leave the building by the nearest exit. Do not stop to collect personal belongings and never use the lifts."
+],
+[
+"",
+"Go directly to the assembly point in the car park opposite the main entrance. Fire wardens, who wear yellow jackets, will check that everyone has left their area."
+],
+[
+"",
+"Do not go back into the building until a fire warden or the fire service tells you it is safe."
+],
+[
+"",
+"Fire drills are held twice a year without warning. Visitors must be accompanied by the member of staff they are visiting during any evacuation."
+]
+]
+},
+"groups": [
+{
+"instr": "Complete the notes below. Choose ONE WORD ONLY from the text for each answer.",
+"items": [
+{
+"kind": "gap",
+"q": "To raise the alarm, break the ___ at the alarm point.",
+"ans": [
+"glass"
+],
+"expl": "'By breaking the glass of the nearest fire alarm point.'",
+"bn": "অ্যালার্ম বাজাতে কাচ ভাঙতে হবে।",
+"id": "RGT8_21",
+"n": 21
+},
+{
+"kind": "gap",
+"q": "Only fight a fire if you are ___ and it is safe.",
+"ans": [
+"trained"
+],
+"expl": "'Unless you have been trained.'",
+"bn": "প্রশিক্ষিত হলে ও নিরাপদ হলে আগুন নেভানোর চেষ্টা করুন।",
+"id": "RGT8_22",
+"n": 22
+},
+{
+"kind": "gap",
+"q": "Do not collect personal ___.",
+"ans": [
+"belongings"
+],
+"expl": "'Do not stop to collect personal belongings.'",
+"bn": "ব্যক্তিগত জিনিস নিতে থামবেন না।",
+"id": "RGT8_23",
+"n": 23
+},
+{
+"kind": "gap",
+"q": "Never use the ___.",
+"ans": [
+"lifts"
+],
+"expl": "'Never use the lifts.'",
+"bn": "কখনো লিফট ব্যবহার করবেন না।",
+"id": "RGT8_24",
+"n": 24
+},
+{
+"kind": "gap",
+"q": "The assembly point is in the car park opposite the main ___.",
+"ans": [
+"entrance"
+],
+"expl": "'The car park opposite the main entrance.'",
+"bn": "সমাবেশস্থল মূল প্রবেশপথের বিপরীতে পার্কিংয়ে।",
+"id": "RGT8_25",
+"n": 25
+},
+{
+"kind": "gap",
+"q": "Fire wardens wear ___ jackets.",
+"ans": [
+"yellow"
+],
+"expl": "'Fire wardens, who wear yellow jackets.'",
+"bn": "ফায়ার ওয়ার্ডেনরা হলুদ জ্যাকেট পরেন।",
+"id": "RGT8_26",
+"n": 26
+},
+{
+"kind": "gap",
+"q": "Fire drills take place ___ a year.",
+"ans": [
+"twice"
+],
+"expl": "'Fire drills are held twice a year.'",
+"bn": "বছরে দুবার ফায়ার ড্রিল হয়।",
+"id": "RGT8_27",
+"n": 27
+}
+]
+}
+]
+},
+{
+"passage": {
+"title": "Section 3: Lights Along the Coast",
+"sub": null,
+"paras": [
+[
+"",
+"For as long as people have sailed, coasts have been dangerous places. Rocks, sandbanks and strong currents have wrecked countless ships, especially at night or in bad weather. The earliest warnings were simply fires lit on hilltops, but over time these developed into the lighthouses that still guard many coasts today."
+],
+[
+"",
+"The most famous lighthouse of the ancient world was the Pharos of Alexandria in Egypt, completed in the third century BCE. Ancient writers described it as extraordinarily tall, and it was counted among the Seven Wonders of the Ancient World. It stood for many centuries before being damaged by earthquakes and finally disappearing in the Middle Ages."
+],
+[
+"",
+"Building lighthouses on rocks far out at sea was a much greater challenge. The story of the Eddystone Lighthouse, off the coast of southwest England, shows how difficult it was. The first tower, made of wood, was completed in 1698, but it was destroyed in a great storm in 1703, killing its designer, who was on the rock at the time. A second wooden tower burned down. The third, designed by the engineer John Smeaton and completed in 1759, was built of granite blocks cut to lock together, and it stood for over a century. Smeaton's methods influenced lighthouse building around the world."
+],
+[
+"",
+"Making the light stronger was equally important. Early lighthouses burned wood, coal or candles, which gave a weak light that was often hidden by smoke. In 1822, the French physicist Augustin Fresnel designed a new kind of lens made of rings of glass prisms. It collected light from a lamp and concentrated it into a powerful beam that could be seen from many kilometers away, while using far less glass than an ordinary lens of the same size."
+],
+[
+"",
+"For centuries, lighthouses were run by keepers, who lived in or beside the tower, trimmed the lamps and kept watch through the night. The work was lonely and sometimes dangerous. In the twentieth century, electric lights and automatic equipment gradually replaced them. In the United Kingdom, the last lighthouse keepers left their posts in 1998."
+],
+[
+"",
+"Today, satellite navigation means that most ships no longer depend on lighthouses to find their way. Yet many lighthouses still operate as a back-up in case electronic systems fail, and others have become museums, holiday homes or popular places for visitors."
+]
+]
+},
+"groups": [
+{
+"instr": "Do the following statements agree with the information in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+"items": [
+{
+"kind": "tfng",
+"q": "The first coastal warnings were fires on hilltops.",
+"ans": [
+"TRUE"
+],
+"expl": "'The earliest warnings were simply fires lit on hilltops.'",
+"bn": "প্রথম উপকূলীয় সতর্কতা ছিল পাহাড়ের চূড়ায় আগুন: সত্য।",
+"id": "RGT8_28",
+"n": 28
+},
+{
+"kind": "tfng",
+"q": "The Pharos of Alexandria was destroyed by a war.",
+"ans": [
+"FALSE"
+],
+"expl": "It was 'damaged by earthquakes'.",
+"bn": "আলেকজান্দ্রিয়ার ফারোস যুদ্ধে ধ্বংস হয়: মিথ্যা।",
+"id": "RGT8_29",
+"n": 29
+},
+{
+"kind": "tfng",
+"q": "The designer of the first Eddystone Lighthouse died in a storm.",
+"ans": [
+"TRUE"
+],
+"expl": "'Destroyed in a great storm in 1703, killing its designer.'",
+"bn": "প্রথম এডিস্টোন বাতিঘরের নকশাকার ঝড়ে মারা যান: সত্য।",
+"id": "RGT8_30",
+"n": 30
+},
+{
+"kind": "tfng",
+"q": "Smeaton's tower was made of wood.",
+"ans": [
+"FALSE"
+],
+"expl": "It 'was built of granite blocks'.",
+"bn": "স্মিটনের টাওয়ার কাঠের তৈরি: মিথ্যা।",
+"id": "RGT8_31",
+"n": 31
+},
+{
+"kind": "tfng",
+"q": "Fresnel's lens used more glass than an ordinary lens of the same size.",
+"ans": [
+"FALSE"
+],
+"expl": "It used 'far less glass than an ordinary lens of the same size'.",
+"bn": "ফ্রেনেলের লেন্সে বেশি কাচ লাগত: মিথ্যা।",
+"id": "RGT8_32",
+"n": 32
+},
+{
+"kind": "tfng",
+"q": "Lighthouse keepers were well paid for their work.",
+"ans": [
+"NOT GIVEN"
+],
+"expl": "Keepers' pay is not mentioned.",
+"bn": "বাতিঘর রক্ষকরা ভালো বেতন পেতেন কিনা: উল্লেখ নেই।",
+"id": "RGT8_33",
+"n": 33
+}
+]
+},
+{
+"instr": "Choose the correct letter, A, B, C or D.",
+"items": [
+{
+"kind": "mcq",
+"q": "What made Smeaton's tower strong?",
+"opts": [
+[
+"A",
+"It was very tall."
+],
+[
+"B",
+"Its granite blocks were cut to lock together."
+],
+[
+"C",
+"It was built on sand."
+],
+[
+"D",
+"It had a metal frame."
+]
+],
+"ans": [
+"B"
+],
+"expl": "'Granite blocks cut to lock together.'",
+"bn": "পরস্পর আটকানো গ্রানাইট ব্লকের কারণে মজবুত।",
+"id": "RGT8_34",
+"n": 34
+},
+{
+"kind": "mcq",
+"q": "What was a problem with early lighthouse lights?",
+"opts": [
+[
+"A",
+"They were too bright."
+],
+[
+"B",
+"Their light was weak and often hidden by smoke."
+],
+[
+"C",
+"They used electricity."
+],
+[
+"D",
+"They could only be lit in summer."
+]
+],
+"ans": [
+"B"
+],
+"expl": "'Gave a weak light that was often hidden by smoke.'",
+"bn": "আলো দুর্বল ও প্রায়ই ধোঁয়ায় ঢাকা পড়ত।",
+"id": "RGT8_35",
+"n": 35
+},
+{
+"kind": "mcq",
+"q": "Why are many lighthouses still in operation?",
+"opts": [
+[
+"A",
+"as a back-up if electronic systems fail"
+],
+[
+"B",
+"because ships have no navigation"
+],
+[
+"C",
+"because keepers still live in them"
+],
+[
+"D",
+"to produce electricity"
+]
+],
+"ans": [
+"A"
+],
+"expl": "'Many lighthouses still operate as a back-up in case electronic systems fail.'",
+"bn": "ইলেকট্রনিক ব্যবস্থা ব্যর্থ হলে বিকল্প হিসেবে।",
+"id": "RGT8_36",
+"n": 36
+}
+]
+},
+{
+"instr": "Complete the summary below. Choose ONE WORD AND/OR A NUMBER from the text for each answer.",
+"items": [
+{
+"kind": "gap",
+"q": "The Pharos was one of the Seven ___ of the Ancient World.",
+"ans": [
+"Wonders"
+],
+"expl": "'Counted among the Seven Wonders of the Ancient World.'",
+"bn": "ফারোস প্রাচীন বিশ্বের সপ্তাশ্চর্যের একটি।",
+"id": "RGT8_37",
+"n": 37
+},
+{
+"kind": "gap",
+"q": "Smeaton's lighthouse was completed in ___.",
+"ans": [
+"1759"
+],
+"expl": "'Completed in 1759.'",
+"bn": "স্মিটনের বাতিঘর ১৭৫৯ সালে সম্পন্ন হয়।",
+"id": "RGT8_38",
+"n": 38
+},
+{
+"kind": "gap",
+"q": "Fresnel's lens was made of rings of glass ___.",
+"ans": [
+"prisms"
+],
+"expl": "'Made of rings of glass prisms.'",
+"bn": "ফ্রেনেলের লেন্স কাচের প্রিজমের বলয় দিয়ে তৈরি।",
+"id": "RGT8_39",
+"n": 39
+},
+{
+"kind": "gap",
+"q": "The last UK lighthouse keepers left in ___.",
+"ans": [
+"1998"
+],
+"expl": "'The last lighthouse keepers left their posts in 1998.'",
+"bn": "যুক্তরাজ্যের শেষ বাতিঘর রক্ষকরা ১৯৯৮ সালে চলে যান।",
+"id": "RGT8_40",
+"n": 40
+}
+]
+}
+]
+}
+]
 }
 ]
 },
@@ -17612,6 +20017,52 @@ window.IELTS = {
 "model": "The line graph illustrates how many cups of tea and coffee people in one country drank on average each week from 1990 to 2025.\n\nOverall, tea consumption fell steadily over the period, while coffee consumption rose, so that by the end coffee had replaced tea as the more popular drink.\n\nIn 1990, people drank 20 cups of tea a week, more than twice the figure for coffee, which stood at 8 cups. Over the next fifteen years, tea drinking declined gradually to 15 cups in 2005, while coffee consumption climbed to 13 cups.\n\nThe two lines crossed around 2008, when both drinks were consumed at a rate of roughly 14 cups a week. After this point, the gap widened again in the opposite direction. Coffee consumption continued to grow, though more slowly, reaching 18 cups in 2025, whereas tea consumption kept falling and ended the period at 10 cups, half its 1990 level.",
 "tips": "<b>Structure:</b> 1) paraphrase the question; 2) an overview of the 2 or 3 main trends (no numbers needed here); 3) two body paragraphs with key figures and comparisons. <b>Do not</b> give opinions or explain causes. Use a range of comparison language: <i>rose sharply, remained stable, twice as high as, the largest share</i>. Aim for 170 to 190 words.",
 "bn": "প্রশ্ন: 1990 থেকে 2025 পর্যন্ত মাথাপিছু সাপ্তাহিক চা ও কফি পানের লাইন গ্রাফ। মূল প্রবণতা: চা কমেছে, কফি বেড়েছে, 2008 সালের দিকে দুই লাইন ক্রস করেছে।"
+},
+{
+"id": "WA8",
+"task": 1,
+"title": "Task 1 (Academic): Household electricity use",
+"prompt": "The table below shows how electricity was used in an average household in one country in 1995 and 2025.",
+"instr": "Summarize the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+"visual": {
+"type": "table",
+"title": "Share of household electricity use (%)",
+"head": [
+"Use",
+"1995",
+"2025"
+],
+"rows": [
+[
+"Heating and cooling",
+"45",
+"30"
+],
+[
+"Water heating",
+"20",
+"15"
+],
+[
+"Lighting",
+"15",
+"5"
+],
+[
+"Kitchen appliances",
+"12",
+"20"
+],
+[
+"Electronics and computers",
+"8",
+"30"
+]
+]
+},
+"model": "The table compares how electricity was used in an average home in one country in 1995 and 2025.\n\nOverall, the pattern of electricity use changed considerably. Heating and cooling remained one of the largest uses, but its share fell, while electronics and computers grew from the smallest category to joint largest. Lighting saw the sharpest proportional fall.\n\nIn 1995, heating and cooling accounted for almost half of household electricity use, at 45%. Water heating made up a fifth of the total, and lighting 15%. Kitchen appliances used 12%, and electronics and computers just 8%.\n\nBy 2025, the share for heating and cooling had dropped to 30%, and water heating had fallen to 15%. Lighting declined most dramatically, to only 5%, a third of its earlier share. In contrast, the proportion used by kitchen appliances rose to 20%, and electronics and computers almost quadrupled their share to 30%, equal to heating and cooling.",
+"tips": "<b>Structure:</b> 1) paraphrase the question; 2) an overview of the 2 or 3 main trends (no numbers needed here); 3) two body paragraphs with key figures and comparisons. <b>Do not</b> give opinions or explain causes. Use a range of comparison language: <i>rose sharply, remained stable, twice as high as, the largest share</i>. Aim for 170 to 190 words.",
+"bn": "প্রশ্ন: 1995 ও 2025 সালে গৃহস্থালি বিদ্যুৎ ব্যবহারের অংশের টেবিল। মূল প্রবণতা: গরম-ঠান্ডা ও আলো কমেছে, ইলেকট্রনিক্স অনেক বেড়ে সমান শীর্ষে।"
 }
 ],
 "gt1": [
@@ -17691,6 +20142,17 @@ window.IELTS = {
 "model": "Dear Emma,\n\nI'm so excited that you're finally coming to visit! I've been thinking about what we can do while you're here, and I think you're going to love it.\n\nOn the first day, I'd like to take you to the old river market, where you can try lots of local snacks and watch the boats come in. If you're not too tired, we could climb the hill behind the university in the evening, because the view of the town at sunset is amazing. Another day we could visit the tea gardens just outside town, which are beautiful and very peaceful.\n\nYou're coming at the start of the rainy season, so expect it to be hot and humid, around 32 degrees, with heavy showers most afternoons. The mornings are usually clear, so we'll plan our sightseeing for then.\n\nI'd suggest bringing light cotton clothes, comfortable sandals that you don't mind getting wet and a small umbrella. Don't forget sunscreen and mosquito repellent, too.\n\nLet me know your flight details and I'll meet you at the station.\n\nBest wishes,\nSumaiya",
 "tips": "<b>Structure:</b> greeting, purpose in the first lines, one paragraph for each bullet point, a clear closing. Match the tone: formal (Dear Sir or Madam / Yours faithfully), semi-formal (Dear Mr Brown / Yours sincerely), informal (Hi Sam / Best wishes). Cover <b>all three bullet points</b> fully. Aim for 160 to 190 words.",
 "bn": "প্রশ্ন: বিদেশি বন্ধু আপনার শহরে আসছে, তাকে অনানুষ্ঠানিক চিঠি। ঘোরার জায়গা, আবহাওয়া ও কী আনতে হবে, তিনটিই লিখুন (Dear Emma / Best wishes)।"
+},
+{
+"id": "WG8",
+"task": 1,
+"title": "Task 1 (General): Letter to a manager asking for time off",
+"visual": null,
+"prompt": "You need to take some time off work to deal with a family matter. Write a letter to your manager. In your letter:<ul><li>explain why you need time off</li><li>say how much time you need</li><li>suggest how your work can be covered while you are away</li></ul>Begin your letter: <i>Dear ...,</i>",
+"instr": "Write at least 150 words. You do NOT need to write any addresses.",
+"model": "Dear Mr Thompson,\n\nI am writing to ask whether I could take some time off work next month to deal with a family matter.\n\nMy father is having a knee operation on 14 April, and the doctors have said that he will need help at home for about a week afterwards. My mother is not able to manage on her own, and as my only brother lives abroad, I am the only family member who can stay with them.\n\nI would therefore like to request five working days of leave, from 14 to 18 April. I would be happy to take this from my annual leave, and I have checked that I still have eight days remaining this year.\n\nI have already spoken to my colleague Priya, who has kindly agreed to handle my customer emails while I am away. I will also finish the monthly sales report before I leave and prepare a short list of any urgent tasks. In addition, I can check my messages once a day in case there is anything important.\n\nThank you for considering my request.\n\nYours sincerely,\nArif Hassan",
+"tips": "<b>Structure:</b> greeting, purpose in the first lines, one paragraph for each bullet point, a clear closing. Match the tone: formal (Dear Sir or Madam / Yours faithfully), semi-formal (Dear Mr Brown / Yours sincerely), informal (Hi Sam / Best wishes). Cover <b>all three bullet points</b> fully. Aim for 160 to 190 words.",
+"bn": "প্রশ্ন: পারিবারিক কারণে ছুটি চেয়ে ম্যানেজারকে চিঠি। আধা-আনুষ্ঠানিক (Dear Mr ... / Yours sincerely): কারণ, কত দিন, কাজ কীভাবে সামলানো হবে।"
 }
 ],
 "t2": [
@@ -17770,6 +20232,17 @@ window.IELTS = {
 "model": "Space programs cost governments billions of dollars every year, and people disagree about whether this is a good use of public money. This essay will discuss both sides before explaining why I believe some spending on space is justified.\n\nOn the one hand, critics argue that the money would be better spent on urgent problems at home. Millions of people still lack clean water, good healthcare or decent housing, and climate change requires huge investment. From this point of view, sending probes to distant planets seems like a luxury that only benefits a small number of scientists.\n\nOn the other hand, supporters point out that space research brings practical benefits to everyone. Satellites make weather forecasting, navigation and global communication possible, and they are essential for monitoring climate change, deforestation and natural disasters. Technologies first developed for space, such as improved materials and medical imaging techniques, have also found uses in everyday life. Furthermore, space exploration inspires young people to study science and engineering, which benefits the economy in the long term.\n\nIn my opinion, governments should continue to fund space programs, but at a sensible level and with a clear focus on benefits for people on Earth. Space budgets are usually a very small share of total government spending, so cutting them would do little to solve poverty, while the knowledge gained can help us manage the planet better.\n\nIn conclusion, although problems on Earth must remain the priority, space exploration and solving those problems are not opposites. Carefully chosen space projects can contribute to a better life on our own planet.",
 "tips": "<b>Structure:</b> introduction (paraphrase + clear position), two body paragraphs (one main idea each, explained and supported with an example), conclusion (restate your position). Answer every part of the question. Use linking words naturally, not mechanically, and vary sentence structures. Aim for 270 to 300 words in 40 minutes.",
 "bn": "প্রশ্ন: মহাকাশ গবেষণায় সরকারি ব্যয় বনাম পৃথিবীর সমস্যা সমাধান, দুই মত আলোচনা করে নিজের মত দিন। প্রতিটি মতের জন্য আলাদা অনুচ্ছেদ লিখুন।"
+},
+{
+"id": "WT8",
+"task": 2,
+"title": "Task 2: Tourism and local communities (advantages and disadvantages)",
+"visual": null,
+"prompt": "International tourism has grown rapidly in recent decades. Do the advantages of this for local communities outweigh the disadvantages?",
+"instr": "Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+"model": "Cheaper flights and online booking have made international travel possible for far more people than ever before, and many towns and cities now receive millions of visitors a year. In my view, tourism brings important benefits to local communities, but these only outweigh the drawbacks when it is carefully managed.\n\nThe main advantage is economic. Tourism creates jobs in hotels, restaurants, transport and shops, often in regions where other work is scarce. The income from visitors can also pay for the protection of historic buildings and natural areas, which might otherwise be neglected. In addition, contact with visitors can encourage local people to take pride in their culture and traditions.\n\nHowever, mass tourism can also cause serious problems. In popular cities, short-term holiday rentals have pushed up rents, forcing residents out of their own neighborhoods. Crowds can damage fragile sites and create noise and litter, and many tourism jobs are seasonal and poorly paid. Some places, such as Venice and Barcelona, have seen protests by residents who feel their cities are being turned into theme parks.\n\nWhether the advantages outweigh the disadvantages therefore depends largely on how tourism is managed. Measures such as limiting short-term rentals, charging visitor taxes and spreading tourists across more places and seasons can protect communities while keeping the economic benefits. Where such policies exist, I believe tourism is clearly positive.\n\nIn conclusion, international tourism offers local communities valuable income and opportunities, but without careful planning it can damage the very places that attract visitors. With sensible management, its benefits can outweigh its costs.",
+"tips": "<b>Structure:</b> introduction (paraphrase + clear position), two body paragraphs (one main idea each, explained and supported with an example), conclusion (restate your position). Answer every part of the question. Use linking words naturally, not mechanically, and vary sentence structures. Aim for 270 to 300 words in 40 minutes.",
+"bn": "প্রশ্ন: আন্তর্জাতিক পর্যটনের সুবিধা কি স্থানীয় সম্প্রদায়ের অসুবিধার চেয়ে বেশি? স্পষ্ট অবস্থান দিন, সুবিধা ও অসুবিধার আলাদা অনুচ্ছেদ লিখুন।"
 }
 ]
 },
@@ -18143,6 +20616,59 @@ window.IELTS = {
 ],
 "words": "<i>it depends on</i>, <i>spot your mistakes</i>, <i>pick up</i>, <i>in some ways</i>, <i>stay motivated</i>",
 "bn": "পার্ট 3: দক্ষতা শেখা নিয়ে আলোচনা। 'It depends' দিয়ে শুরু করে দুই দিকের উদাহরণ দিন।"
+}
+},
+{
+"id": "S8",
+"title": "Set 8: Shopping, a gift you gave, consumer culture",
+"p1": {
+"topic": "Shopping",
+"qs": [
+"Do you enjoy shopping?",
+"Do you prefer shopping online or in stores?",
+"What was the last thing you bought?",
+"Do you usually plan what you buy?",
+"Are there any shops you visit often?"
+],
+"sample": [
+"<b>Q: Online or in stores?</b> It depends on what I'm buying. For books and electronics I usually order online, because it's quicker and I can compare prices. But for clothes and shoes I prefer going to a shop, since I like to try things on first.",
+"<b>Q: Do you usually plan what you buy?</b> For groceries, yes, I make a list on my phone, otherwise I end up buying snacks I don't need. For other things I'm more spontaneous, which isn't always a good idea."
+],
+"words": "<i>it depends on</i>, <i>compare prices</i>, <i>try things on</i>, <i>end up</i>, <i>spontaneous</i>",
+"bn": "পার্ট 1: কেনাকাটা নিয়ে সহজ প্রশ্ন। উত্তরে কারণ দিন এবং দরকার হলে 'it depends' ব্যবহার করুন।"
+},
+"p2": {
+"topic": "A gift you gave",
+"card": "Describe a gift you gave to someone that they really liked.",
+"bullets": [
+"what the gift was",
+"who you gave it to",
+"why you chose it"
+],
+"last": "and explain how the person felt about it.",
+"sample": [
+"I'd like to talk about a photo album I made for my grandmother on her seventy-fifth birthday last year.",
+"My grandmother lives in our village, and she often talks about the past, but most of her old photos were stored in boxes and some were getting damaged.",
+"So, a few weeks before her birthday, I collected the photos, scanned them and printed copies. I arranged them in an album in the order the events happened, from her wedding to the births of her grandchildren, and I wrote short notes under each picture after asking my parents and uncles about the stories behind them.",
+"When she opened it, she was silent for a moment, and then she started crying, but they were happy tears. She spent the whole evening turning the pages and telling us stories we had never heard. I think she liked it because it showed that we cared about her memories, not just about buying something expensive."
+],
+"words": "<i>stored in boxes</i>, <i>in the order the events happened</i>, <i>the stories behind them</i>, <i>happy tears</i>, <i>not just about</i>",
+"bn": "পার্ট 2: আপনার দেওয়া একটি পছন্দের উপহারের বর্ণনা: কী, কাকে, কেন বেছেছেন, তিনি কেমন অনুভব করেছেন। 1 থেকে 2 মিনিট বলুন।"
+},
+"p3": {
+"topic": "Consumer culture",
+"qs": [
+"Do people buy more things than they need nowadays?",
+"How does advertising influence young people?",
+"Is online shopping good for local businesses?",
+"Should people repair things instead of replacing them?"
+],
+"sample": [
+"<b>Q: Do people buy more than they need?</b> I think many people do. Cheap clothes and constant online offers make it very easy to buy on impulse. But I've also noticed a growing interest in buying less, for example second-hand clothes and renting things you only use once.",
+"<b>Q: Repair or replace?</b> Ideally, repair. It saves money and creates less waste. The problem is that many products today are designed in a way that makes repairs difficult or expensive, so replacing them is often cheaper. I think manufacturers should be required to make spare parts available."
+],
+"words": "<i>buy on impulse</i>, <i>a growing interest in</i>, <i>second-hand</i>, <i>ideally</i>, <i>spare parts</i>",
+"bn": "পার্ট 3: ভোক্তা সংস্কৃতি নিয়ে আলোচনা। মতামত দিন, কারণ বলুন এবং বাস্তব উদাহরণ দিন।"
 }
 }
 ]
