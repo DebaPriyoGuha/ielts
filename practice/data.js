@@ -7555,6 +7555,907 @@ window.IELTS = {
 ]
 }
 ]
+},
+{
+"id": "L9",
+"title": "Test 9",
+"parts": [
+{
+"title": "Part 1: Joining a walking group",
+"context": "A man phones the organizer of a local walking group.",
+"speakers": {
+"Organizer": "f",
+"Mr Grant": "m"
+},
+"script": [
+[
+"Organizer",
+"Hello, Hillside Walkers, Jenny speaking."
+],
+[
+"Mr Grant",
+"Hi. I saw your poster in the library and I'm interested in joining the group."
+],
+[
+"Organizer",
+"Wonderful. Can I take your name?"
+],
+[
+"Mr Grant",
+"It's Peter Grant. G, R, A, N, T."
+],
+[
+"Organizer",
+"Thanks, Peter. Have you done much walking before?"
+],
+[
+"Mr Grant",
+"Not really, just around the park. I'm looking for something to get fitter."
+],
+[
+"Organizer",
+"Then I'd recommend our easy walks to start with. They're about eight kilometers and take around three hours, including a break for lunch."
+],
+[
+"Mr Grant",
+"When do they happen?"
+],
+[
+"Organizer",
+"Every Sunday. We meet at nine o'clock outside the railway station, and we share cars to get to the start of the walk."
+],
+[
+"Mr Grant",
+"Is there a membership fee?"
+],
+[
+"Organizer",
+"Yes, it's fifteen pounds a year. That covers insurance and our newsletter. Your first two walks are free, so you can try it before you pay."
+],
+[
+"Mr Grant",
+"That sounds fair. What should I bring?"
+],
+[
+"Organizer",
+"Good walking boots are the most important thing. Trainers aren't suitable, because the paths can be muddy. Also bring a waterproof jacket, plenty of water and a packed lunch."
+],
+[
+"Mr Grant",
+"OK. Do I need a map?"
+],
+[
+"Organizer",
+"No, the walk leader always carries one. But it's a good idea to bring a whistle in case you get separated from the group."
+],
+[
+"Mr Grant",
+"Right. Is there a way to find out about the walks in advance?"
+],
+[
+"Organizer",
+"Yes, the program is on our website, and we also send a text message on Saturday evenings if a walk is canceled because of bad weather. What's your mobile number?"
+],
+[
+"Mr Grant",
+"It's 07722 504 189."
+]
+],
+"groups": [
+{
+"instr": "Questions 1 to 10. Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+"items": [
+{
+"kind": "gap",
+"q": "Name: Peter ___",
+"ans": [
+"Grant"
+],
+"expl": "He spells it: G, R, A, N, T.",
+"bn": "নাম পিটার গ্রান্ট।",
+"id": "L9_1",
+"n": 1
+},
+{
+"kind": "gap",
+"q": "Easy walks: about ___ km",
+"ans": [
+"8",
+"eight"
+],
+"expl": "'They're about eight kilometers.'",
+"bn": "সহজ হাঁটা প্রায় ৮ কিলোমিটার।",
+"id": "L9_2",
+"n": 2
+},
+{
+"kind": "gap",
+"q": "Easy walks take about ___ hours",
+"ans": [
+"3",
+"three"
+],
+"expl": "'Take around three hours.'",
+"bn": "প্রায় তিন ঘণ্টা লাগে।",
+"id": "L9_3",
+"n": 3
+},
+{
+"kind": "gap",
+"q": "Meeting point: outside the railway ___",
+"ans": [
+"station"
+],
+"expl": "'Outside the railway station.'",
+"bn": "রেলস্টেশনের বাইরে মিলিত হয়।",
+"id": "L9_4",
+"n": 4
+},
+{
+"kind": "gap",
+"q": "Meeting time: ___ am on Sundays",
+"ans": [
+"9",
+"nine"
+],
+"expl": "'We meet at nine o'clock.'",
+"bn": "রবিবার সকাল ৯টায়।",
+"id": "L9_5",
+"n": 5
+},
+{
+"kind": "gap",
+"q": "Membership: £___ a year",
+"ans": [
+"15",
+"fifteen"
+],
+"expl": "'It's fifteen pounds a year.'",
+"bn": "বছরে ১৫ পাউন্ড।",
+"id": "L9_6",
+"n": 6
+},
+{
+"kind": "gap",
+"q": "Number of free walks: ___",
+"ans": [
+"2",
+"two"
+],
+"expl": "'Your first two walks are free.'",
+"bn": "প্রথম দুটি হাঁটা বিনামূল্যে।",
+"id": "L9_7",
+"n": 7
+},
+{
+"kind": "gap",
+"q": "Most important item: walking ___",
+"ans": [
+"boots"
+],
+"expl": "'Good walking boots are the most important thing.'",
+"bn": "সবচেয়ে জরুরি হাঁটার বুট।",
+"id": "L9_8",
+"n": 8
+},
+{
+"kind": "gap",
+"q": "Also bring a ___ in case you get separated",
+"ans": [
+"whistle"
+],
+"expl": "'Bring a whistle in case you get separated.'",
+"bn": "দল থেকে আলাদা হলে বাঁশি কাজে লাগে।",
+"id": "L9_9",
+"n": 9
+},
+{
+"kind": "gap",
+"q": "Cancellations are sent by text on ___ evenings",
+"ans": [
+"Saturday"
+],
+"expl": "'We also send a text message on Saturday evenings.'",
+"bn": "বাতিলের খবর শনিবার সন্ধ্যায় টেক্সটে।",
+"id": "L9_10",
+"n": 10
+}
+]
+}
+]
+},
+{
+"title": "Part 2: A tour of a recycling center",
+"context": "A guide shows a group of visitors around a recycling center.",
+"speakers": {
+"Guide": "m"
+},
+"script": [
+[
+"Guide",
+"Welcome to the Eastfield Recycling Center. I'm Martin, and I'll be showing you around this morning."
+],
+[
+"Guide",
+"The center opened in 2012 and handles waste from about a hundred and fifty thousand homes. Last year we recycled just over sixty percent of the material that came in, which is well above the national average."
+],
+[
+"Guide",
+"The biggest problem we face is contamination: items put in the wrong bin. A single greasy pizza box or a bag of food waste can spoil a whole load of paper, which then has to go to landfill. So please remember: clean and dry."
+],
+[
+"Guide",
+"Let me explain what happens to each material. Glass bottles and jars are crushed and sent to a factory where they're melted to make new bottles. Glass can be recycled again and again without losing quality."
+],
+[
+"Guide",
+"Paper and cardboard are pressed into large bales and sold to paper mills. Paper fibers get shorter each time they're recycled, so paper can only be recycled about five to seven times."
+],
+[
+"Guide",
+"Metal cans are separated by magnets, in the case of steel, and by a machine called an eddy current separator for aluminum. Recycling aluminum saves about ninety-five percent of the energy needed to make it from raw materials."
+],
+[
+"Guide",
+"Plastics are the most difficult. We sort them by type using infrared light, but some plastics, such as black food trays, are hard for the machines to detect."
+],
+[
+"Guide",
+"Finally, garden waste is composted on site and sold back to local gardeners at a low price."
+]
+],
+"groups": [
+{
+"instr": "Questions 11 to 15. Choose the correct letter, A, B or C.",
+"items": [
+{
+"kind": "mcq",
+"q": "How many homes does the center serve?",
+"opts": [
+[
+"A",
+"about 15,000"
+],
+[
+"B",
+"about 60,000"
+],
+[
+"C",
+"about 150,000"
+]
+],
+"ans": [
+"C"
+],
+"expl": "'About a hundred and fifty thousand homes.'",
+"bn": "প্রায় দেড় লাখ বাড়ির বর্জ্য সামলায়।",
+"id": "L9_11",
+"n": 11
+},
+{
+"kind": "mcq",
+"q": "What percentage of material was recycled last year?",
+"opts": [
+[
+"A",
+"just over 40%"
+],
+[
+"B",
+"just over 60%"
+],
+[
+"C",
+"about 95%"
+]
+],
+"ans": [
+"B"
+],
+"expl": "'Just over sixty percent.'",
+"bn": "গত বছর ৬০ শতাংশের একটু বেশি পুনর্ব্যবহৃত।",
+"id": "L9_12",
+"n": 12
+},
+{
+"kind": "mcq",
+"q": "What is the center's biggest problem?",
+"opts": [
+[
+"A",
+"a shortage of workers"
+],
+[
+"B",
+"items put in the wrong bin"
+],
+[
+"C",
+"the cost of machines"
+]
+],
+"ans": [
+"B"
+],
+"expl": "'Contamination: items put in the wrong bin.'",
+"bn": "সবচেয়ে বড় সমস্যা ভুল বিনে জিনিস ফেলা।",
+"id": "L9_13",
+"n": 13
+},
+{
+"kind": "mcq",
+"q": "Why can paper be recycled only a limited number of times?",
+"opts": [
+[
+"A",
+"Its fibers get shorter."
+],
+[
+"B",
+"Ink cannot be removed."
+],
+[
+"C",
+"It becomes too wet."
+]
+],
+"ans": [
+"A"
+],
+"expl": "'Paper fibers get shorter each time they're recycled.'",
+"bn": "প্রতিবার আঁশ ছোট হয়, তাই সীমিত বার পুনর্ব্যবহার।",
+"id": "L9_14",
+"n": 14
+},
+{
+"kind": "mcq",
+"q": "Which plastics are hard for machines to detect?",
+"opts": [
+[
+"A",
+"clear bottles"
+],
+[
+"B",
+"black food trays"
+],
+[
+"C",
+"milk containers"
+]
+],
+"ans": [
+"B"
+],
+"expl": "'Black food trays, are hard for the machines to detect.'",
+"bn": "কালো খাবারের ট্রে মেশিনে ধরা কঠিন।",
+"id": "L9_15",
+"n": 15
+}
+]
+},
+{
+"instr": "Questions 16 to 20. What happens to each material? Choose the correct letter, A to G.",
+"items": [
+{
+"kind": "match",
+"q": "Glass",
+"ans": [
+"C"
+],
+"expl": "'Melted to make new bottles... recycled again and again without losing quality.'",
+"bn": "কাচ গলিয়ে নতুন বোতল হয়।",
+"id": "L9_16",
+"n": 16
+},
+{
+"kind": "match",
+"q": "Paper and cardboard",
+"ans": [
+"E"
+],
+"expl": "'Pressed into large bales and sold to paper mills.'",
+"bn": "কাগজ গাঁট বেঁধে কাগজকলে বিক্রি।",
+"id": "L9_17",
+"n": 17
+},
+{
+"kind": "match",
+"q": "Steel cans",
+"ans": [
+"A"
+],
+"expl": "'Separated by magnets, in the case of steel.'",
+"bn": "ইস্পাতের ক্যান চুম্বক দিয়ে আলাদা।",
+"id": "L9_18",
+"n": 18
+},
+{
+"kind": "match",
+"q": "Plastics",
+"ans": [
+"F"
+],
+"expl": "'We sort them by type using infrared light.'",
+"bn": "প্লাস্টিক ইনফ্রারেড আলোয় বাছাই।",
+"id": "L9_19",
+"n": 19
+},
+{
+"kind": "match",
+"q": "Garden waste",
+"ans": [
+"G"
+],
+"expl": "'Composted on site and sold back to local gardeners.'",
+"bn": "বাগানের বর্জ্য কম্পোস্ট করে বিক্রি।",
+"id": "L9_20",
+"n": 20
+}
+],
+"options": [
+[
+"A",
+"separated using magnets"
+],
+[
+"B",
+"burned to produce electricity"
+],
+[
+"C",
+"melted to make new containers"
+],
+[
+"D",
+"sent abroad for processing"
+],
+[
+"E",
+"pressed into bales and sold"
+],
+[
+"F",
+"sorted using infrared light"
+],
+[
+"G",
+"turned into compost and sold locally"
+]
+]
+}
+]
+},
+{
+"title": "Part 3: Feedback on a presentation",
+"context": "Two students, Olivia and Daniel, discuss feedback on their marketing presentation with their tutor.",
+"speakers": {
+"Tutor": "m",
+"Olivia": "f",
+"Daniel": "m"
+},
+"script": [
+[
+"Tutor",
+"Thanks for coming in. I wanted to go through the feedback on your presentation about the new sports drink."
+],
+[
+"Olivia",
+"We were quite happy with it, but we weren't sure about the grade."
+],
+[
+"Tutor",
+"Overall it was good. Your market research was the strongest part. The survey of two hundred students gave you really useful data, and your charts were clear."
+],
+[
+"Daniel",
+"That took a long time, so I'm glad it was worth it."
+],
+[
+"Tutor",
+"The weakest part was the pricing section. You suggested a price, but you didn't explain how you arrived at it or compare it with competitors' prices."
+],
+[
+"Olivia",
+"That's fair. We ran out of time to research that properly."
+],
+[
+"Tutor",
+"Your delivery was mostly confident, but Daniel, you spoke quite fast, especially at the start."
+],
+[
+"Daniel",
+"I was nervous. I'll try to slow down next time."
+],
+[
+"Tutor",
+"And Olivia, you read from your notes a lot. Try to use them only as a reminder of key points and look at the audience more."
+],
+[
+"Olivia",
+"OK. What about the slides?"
+],
+[
+"Tutor",
+"Generally good, but a few had too much text. A good rule is no more than six lines on a slide."
+],
+[
+"Daniel",
+"For the final project, would you recommend we keep the same topic?"
+],
+[
+"Tutor",
+"Yes, you can build on what you've done. Focus on fixing the pricing section and adding an advertising plan. The final presentation will be twenty minutes, so five minutes longer than this one."
+]
+],
+"groups": [
+{
+"instr": "Questions 21 and 22. Choose TWO letters, A to E. Which TWO things did the tutor praise?",
+"items": [
+{
+"kind": "multi2",
+"q": "Which TWO things did the tutor praise?",
+"opts": [
+[
+"A",
+"the market research"
+],
+[
+"B",
+"the pricing section"
+],
+[
+"C",
+"the clear charts"
+],
+[
+"D",
+"Olivia's use of notes"
+],
+[
+"E",
+"Daniel's speed of speaking"
+]
+],
+"ans": [
+"A",
+"C"
+],
+"expl": "'Your market research was the strongest part... your charts were clear.'",
+"bn": "শিক্ষক বাজার গবেষণা ও পরিষ্কার চার্টের প্রশংসা করেন।",
+"id": "L9_21",
+"n": 21
+}
+]
+},
+{
+"instr": "Questions 23 to 27. Choose the correct letter, A, B or C.",
+"items": [
+{
+"kind": "mcq",
+"q": "How many students took part in the survey?",
+"opts": [
+[
+"A",
+"fifty"
+],
+[
+"B",
+"one hundred"
+],
+[
+"C",
+"two hundred"
+]
+],
+"ans": [
+"C"
+],
+"expl": "'The survey of two hundred students.'",
+"bn": "জরিপে দুইশো শিক্ষার্থী।",
+"id": "L9_23",
+"n": 23
+},
+{
+"kind": "mcq",
+"q": "What was missing from the pricing section?",
+"opts": [
+[
+"A",
+"a comparison with competitors' prices"
+],
+[
+"B",
+"a suggested price"
+],
+[
+"C",
+"a chart"
+]
+],
+"ans": [
+"A"
+],
+"expl": "'You didn't explain how you arrived at it or compare it with competitors' prices.'",
+"bn": "প্রতিযোগীদের দামের সাথে তুলনা ছিল না।",
+"id": "L9_24",
+"n": 24
+},
+{
+"kind": "mcq",
+"q": "What problem did Daniel have?",
+"opts": [
+[
+"A",
+"He spoke too quietly."
+],
+[
+"B",
+"He spoke too fast."
+],
+[
+"C",
+"He forgot his notes."
+]
+],
+"ans": [
+"B"
+],
+"expl": "'You spoke quite fast.'",
+"bn": "ড্যানিয়েল খুব দ্রুত কথা বলেছিল।",
+"id": "L9_25",
+"n": 25
+},
+{
+"kind": "mcq",
+"q": "What does the tutor advise Olivia to do?",
+"opts": [
+[
+"A",
+"read her notes more carefully"
+],
+[
+"B",
+"use notes only as reminders and look at the audience"
+],
+[
+"C",
+"memorize the whole presentation"
+]
+],
+"ans": [
+"B"
+],
+"expl": "'Use them only as a reminder of key points and look at the audience more.'",
+"bn": "নোট শুধু মনে করিয়ে দিতে ব্যবহার করে দর্শকের দিকে তাকাতে বলেন।",
+"id": "L9_26",
+"n": 26
+},
+{
+"kind": "mcq",
+"q": "What should the students add to the final project?",
+"opts": [
+[
+"A",
+"an advertising plan"
+],
+[
+"B",
+"a new topic"
+],
+[
+"C",
+"a second survey"
+]
+],
+"ans": [
+"A"
+],
+"expl": "'Focus on fixing the pricing section and adding an advertising plan.'",
+"bn": "চূড়ান্ত প্রকল্পে বিজ্ঞাপন পরিকল্পনা যোগ করতে হবে।",
+"id": "L9_27",
+"n": 27
+}
+]
+},
+{
+"instr": "Questions 28 to 30. Complete the sentences below. Write ONE WORD AND/OR A NUMBER for each answer.",
+"items": [
+{
+"kind": "gap",
+"q": "The presentation was about a new sports ___.",
+"ans": [
+"drink"
+],
+"expl": "'Your presentation about the new sports drink.'",
+"bn": "উপস্থাপনা ছিল নতুন স্পোর্টস ড্রিংক নিয়ে।",
+"id": "L9_28",
+"n": 28
+},
+{
+"kind": "gap",
+"q": "Slides should have no more than ___ lines.",
+"ans": [
+"6",
+"six"
+],
+"expl": "'No more than six lines on a slide.'",
+"bn": "স্লাইডে ছয় লাইনের বেশি নয়।",
+"id": "L9_29",
+"n": 29
+},
+{
+"kind": "gap",
+"q": "The final presentation will last ___ minutes.",
+"ans": [
+"20",
+"twenty"
+],
+"expl": "'The final presentation will be twenty minutes.'",
+"bn": "চূড়ান্ত উপস্থাপনা ২০ মিনিট।",
+"id": "L9_30",
+"n": 30
+}
+]
+}
+]
+},
+{
+"title": "Part 4: How volcanoes work",
+"context": "A lecture in an earth science course.",
+"speakers": {
+"Lecturer": "f"
+},
+"script": [
+[
+"Lecturer",
+"Today we're going to look at volcanoes: why they form, why they erupt and how scientists try to predict eruptions."
+],
+[
+"Lecturer",
+"Most volcanoes are found along the edges of tectonic plates. About three quarters of the world's active volcanoes lie around the Pacific Ocean, in a zone known as the Ring of Fire."
+],
+[
+"Lecturer",
+"Volcanoes form where molten rock, called magma, rises toward the surface. Once it reaches the surface, we call it lava."
+],
+[
+"Lecturer",
+"The type of eruption depends largely on how thick, or viscous, the magma is. Runny magma, like that in Hawaii, allows gas to escape easily, so eruptions tend to be gentle, with rivers of lava. Thick, sticky magma traps gas, pressure builds up, and the result can be a violent explosion that throws ash high into the atmosphere."
+],
+[
+"Lecturer",
+"Large eruptions can even affect the global climate. When Mount Pinatubo in the Philippines erupted in 1991, it released so much gas into the upper atmosphere that average global temperatures fell by about half a degree Celsius over the following year or so."
+],
+[
+"Lecturer",
+"Despite the danger, about eight hundred million people live within a hundred kilometers of an active volcano. Volcanic soil is very fertile, which is one reason people farm on the slopes."
+],
+[
+"Lecturer",
+"Scientists can't yet predict the exact date of an eruption, but there are warning signs. Small earthquakes often increase as magma moves underground. The ground may swell slightly, which can be measured using satellites, and volcanoes may release more gases, especially sulfur dioxide."
+]
+],
+"groups": [
+{
+"instr": "Questions 31 to 40. Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+"items": [
+{
+"kind": "gap",
+"q": "Most volcanoes lie along the edges of tectonic ___",
+"ans": [
+"plates"
+],
+"expl": "'Along the edges of tectonic plates.'",
+"bn": "বেশিরভাগ আগ্নেয়গিরি টেকটোনিক প্লেটের কিনারায়।",
+"id": "L9_31",
+"n": 31
+},
+{
+"kind": "gap",
+"q": "About three ___ of active volcanoes are in the Ring of Fire",
+"ans": [
+"quarters"
+],
+"expl": "'About three quarters of the world's active volcanoes.'",
+"bn": "প্রায় তিন-চতুর্থাংশ সক্রিয় আগ্নেয়গিরি রিং অব ফায়ারে।",
+"id": "L9_32",
+"n": 32
+},
+{
+"kind": "gap",
+"q": "Molten rock underground is called ___",
+"ans": [
+"magma"
+],
+"expl": "'Molten rock, called magma.'",
+"bn": "মাটির নিচের গলিত শিলাকে ম্যাগমা বলে।",
+"id": "L9_33",
+"n": 33
+},
+{
+"kind": "gap",
+"q": "Runny magma lets ___ escape easily",
+"ans": [
+"gas"
+],
+"expl": "'Allows gas to escape easily.'",
+"bn": "পাতলা ম্যাগমা থেকে গ্যাস সহজে বের হয়।",
+"id": "L9_34",
+"n": 34
+},
+{
+"kind": "gap",
+"q": "Thick magma can produce a violent ___",
+"ans": [
+"explosion"
+],
+"expl": "'The result can be a violent explosion.'",
+"bn": "ঘন ম্যাগমা প্রবল বিস্ফোরণ ঘটাতে পারে।",
+"id": "L9_35",
+"n": 35
+},
+{
+"kind": "gap",
+"q": "Mount Pinatubo erupted in ___",
+"ans": [
+"1991"
+],
+"expl": "'When Mount Pinatubo... erupted in 1991.'",
+"bn": "পিনাটুবো ১৯৯১ সালে অগ্ন্যুৎপাত করে।",
+"id": "L9_36",
+"n": 36
+},
+{
+"kind": "gap",
+"q": "Global temperatures fell by about half a ___",
+"ans": [
+"degree"
+],
+"expl": "'Fell by about half a degree Celsius.'",
+"bn": "বৈশ্বিক তাপমাত্রা প্রায় আধা ডিগ্রি কমে।",
+"id": "L9_37",
+"n": 37
+},
+{
+"kind": "gap",
+"q": "Volcanic soil is very ___",
+"ans": [
+"fertile"
+],
+"expl": "'Volcanic soil is very fertile.'",
+"bn": "আগ্নেয় মাটি খুব উর্বর।",
+"id": "L9_38",
+"n": 38
+},
+{
+"kind": "gap",
+"q": "Warning signs include more small ___",
+"ans": [
+"earthquakes"
+],
+"expl": "'Small earthquakes often increase.'",
+"bn": "সতর্কসংকেত: ছোট ভূমিকম্প বেড়ে যায়।",
+"id": "L9_39",
+"n": 39
+},
+{
+"kind": "gap",
+"q": "Ground swelling can be measured using ___",
+"ans": [
+"satellites"
+],
+"expl": "'Which can be measured using satellites.'",
+"bn": "মাটি ফুলে ওঠা স্যাটেলাইট দিয়ে মাপা যায়।",
+"id": "L9_40",
+"n": 40
+}
+]
+}
+]
+}
+]
 }
 ],
 "reading": {
@@ -13958,6 +14859,802 @@ window.IELTS = {
 ]
 }
 ]
+},
+{
+"id": "RAC9",
+"title": "Test 9",
+"parts": [
+{
+"passage": {
+"title": "Keeping Things Cold",
+"sub": null,
+"paras": [
+[
+"",
+"For most of history, keeping food cold was difficult and expensive. People stored food in cellars, buried it in snow or packed it in salt. Wealthy households in cooler countries built ice houses: deep, insulated buildings where blocks of ice cut from frozen lakes in winter could be kept, sometimes until the following summer."
+],
+[
+"",
+"In the nineteenth century, ice became a major industry. Ships carried ice from North America to cities as far away as India, where it was used to cool drinks and preserve food. However, natural ice was unreliable: a warm winter could ruin the harvest, and dirty lakes produced ice that was unsafe to eat."
+],
+[
+"",
+"The solution was to make cold artificially. In 1834, the inventor Jacob Perkins received a patent for a machine that used a liquid which absorbed heat as it evaporated and could then be compressed back into a liquid and used again. This principle, known as vapor compression, is still the basis of most refrigerators today. Later in the century, the German engineer Carl von Linde developed more efficient machines, first for breweries, which needed to control the temperature of beer."
+],
+[
+"",
+"Refrigerators for the home appeared in the early twentieth century, but early models were expensive and used toxic gases such as ammonia, which could leak and cause poisoning. In 1930, a team of chemists introduced chlorofluorocarbons, or CFCs, which were non-toxic and not flammable. Home refrigerators soon spread rapidly, first in the United States and later in Europe."
+],
+[
+"",
+"Decades later, scientists discovered that CFCs released into the air were destroying the ozone layer, which protects the Earth from harmful ultraviolet radiation. In 1987, governments signed the Montreal Protocol, an international agreement to phase out CFCs. It is widely considered one of the most successful environmental agreements ever made, and the ozone layer is now slowly recovering."
+],
+[
+"",
+"Refrigeration has transformed daily life. It allows food to be transported over long distances, reduces food poisoning and makes it possible to store vaccines and medicines. Yet it also has costs. Refrigerators and air conditioners use large amounts of electricity, and some of the gases that replaced CFCs are powerful greenhouse gases. Engineers are therefore developing cooling systems that use natural refrigerants with much less effect on the climate."
+]
+]
+},
+"groups": [
+{
+"instr": "Do the following statements agree with the information in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+"items": [
+{
+"kind": "tfng",
+"q": "Ice houses were mainly used by poor families.",
+"ans": [
+"FALSE"
+],
+"expl": "'Wealthy households in cooler countries built ice houses.'",
+"bn": "আইস হাউস মূলত গরিব পরিবার ব্যবহার করত: মিথ্যা।",
+"id": "RAC9_1",
+"n": 1
+},
+{
+"kind": "tfng",
+"q": "Ice from North America was shipped to India.",
+"ans": [
+"TRUE"
+],
+"expl": "'Ships carried ice from North America to cities as far away as India.'",
+"bn": "উত্তর আমেরিকা থেকে ভারতে বরফ পাঠানো হত: সত্য।",
+"id": "RAC9_2",
+"n": 2
+},
+{
+"kind": "tfng",
+"q": "Natural ice was always safe to eat.",
+"ans": [
+"FALSE"
+],
+"expl": "'Dirty lakes produced ice that was unsafe to eat.'",
+"bn": "প্রাকৃতিক বরফ সবসময় খাওয়ার জন্য নিরাপদ ছিল: মিথ্যা।",
+"id": "RAC9_3",
+"n": 3
+},
+{
+"kind": "tfng",
+"q": "Most modern refrigerators work on the same basic principle as Perkins's machine.",
+"ans": [
+"TRUE"
+],
+"expl": "'This principle... is still the basis of most refrigerators today.'",
+"bn": "আধুনিক ফ্রিজ পারকিন্সের যন্ত্রের মূলনীতিতেই চলে: সত্য।",
+"id": "RAC9_4",
+"n": 4
+},
+{
+"kind": "tfng",
+"q": "Linde's first machines were designed for hospitals.",
+"ans": [
+"FALSE"
+],
+"expl": "They were 'first for breweries'.",
+"bn": "লিন্ডের প্রথম যন্ত্র হাসপাতালের জন্য: মিথ্যা।",
+"id": "RAC9_5",
+"n": 5
+},
+{
+"kind": "tfng",
+"q": "Ammonia refrigerators were cheaper than CFC refrigerators.",
+"ans": [
+"NOT GIVEN"
+],
+"expl": "Prices of the two types are not compared.",
+"bn": "অ্যামোনিয়া ফ্রিজ সিএফসি ফ্রিজের চেয়ে সস্তা ছিল কিনা: উল্লেখ নেই।",
+"id": "RAC9_6",
+"n": 6
+},
+{
+"kind": "tfng",
+"q": "The ozone layer has now fully recovered.",
+"ans": [
+"FALSE"
+],
+"expl": "'The ozone layer is now slowly recovering.'",
+"bn": "ওজোন স্তর পুরোপুরি সেরে উঠেছে: মিথ্যা।",
+"id": "RAC9_7",
+"n": 7
+}
+]
+},
+{
+"instr": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+"items": [
+{
+"kind": "gap",
+"q": "Before refrigerators, food was stored in cellars, snow or ___.",
+"ans": [
+"salt"
+],
+"expl": "'Packed it in salt.'",
+"bn": "ফ্রিজের আগে খাবার সেলার, বরফ বা লবণে রাখা হত।",
+"id": "RAC9_8",
+"n": 8
+},
+{
+"kind": "gap",
+"q": "A warm winter could ruin the ice ___.",
+"ans": [
+"harvest"
+],
+"expl": "'A warm winter could ruin the harvest.'",
+"bn": "উষ্ণ শীতে বরফ সংগ্রহ নষ্ট হতে পারত।",
+"id": "RAC9_9",
+"n": 9
+},
+{
+"kind": "gap",
+"q": "Early home refrigerators used toxic gases such as ___.",
+"ans": [
+"ammonia"
+],
+"expl": "'Toxic gases such as ammonia.'",
+"bn": "প্রথম দিকের ফ্রিজে অ্যামোনিয়ার মতো বিষাক্ত গ্যাস ছিল।",
+"id": "RAC9_10",
+"n": 10
+},
+{
+"kind": "gap",
+"q": "CFCs were non-toxic and not ___.",
+"ans": [
+"flammable"
+],
+"expl": "'Which were non-toxic and not flammable.'",
+"bn": "সিএফসি বিষাক্ত ও দাহ্য ছিল না।",
+"id": "RAC9_11",
+"n": 11
+},
+{
+"kind": "gap",
+"q": "The ozone layer protects the Earth from ___ radiation.",
+"ans": [
+"ultraviolet"
+],
+"expl": "'Harmful ultraviolet radiation.'",
+"bn": "ওজোন স্তর অতিবেগুনি রশ্মি থেকে রক্ষা করে।",
+"id": "RAC9_12",
+"n": 12
+},
+{
+"kind": "gap",
+"q": "Refrigeration makes it possible to store ___ and medicines.",
+"ans": [
+"vaccines"
+],
+"expl": "'Store vaccines and medicines.'",
+"bn": "হিমায়ন টিকা ও ওষুধ সংরক্ষণ সম্ভব করে।",
+"id": "RAC9_13",
+"n": 13
+}
+]
+}
+]
+},
+{
+"passage": {
+"title": "The Hidden Cost of Noise",
+"sub": null,
+"paras": [
+[
+"A",
+"When people think of pollution, they usually picture dirty air or water. Noise is rarely seen as a serious threat. Yet the World Health Organization regards environmental noise as one of the most important environmental risks to health in Europe, second only to air pollution."
+],
+[
+"B",
+"The most obvious effect is on sleep. Traffic, aircraft and trains can wake people up or prevent deep sleep, even when they do not fully wake. Because the body reacts to sudden sounds by releasing stress hormones, people exposed to loud noise at night may feel tired and irritable the next day without realizing why."
+],
+[
+"C",
+"Over longer periods, the effects can be more serious. Large studies have linked long-term exposure to road and aircraft noise with high blood pressure and heart disease. The WHO has published guidelines recommending that average road traffic noise should be kept below 53 decibels, a level that is exceeded in many city streets."
+],
+[
+"D",
+"Noise also affects learning. Studies of schools near busy airports have found that children exposed to aircraft noise tend to have poorer reading comprehension and memory than similar children in quieter schools. In one study, when an old airport closed and a new one opened elsewhere, children near the old airport improved, while those near the new one began to fall behind."
+],
+[
+"E",
+"Humans are not the only victims. Many animals rely on sound to find food, attract mates and avoid predators. Birds in cities often sing at a higher pitch or at night to be heard above traffic. In the oceans, noise from ships and underwater exploration can interfere with the calls of whales, which communicate over long distances."
+],
+[
+"F",
+"Several solutions exist. Quieter road surfaces and tires can reduce traffic noise, and noise barriers along motorways can protect nearby homes. Some cities have experimented with cameras that identify vehicles making excessive noise, while others have introduced lower speed limits at night. Better insulation of homes and limits on night flights can also help."
+],
+[
+"G",
+"Perhaps the most important step, however, is to treat noise as a real form of pollution. In many countries, it is still given far less attention in planning decisions than air quality. As cities grow denser, campaigners argue, quiet should be seen not as a luxury but as a basic need."
+]
+]
+},
+"groups": [
+{
+"instr": "The passage has seven paragraphs, A to G. Which paragraph contains the following information? You may use any letter more than once.",
+"items": [
+{
+"kind": "match",
+"q": "an example of a natural experiment involving airports",
+"ans": [
+"D"
+],
+"expl": "'When an old airport closed and a new one opened elsewhere...'",
+"bn": "বিমানবন্দর নিয়ে প্রাকৃতিক পরীক্ষার উদাহরণ: D।",
+"id": "RAC9_14",
+"n": 14
+},
+{
+"kind": "match",
+"q": "a recommended maximum noise level",
+"ans": [
+"C"
+],
+"expl": "'Kept below 53 decibels.'",
+"bn": "সুপারিশকৃত সর্বোচ্চ শব্দমাত্রা: C।",
+"id": "RAC9_15",
+"n": 15
+},
+{
+"kind": "match",
+"q": "the effect of noise on wildlife",
+"ans": [
+"E"
+],
+"expl": "'Birds in cities often sing at a higher pitch... whales.'",
+"bn": "বন্যপ্রাণীর উপর শব্দের প্রভাব: E।",
+"id": "RAC9_16",
+"n": 16
+},
+{
+"kind": "match",
+"q": "the use of technology to catch noisy vehicles",
+"ans": [
+"F"
+],
+"expl": "'Cameras that identify vehicles making excessive noise.'",
+"bn": "শব্দকারী যানবাহন ধরতে প্রযুক্তি: F।",
+"id": "RAC9_17",
+"n": 17
+},
+{
+"kind": "match",
+"q": "a comparison between noise and another environmental risk",
+"ans": [
+"A"
+],
+"expl": "'Second only to air pollution.'",
+"bn": "শব্দ ও অন্য পরিবেশগত ঝুঁকির তুলনা: A।",
+"id": "RAC9_18",
+"n": 18
+}
+],
+"options": [
+[
+"A",
+"Paragraph A"
+],
+[
+"B",
+"Paragraph B"
+],
+[
+"C",
+"Paragraph C"
+],
+[
+"D",
+"Paragraph D"
+],
+[
+"E",
+"Paragraph E"
+],
+[
+"F",
+"Paragraph F"
+],
+[
+"G",
+"Paragraph G"
+]
+]
+},
+{
+"instr": "Choose the correct letter, A, B, C or D.",
+"items": [
+{
+"kind": "mcq",
+"q": "Why might people feel tired after a noisy night without knowing why?",
+"opts": [
+[
+"A",
+"They dream more."
+],
+[
+"B",
+"Noise disturbs deep sleep even if they do not fully wake."
+],
+[
+"C",
+"They go to bed later."
+],
+[
+"D",
+"Noise makes them hungry."
+]
+],
+"ans": [
+"B"
+],
+"expl": "'Prevent deep sleep, even when they do not fully wake.'",
+"bn": "পুরোপুরি না জাগলেও শব্দ গভীর ঘুম ব্যাহত করে।",
+"id": "RAC9_19",
+"n": 19
+},
+{
+"kind": "mcq",
+"q": "What health problems are linked to long-term noise?",
+"opts": [
+[
+"A",
+"skin disease"
+],
+[
+"B",
+"high blood pressure and heart disease"
+],
+[
+"C",
+"poor eyesight"
+],
+[
+"D",
+"broken bones"
+]
+],
+"ans": [
+"B"
+],
+"expl": "'Linked... with high blood pressure and heart disease.'",
+"bn": "দীর্ঘমেয়াদি শব্দ উচ্চ রক্তচাপ ও হৃদরোগের সাথে যুক্ত।",
+"id": "RAC9_20",
+"n": 20
+},
+{
+"kind": "mcq",
+"q": "How do some city birds respond to traffic noise?",
+"opts": [
+[
+"A",
+"They stop singing."
+],
+[
+"B",
+"They sing at a higher pitch or at night."
+],
+[
+"C",
+"They move to the countryside."
+],
+[
+"D",
+"They sing louder only in winter."
+]
+],
+"ans": [
+"B"
+],
+"expl": "'Sing at a higher pitch or at night to be heard above traffic.'",
+"bn": "শহরের পাখি উঁচু সুরে বা রাতে গান গায়।",
+"id": "RAC9_21",
+"n": 21
+},
+{
+"kind": "mcq",
+"q": "What is the writer's main point in paragraph G?",
+"opts": [
+[
+"A",
+"Noise is impossible to reduce."
+],
+[
+"B",
+"Noise should be treated as real pollution."
+],
+[
+"C",
+"Air pollution is no longer important."
+],
+[
+"D",
+"Cities should stop growing."
+]
+],
+"ans": [
+"B"
+],
+"expl": "'Treat noise as a real form of pollution.'",
+"bn": "শব্দকে প্রকৃত দূষণ হিসেবে গণ্য করা উচিত।",
+"id": "RAC9_22",
+"n": 22
+}
+]
+},
+{
+"instr": "Complete the summary below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+"items": [
+{
+"kind": "gap",
+"q": "Sudden sounds make the body release ___.",
+"ans": [
+"stress hormones"
+],
+"expl": "'Releasing stress hormones.'",
+"bn": "হঠাৎ শব্দে শরীর স্ট্রেস হরমোন নিঃসরণ করে।",
+"id": "RAC9_23",
+"n": 23
+},
+{
+"kind": "gap",
+"q": "Children near airports may have poorer reading ___.",
+"ans": [
+"comprehension"
+],
+"expl": "'Poorer reading comprehension and memory.'",
+"bn": "বিমানবন্দরের কাছের শিশুদের পড়ে বোঝার ক্ষমতা কম হতে পারে।",
+"id": "RAC9_24",
+"n": 24
+},
+{
+"kind": "gap",
+"q": "Noise from ships can interfere with the calls of ___.",
+"ans": [
+"whales"
+],
+"expl": "'Interfere with the calls of whales.'",
+"bn": "জাহাজের শব্দ তিমির ডাকে বাধা দেয়।",
+"id": "RAC9_25",
+"n": 25
+},
+{
+"kind": "gap",
+"q": "Noise ___ along motorways protect nearby homes.",
+"ans": [
+"barriers"
+],
+"expl": "'Noise barriers along motorways can protect nearby homes.'",
+"bn": "মহাসড়কের পাশে শব্দ প্রতিবন্ধক কাছের বাড়ি রক্ষা করে।",
+"id": "RAC9_26",
+"n": 26
+}
+]
+}
+]
+},
+{
+"passage": {
+"title": "Rethinking Homework",
+"sub": null,
+"paras": [
+[
+"",
+"Few school traditions provoke as much argument as homework. Parents complain that it takes over family evenings; teachers say it is necessary to cover the syllabus; and children, unsurprisingly, would mostly prefer to do without it. Some schools have abolished homework altogether. I believe the debate has been framed in the wrong way: the question is not whether homework should exist, but what kind and how much."
+],
+[
+"",
+"The research evidence is more nuanced than either side admits. A well-known review of studies in the United States, published in 2006, found a positive relationship between homework and achievement, but the relationship was much stronger for older students than for young children. For pupils in primary school, the benefits for test scores appeared small."
+],
+[
+"",
+"This should not surprise us. Younger children have shorter attention spans and less ability to study independently, so long assignments may simply lead to frustration and conflict at home. For them, I would argue, the most valuable homework is reading for pleasure, perhaps with a parent, rather than worksheets."
+],
+[
+"",
+"For older students, homework can be genuinely useful, especially when it involves practice that cannot be done in class, such as solving problems, revising for tests or writing extended essays. But quantity matters. One widely quoted guideline suggests about ten minutes per night for each school year, so that a student in their tenth year of school would do around a hundred minutes. Beyond a certain point, additional homework appears to bring little benefit and may increase stress."
+],
+[
+"",
+"There is also a question of fairness. Students from wealthier homes are more likely to have a quiet place to work, a computer and parents with time to help. Homework that depends heavily on such support can widen the gap between rich and poor students. Schools can reduce this effect by offering supervised homework clubs where students can work after lessons."
+],
+[
+"",
+"Finally, the purpose of each task should be clear. Too often, homework is set because it is expected rather than because it serves a specific aim. Teachers should ask whether a task practices a skill, prepares students for the next lesson or deepens their understanding. If it does none of these things, it is probably not worth setting."
+]
+]
+},
+"groups": [
+{
+"instr": "Do the following statements agree with the views of the writer? Choose YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+"items": [
+{
+"kind": "ynng",
+"q": "The main question is whether homework should exist at all.",
+"ans": [
+"NO"
+],
+"expl": "'The question is not whether homework should exist, but what kind and how much.'",
+"bn": "মূল প্রশ্ন হলো হোমওয়ার্ক থাকা উচিত কিনা: না।",
+"id": "RAC9_27",
+"n": 27
+},
+{
+"kind": "ynng",
+"q": "The research evidence is simpler than people on both sides believe.",
+"ans": [
+"NO"
+],
+"expl": "'The research evidence is more nuanced than either side admits.'",
+"bn": "গবেষণার প্রমাণ মানুষের ধারণার চেয়ে সরল: না।",
+"id": "RAC9_28",
+"n": 28
+},
+{
+"kind": "ynng",
+"q": "Reading for pleasure is useful homework for young children.",
+"ans": [
+"YES"
+],
+"expl": "'For them... the most valuable homework is reading for pleasure.'",
+"bn": "ছোটদের জন্য আনন্দের জন্য পড়া উপকারী হোমওয়ার্ক: হ্যাঁ।",
+"id": "RAC9_29",
+"n": 29
+},
+{
+"kind": "ynng",
+"q": "Students in private schools receive more homework than those in state schools.",
+"ans": [
+"NOT GIVEN"
+],
+"expl": "Private and state schools are not compared.",
+"bn": "বেসরকারি স্কুলে বেশি হোমওয়ার্ক দেওয়া হয় কিনা: উল্লেখ নেই।",
+"id": "RAC9_30",
+"n": 30
+},
+{
+"kind": "ynng",
+"q": "Teachers should sometimes set homework simply because it is expected.",
+"ans": [
+"NO"
+],
+"expl": "'Too often, homework is set because it is expected rather than because it serves a specific aim.' Such tasks are 'probably not worth setting'.",
+"bn": "শুধু প্রত্যাশিত বলে হোমওয়ার্ক দেওয়া উচিত: না।",
+"id": "RAC9_31",
+"n": 31
+}
+]
+},
+{
+"instr": "Choose the correct letter, A, B, C or D.",
+"items": [
+{
+"kind": "mcq",
+"q": "What did the 2006 review find?",
+"opts": [
+[
+"A",
+"Homework helps young children most."
+],
+[
+"B",
+"The link with achievement is stronger for older students."
+],
+[
+"C",
+"Homework has no effect at all."
+],
+[
+"D",
+"Homework lowers achievement."
+]
+],
+"ans": [
+"B"
+],
+"expl": "'The relationship was much stronger for older students.'",
+"bn": "বড় শিক্ষার্থীদের ক্ষেত্রে সম্পর্ক বেশি শক্তিশালী।",
+"id": "RAC9_32",
+"n": 32
+},
+{
+"kind": "mcq",
+"q": "According to the guideline, how much homework would a student in their tenth year do each night?",
+"opts": [
+[
+"A",
+"about 10 minutes"
+],
+[
+"B",
+"about 50 minutes"
+],
+[
+"C",
+"about 100 minutes"
+],
+[
+"D",
+"about 3 hours"
+]
+],
+"ans": [
+"C"
+],
+"expl": "'A student in their tenth year of school would do around a hundred minutes.'",
+"bn": "দশম বর্ষের শিক্ষার্থী প্রায় একশো মিনিট।",
+"id": "RAC9_33",
+"n": 33
+},
+{
+"kind": "mcq",
+"q": "Why can homework increase inequality?",
+"opts": [
+[
+"A",
+"Wealthier students have more support at home."
+],
+[
+"B",
+"Poorer students are given more homework."
+],
+[
+"C",
+"Teachers mark wealthier students more kindly."
+],
+[
+"D",
+"Homework clubs are expensive."
+]
+],
+"ans": [
+"A"
+],
+"expl": "'Students from wealthier homes are more likely to have a quiet place to work, a computer and parents with time to help.'",
+"bn": "ধনী পরিবারের শিক্ষার্থীরা বাড়িতে বেশি সহায়তা পায়।",
+"id": "RAC9_34",
+"n": 34
+},
+{
+"kind": "mcq",
+"q": "What does the writer suggest schools can do about fairness?",
+"opts": [
+[
+"A",
+"abolish all homework"
+],
+[
+"B",
+"offer supervised homework clubs"
+],
+[
+"C",
+"give homework only to older students"
+],
+[
+"D",
+"send parents guides"
+]
+],
+"ans": [
+"B"
+],
+"expl": "'Offering supervised homework clubs.'",
+"bn": "স্কুল তত্ত্বাবধানে হোমওয়ার্ক ক্লাব চালাতে পারে।",
+"id": "RAC9_35",
+"n": 35
+}
+]
+},
+{
+"instr": "Complete each sentence with the correct ending, A to G.",
+"items": [
+{
+"kind": "match",
+"q": "Parents complain that homework",
+"ans": [
+"D"
+],
+"expl": "'It takes over family evenings.'",
+"bn": "অভিভাবকদের অভিযোগ, হোমওয়ার্ক পারিবারিক সন্ধ্যা দখল করে।",
+"id": "RAC9_36",
+"n": 36
+},
+{
+"kind": "match",
+"q": "Long assignments for young children",
+"ans": [
+"A"
+],
+"expl": "'May simply lead to frustration and conflict at home.'",
+"bn": "ছোটদের দীর্ঘ কাজ বাড়িতে হতাশা ও দ্বন্দ্ব আনে।",
+"id": "RAC9_37",
+"n": 37
+},
+{
+"kind": "match",
+"q": "Homework for older students is most useful",
+"ans": [
+"F"
+],
+"expl": "'When it involves practice that cannot be done in class.'",
+"bn": "বড়দের হোমওয়ার্ক বেশি কাজের যখন ক্লাসে করা যায় না এমন অনুশীলন হয়।",
+"id": "RAC9_38",
+"n": 38
+},
+{
+"kind": "match",
+"q": "Too much homework",
+"ans": [
+"G"
+],
+"expl": "'May increase stress.'",
+"bn": "অতিরিক্ত হোমওয়ার্ক চাপ বাড়াতে পারে।",
+"id": "RAC9_39",
+"n": 39
+},
+{
+"kind": "match",
+"q": "Every homework task",
+"ans": [
+"C"
+],
+"expl": "'The purpose of each task should be clear.'",
+"bn": "প্রতিটি হোমওয়ার্কের উদ্দেশ্য স্পষ্ট হওয়া উচিত।",
+"id": "RAC9_40",
+"n": 40
+}
+],
+"options": [
+[
+"A",
+"may lead to frustration and conflict."
+],
+[
+"B",
+"should be marked by parents."
+],
+[
+"C",
+"should have a clear purpose."
+],
+[
+"D",
+"takes over family evenings."
+],
+[
+"E",
+"is always set by the head teacher."
+],
+[
+"F",
+"when it involves practice not possible in class."
+],
+[
+"G",
+"may bring little benefit and more stress."
+]
+]
+}
+]
+}
+]
 }
 ],
 "gt": [
@@ -19723,6 +21420,715 @@ window.IELTS = {
 ]
 }
 ]
+},
+{
+"id": "RGT9",
+"title": "Test 9",
+"parts": [
+{
+"passage": {
+"title": "Section 1: Car Rental at Westport Airport",
+"sub": null,
+"paras": [
+[
+"A",
+"<b>QuickDrive.</b> Desk inside the arrivals hall. Wide choice of small cars. Unlimited mileage. Drivers must be 25 or over. A credit card is required for the deposit."
+],
+[
+"B",
+"<b>EcoRent.</b> Electric and hybrid cars only. A free shuttle bus runs every 15 minutes to the rental office, five minutes from the terminal. Drivers aged 21 to 24 pay a small daily fee."
+],
+[
+"C",
+"<b>FamilyWheels.</b> Seven-seat vehicles and minivans. Child seats provided free of charge. Return the car with a full tank, or pay a refueling charge."
+],
+[
+"D",
+"<b>BudgetCar.</b> Lowest prices at the airport. Book at least 7 days ahead for the best rates. Mileage limited to 200 km per day; extra kilometers are charged."
+],
+[
+"E",
+"<b>Prestige Motors.</b> Luxury and sports cars. Delivery to your hotel available. All drivers must have held a full license for at least five years."
+]
+]
+},
+"groups": [
+{
+"instr": "Look at the five car rental companies, A to E. For which company are the following statements true? You may use any letter more than once.",
+"items": [
+{
+"kind": "match",
+"q": "You do not need to leave the terminal building to collect a car.",
+"ans": [
+"A"
+],
+"expl": "'Desk inside the arrivals hall.'",
+"bn": "গাড়ি নিতে টার্মিনাল ছাড়তে হয় না: A।",
+"id": "RGT9_1",
+"n": 1
+},
+{
+"kind": "match",
+"q": "Young drivers can rent a car for an extra cost.",
+"ans": [
+"B"
+],
+"expl": "'Drivers aged 21 to 24 pay a small daily fee.'",
+"bn": "তরুণ চালকরা অতিরিক্ত খরচে গাড়ি নিতে পারেন: B।",
+"id": "RGT9_2",
+"n": 2
+},
+{
+"kind": "match",
+"q": "There is a limit on how far you can drive each day.",
+"ans": [
+"D"
+],
+"expl": "'Mileage limited to 200 km per day.'",
+"bn": "প্রতিদিন কতদূর চালানো যাবে তার সীমা আছে: D।",
+"id": "RGT9_3",
+"n": 3
+},
+{
+"kind": "match",
+"q": "It offers no cars that run only on petrol.",
+"ans": [
+"B"
+],
+"expl": "'Electric and hybrid cars only.'",
+"bn": "শুধু পেট্রলে চলা গাড়ি নেই: B।",
+"id": "RGT9_4",
+"n": 4
+},
+{
+"kind": "match",
+"q": "Customers can receive the car where they are staying.",
+"ans": [
+"E"
+],
+"expl": "'Delivery to your hotel available.'",
+"bn": "যেখানে থাকেন সেখানে গাড়ি পৌঁছে দেয়: E।",
+"id": "RGT9_5",
+"n": 5
+},
+{
+"kind": "match",
+"q": "Parents do not have to pay for equipment for children.",
+"ans": [
+"C"
+],
+"expl": "'Child seats provided free of charge.'",
+"bn": "শিশুদের সরঞ্জামের জন্য টাকা লাগে না: C।",
+"id": "RGT9_6",
+"n": 6
+},
+{
+"kind": "match",
+"q": "Drivers need many years of driving experience.",
+"ans": [
+"E"
+],
+"expl": "'Held a full license for at least five years.'",
+"bn": "চালকের বহু বছরের অভিজ্ঞতা লাগে: E।",
+"id": "RGT9_7",
+"n": 7
+}
+],
+"options": [
+[
+"A",
+"QuickDrive"
+],
+[
+"B",
+"EcoRent"
+],
+[
+"C",
+"FamilyWheels"
+],
+[
+"D",
+"BudgetCar"
+],
+[
+"E",
+"Prestige Motors"
+]
+]
+}
+]
+},
+{
+"passage": {
+"title": "Section 1 (continued): Museum of Science: Visitor Information",
+"sub": null,
+"paras": [
+[
+"",
+"The museum is open daily from 10 am to 6 pm, and until 9 pm on the first Thursday of every month, when entry to the main galleries is free."
+],
+[
+"",
+"General admission costs $18 for adults and $10 for children aged 4 to 16. Children under 4 enter free. Tickets for the planetarium show must be booked separately and cost an extra $6."
+],
+[
+"",
+"Large bags and suitcases are not permitted in the galleries and must be left in the cloakroom, which is free of charge. Food may be eaten only in the café and the picnic area on the ground floor."
+],
+[
+"",
+"Photography without flash is allowed in all galleries except the temporary exhibition. Tripods may not be used at any time."
+],
+[
+"",
+"Wheelchairs can be borrowed free of charge from the information desk. All floors can be reached by lift."
+]
+]
+},
+"groups": [
+{
+"instr": "Do the following statements agree with the information in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+"items": [
+{
+"kind": "tfng",
+"q": "The museum stays open late every Thursday.",
+"ans": [
+"FALSE"
+],
+"expl": "Only 'on the first Thursday of every month'.",
+"bn": "প্রতি বৃহস্পতিবার জাদুঘর দেরি পর্যন্ত খোলা: মিথ্যা।",
+"id": "RGT9_8",
+"n": 8
+},
+{
+"kind": "tfng",
+"q": "A child aged 3 does not need a ticket.",
+"ans": [
+"TRUE"
+],
+"expl": "'Children under 4 enter free.'",
+"bn": "৩ বছরের শিশুর টিকিট লাগে না: সত্য।",
+"id": "RGT9_9",
+"n": 9
+},
+{
+"kind": "tfng",
+"q": "The general admission ticket includes the planetarium show.",
+"ans": [
+"FALSE"
+],
+"expl": "Planetarium tickets 'must be booked separately and cost an extra $6'.",
+"bn": "সাধারণ টিকিটে প্ল্যানেটেরিয়াম শো আছে: মিথ্যা।",
+"id": "RGT9_10",
+"n": 10
+},
+{
+"kind": "tfng",
+"q": "Visitors must pay to leave a suitcase in the cloakroom.",
+"ans": [
+"FALSE"
+],
+"expl": "The cloakroom 'is free of charge'.",
+"bn": "ক্লোকরুমে সুটকেস রাখতে টাকা লাগে: মিথ্যা।",
+"id": "RGT9_11",
+"n": 11
+},
+{
+"kind": "tfng",
+"q": "Visitors may take photos without flash in the temporary exhibition.",
+"ans": [
+"FALSE"
+],
+"expl": "Photography is allowed 'in all galleries except the temporary exhibition'.",
+"bn": "অস্থায়ী প্রদর্শনীতে ফ্ল্যাশ ছাড়া ছবি তোলা যায়: মিথ্যা।",
+"id": "RGT9_12",
+"n": 12
+},
+{
+"kind": "tfng",
+"q": "The museum shop sells science kits for children.",
+"ans": [
+"NOT GIVEN"
+],
+"expl": "A museum shop is not mentioned.",
+"bn": "জাদুঘরের দোকানে শিশুদের বিজ্ঞান কিট বিক্রি হয় কিনা: উল্লেখ নেই।",
+"id": "RGT9_13",
+"n": 13
+},
+{
+"kind": "tfng",
+"q": "Visitors can borrow a wheelchair without paying.",
+"ans": [
+"TRUE"
+],
+"expl": "'Wheelchairs can be borrowed free of charge.'",
+"bn": "বিনামূল্যে হুইলচেয়ার ধার নেওয়া যায়: সত্য।",
+"id": "RGT9_14",
+"n": 14
+}
+]
+}
+]
+},
+{
+"passage": {
+"title": "Section 2: The Staff Restaurant",
+"sub": null,
+"paras": [
+[
+"",
+"The staff restaurant on the ground floor serves breakfast from 7.30 to 9.30 am and lunch from 12 noon to 2.30 pm, Monday to Friday. Hot and cold drinks and snacks are available from the coffee bar on the third floor throughout the day."
+],
+[
+"",
+"Meals are subsidized by the company, so prices are lower than in local cafés. Payment is by staff card only; cash is not accepted. You can add money to your card at the machines by the restaurant entrance or through the staff website."
+],
+[
+"",
+"A different vegetarian main course is offered every day, and vegan and gluten-free options are always available. If you have a food allergy, please speak to the chef before ordering, as all dishes are prepared in the same kitchen."
+],
+[
+"",
+"To reduce waste, the restaurant no longer provides disposable cups. Staff can buy a reusable cup at the coffee bar, which comes with five free coffees. Please return trays and dishes to the collection point when you have finished."
+]
+]
+},
+"groups": [
+{
+"instr": "Complete the sentences below. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the text for each answer.",
+"items": [
+{
+"kind": "gap",
+"q": "Lunch is served until ___ pm.",
+"ans": [
+"2.30",
+"2:30"
+],
+"expl": "'Lunch from 12 noon to 2.30 pm.'",
+"bn": "দুপুরের খাবার বেলা ২টা ৩০ পর্যন্ত।",
+"id": "RGT9_15",
+"n": 15
+},
+{
+"kind": "gap",
+"q": "Snacks are available all day from the ___.",
+"ans": [
+"coffee bar"
+],
+"expl": "'The coffee bar on the third floor throughout the day.'",
+"bn": "সারাদিন কফি বার থেকে নাশতা পাওয়া যায়।",
+"id": "RGT9_16",
+"n": 16
+},
+{
+"kind": "gap",
+"q": "Meals are cheaper because they are ___ by the company.",
+"ans": [
+"subsidized"
+],
+"expl": "'Meals are subsidized by the company.'",
+"bn": "কোম্পানির ভর্তুকির কারণে খাবার সস্তা।",
+"id": "RGT9_17",
+"n": 17
+},
+{
+"kind": "gap",
+"q": "Staff can only pay with their ___.",
+"ans": [
+"staff card"
+],
+"expl": "'Payment is by staff card only.'",
+"bn": "শুধু স্টাফ কার্ডে পরিশোধ করা যায়।",
+"id": "RGT9_18",
+"n": 18
+},
+{
+"kind": "gap",
+"q": "People with allergies should talk to the ___ first.",
+"ans": [
+"chef"
+],
+"expl": "'Please speak to the chef before ordering.'",
+"bn": "অ্যালার্জি থাকলে আগে শেফের সাথে কথা বলুন।",
+"id": "RGT9_19",
+"n": 19
+},
+{
+"kind": "gap",
+"q": "A reusable cup comes with ___ free coffees.",
+"ans": [
+"5",
+"five"
+],
+"expl": "'Comes with five free coffees.'",
+"bn": "রিইউজেবল কাপের সাথে পাঁচটি কফি বিনামূল্যে।",
+"id": "RGT9_20",
+"n": 20
+}
+]
+}
+]
+},
+{
+"passage": {
+"title": "Section 2 (continued): Reporting Sickness Absence",
+"sub": null,
+"paras": [
+[
+"",
+"If you are unable to come to work because of illness, you must phone your line manager before 9.30 am on the first day of absence. Text messages and emails are not acceptable unless you are unable to speak."
+],
+[
+"",
+"Tell your manager the reason for your absence and how long you expect to be away. If you have any urgent work, explain what needs to be done so that a colleague can cover it."
+],
+[
+"",
+"For absences of up to seven calendar days, you can certify the illness yourself by completing a self-certification form on the staff website when you return. For longer absences, you will need a note from your doctor."
+],
+[
+"",
+"On your return, your manager will hold a short return-to-work meeting with you. This is to check that you are well enough to work and to discuss any support you may need, such as a temporary change to your duties."
+],
+[
+"",
+"Staff who are absent more than four times in a twelve-month period will be invited to a meeting with Human Resources."
+]
+]
+},
+"groups": [
+{
+"instr": "Complete the notes below. Choose ONE WORD ONLY from the text for each answer.",
+"items": [
+{
+"kind": "gap",
+"q": "Phone your manager before 9.30 am on the ___ day",
+"ans": [
+"first"
+],
+"expl": "'Before 9.30 am on the first day of absence.'",
+"bn": "অনুপস্থিতির প্রথম দিন সকাল ৯টা ৩০-এর আগে ফোন করুন।",
+"id": "RGT9_21",
+"n": 21
+},
+{
+"kind": "gap",
+"q": "Texts and emails are only acceptable if you cannot ___",
+"ans": [
+"speak"
+],
+"expl": "'Unless you are unable to speak.'",
+"bn": "কথা বলতে না পারলেই শুধু টেক্সট বা ইমেইল চলে।",
+"id": "RGT9_22",
+"n": 22
+},
+{
+"kind": "gap",
+"q": "Explain urgent work so a ___ can cover it",
+"ans": [
+"colleague"
+],
+"expl": "'So that a colleague can cover it.'",
+"bn": "জরুরি কাজ ব্যাখ্যা করুন যাতে সহকর্মী সামলাতে পারেন।",
+"id": "RGT9_23",
+"n": 23
+},
+{
+"kind": "gap",
+"q": "Up to seven days: complete a self-certification ___",
+"ans": [
+"form"
+],
+"expl": "'Completing a self-certification form.'",
+"bn": "সাত দিন পর্যন্ত: সেলফ-সার্টিফিকেশন ফর্ম পূরণ করুন।",
+"id": "RGT9_24",
+"n": 24
+},
+{
+"kind": "gap",
+"q": "Longer absences need a note from your ___",
+"ans": [
+"doctor"
+],
+"expl": "'A note from your doctor.'",
+"bn": "দীর্ঘ অনুপস্থিতিতে ডাক্তারের চিঠি লাগে।",
+"id": "RGT9_25",
+"n": 25
+},
+{
+"kind": "gap",
+"q": "A return-to-work meeting may discuss a temporary change to your ___",
+"ans": [
+"duties"
+],
+"expl": "'A temporary change to your duties.'",
+"bn": "কাজে ফেরার বৈঠকে দায়িত্বের অস্থায়ী পরিবর্তন আলোচনা হতে পারে।",
+"id": "RGT9_26",
+"n": 26
+},
+{
+"kind": "gap",
+"q": "More than ___ absences in a year leads to a meeting with HR",
+"ans": [
+"four"
+],
+"expl": "'Absent more than four times in a twelve-month period.'",
+"bn": "বছরে চারবারের বেশি অনুপস্থিতিতে এইচআর বৈঠক।",
+"id": "RGT9_27",
+"n": 27
+}
+]
+}
+]
+},
+{
+"passage": {
+"title": "Section 3: Sending a Letter: A Short History of the Post",
+"sub": null,
+"paras": [
+[
+"",
+"Systems for carrying messages are almost as old as writing. The rulers of ancient Persia and Rome built networks of roads and relay stations, where messengers could change horses and carry official letters quickly across their empires. For ordinary people, however, sending a letter was usually slow, expensive and uncertain."
+],
+[
+"",
+"In Britain in the early nineteenth century, the cost of a letter depended on the distance it traveled and the number of sheets of paper it contained, and the charge was usually paid by the person who received it. Many people refused to accept letters they could not afford, and some developed clever tricks, such as marking secret codes on the outside of the envelope so that the receiver could read the message and then decline to pay."
+],
+[
+"",
+"A teacher and reformer named Rowland Hill proposed a simple solution: a low, fixed price for any letter within the country, paid in advance by the sender. To show that the fee had been paid, he suggested a small printed label that could be stuck on the envelope. In 1840, the world's first adhesive postage stamp, the Penny Black, was introduced. It cost one penny and showed the head of Queen Victoria. The number of letters sent in Britain more than doubled within a year."
+],
+[
+"",
+"Other countries soon followed. In the United States, the Pony Express of 1860 and 1861 famously carried mail on horseback across the West in about ten days, but it lasted only about eighteen months before the telegraph made it unnecessary. Later, railways, ships and, from the early twentieth century, aircraft carried mail ever faster."
+],
+[
+"",
+"As the volume of mail grew, sorting it became a major challenge. In 1963, the United States introduced ZIP codes, five-digit numbers that identified delivery areas and made it possible to sort mail by machine. Many other countries introduced similar postcode systems."
+],
+[
+"",
+"Today, the number of letters sent has fallen sharply because of email and messaging, but postal services have found new work: delivering the parcels ordered online, which have increased enormously in recent years."
+]
+]
+},
+"groups": [
+{
+"instr": "Do the following statements agree with the information in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+"items": [
+{
+"kind": "tfng",
+"q": "Messengers in ancient Persia could change horses at relay stations.",
+"ans": [
+"TRUE"
+],
+"expl": "'Relay stations, where messengers could change horses.'",
+"bn": "প্রাচীন পারস্যে বার্তাবাহক রিলে স্টেশনে ঘোড়া বদলাতে পারত: সত্য।",
+"id": "RGT9_28",
+"n": 28
+},
+{
+"kind": "tfng",
+"q": "In early nineteenth-century Britain, the sender usually paid for a letter.",
+"ans": [
+"FALSE"
+],
+"expl": "'The charge was usually paid by the person who received it.'",
+"bn": "উনিশ শতকের শুরুতে প্রেরক সাধারণত খরচ দিত: মিথ্যা।",
+"id": "RGT9_29",
+"n": 29
+},
+{
+"kind": "tfng",
+"q": "Rowland Hill worked for the post office before proposing his reform.",
+"ans": [
+"NOT GIVEN"
+],
+"expl": "He is described as 'a teacher and reformer'; any post office job is not mentioned.",
+"bn": "রোল্যান্ড হিল আগে ডাক বিভাগে কাজ করতেন কিনা: উল্লেখ নেই।",
+"id": "RGT9_30",
+"n": 30
+},
+{
+"kind": "tfng",
+"q": "The Penny Black showed Queen Victoria.",
+"ans": [
+"TRUE"
+],
+"expl": "'Showed the head of Queen Victoria.'",
+"bn": "পেনি ব্ল্যাকে রানি ভিক্টোরিয়ার ছবি ছিল: সত্য।",
+"id": "RGT9_31",
+"n": 31
+},
+{
+"kind": "tfng",
+"q": "The Pony Express operated for many years.",
+"ans": [
+"FALSE"
+],
+"expl": "'It lasted only about eighteen months.'",
+"bn": "পনি এক্সপ্রেস বহু বছর চলেছিল: মিথ্যা।",
+"id": "RGT9_32",
+"n": 32
+},
+{
+"kind": "tfng",
+"q": "The number of parcels delivered has fallen in recent years.",
+"ans": [
+"FALSE"
+],
+"expl": "Parcels 'have increased enormously in recent years'.",
+"bn": "সাম্প্রতিক বছরে পার্সেল কমেছে: মিথ্যা।",
+"id": "RGT9_33",
+"n": 33
+}
+]
+},
+{
+"instr": "Choose the correct letter, A, B, C or D.",
+"items": [
+{
+"kind": "mcq",
+"q": "Why did some people mark codes on envelopes?",
+"opts": [
+[
+"A",
+"to make letters arrive faster"
+],
+[
+"B",
+"to read the message without paying for the letter"
+],
+[
+"C",
+"to show the letter was paid for"
+],
+[
+"D",
+"to identify the sender's town"
+]
+],
+"ans": [
+"B"
+],
+"expl": "'So that the receiver could read the message and then decline to pay.'",
+"bn": "টাকা না দিয়ে বার্তা পড়তে কোড লেখা হত।",
+"id": "RGT9_34",
+"n": 34
+},
+{
+"kind": "mcq",
+"q": "What was the main feature of Hill's proposal?",
+"opts": [
+[
+"A",
+"prices based on distance"
+],
+[
+"B",
+"a low, fixed price paid by the sender"
+],
+[
+"C",
+"free letters for teachers"
+],
+[
+"D",
+"faster horses"
+]
+],
+"ans": [
+"B"
+],
+"expl": "'A low, fixed price for any letter within the country, paid in advance by the sender.'",
+"bn": "প্রেরকের আগাম দেওয়া কম ও নির্দিষ্ট দাম।",
+"id": "RGT9_35",
+"n": 35
+},
+{
+"kind": "mcq",
+"q": "What made the Pony Express unnecessary?",
+"opts": [
+[
+"A",
+"the railway"
+],
+[
+"B",
+"the telegraph"
+],
+[
+"C",
+"airmail"
+],
+[
+"D",
+"ZIP codes"
+]
+],
+"ans": [
+"B"
+],
+"expl": "'Before the telegraph made it unnecessary.'",
+"bn": "টেলিগ্রাফের কারণে পনি এক্সপ্রেস অপ্রয়োজনীয় হয়।",
+"id": "RGT9_36",
+"n": 36
+}
+]
+},
+{
+"instr": "Complete the summary below. Choose ONE WORD AND/OR A NUMBER from the text for each answer.",
+"items": [
+{
+"kind": "gap",
+"q": "The Penny Black was introduced in ___.",
+"ans": [
+"1840"
+],
+"expl": "'In 1840, the world's first adhesive postage stamp, the Penny Black, was introduced.'",
+"bn": "পেনি ব্ল্যাক চালু হয় ১৮৪০ সালে।",
+"id": "RGT9_37",
+"n": 37
+},
+{
+"kind": "gap",
+"q": "Within a year, the number of letters more than ___.",
+"ans": [
+"doubled"
+],
+"expl": "'More than doubled within a year.'",
+"bn": "এক বছরে চিঠির সংখ্যা দ্বিগুণের বেশি হয়।",
+"id": "RGT9_38",
+"n": 38
+},
+{
+"kind": "gap",
+"q": "ZIP codes have five ___.",
+"ans": [
+"digits"
+],
+"expl": "'Five-digit numbers.'",
+"bn": "জিপ কোডে পাঁচটি অঙ্ক।",
+"id": "RGT9_39",
+"n": 39
+},
+{
+"kind": "gap",
+"q": "ZIP codes allowed mail to be sorted by ___.",
+"ans": [
+"machine"
+],
+"expl": "'Made it possible to sort mail by machine.'",
+"bn": "জিপ কোডে যন্ত্র দিয়ে চিঠি বাছাই সম্ভব হয়।",
+"id": "RGT9_40",
+"n": 40
+}
+]
+}
+]
+}
+]
 }
 ]
 },
@@ -20063,6 +22469,29 @@ window.IELTS = {
 "model": "The table compares how electricity was used in an average home in one country in 1995 and 2025.\n\nOverall, the pattern of electricity use changed considerably. Heating and cooling remained one of the largest uses, but its share fell, while electronics and computers grew from the smallest category to joint largest. Lighting saw the sharpest proportional fall.\n\nIn 1995, heating and cooling accounted for almost half of household electricity use, at 45%. Water heating made up a fifth of the total, and lighting 15%. Kitchen appliances used 12%, and electronics and computers just 8%.\n\nBy 2025, the share for heating and cooling had dropped to 30%, and water heating had fallen to 15%. Lighting declined most dramatically, to only 5%, a third of its earlier share. In contrast, the proportion used by kitchen appliances rose to 20%, and electronics and computers almost quadrupled their share to 30%, equal to heating and cooling.",
 "tips": "<b>Structure:</b> 1) paraphrase the question; 2) an overview of the 2 or 3 main trends (no numbers needed here); 3) two body paragraphs with key figures and comparisons. <b>Do not</b> give opinions or explain causes. Use a range of comparison language: <i>rose sharply, remained stable, twice as high as, the largest share</i>. Aim for 170 to 190 words.",
 "bn": "প্রশ্ন: 1995 ও 2025 সালে গৃহস্থালি বিদ্যুৎ ব্যবহারের অংশের টেবিল। মূল প্রবণতা: গরম-ঠান্ডা ও আলো কমেছে, ইলেকট্রনিক্স অনেক বেড়ে সমান শীর্ষে।"
+},
+{
+"id": "WA9",
+"task": 1,
+"title": "Task 1 (Academic): Making instant coffee",
+"prompt": "The diagram below shows the process of producing instant coffee.",
+"instr": "Summarize the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+"visual": {
+"type": "process",
+"title": "How instant coffee is produced",
+"steps": [
+"Coffee cherries are picked from the plants",
+"The beans are removed and dried in the sun",
+"The beans are roasted in large ovens",
+"The roasted beans are ground into powder",
+"Hot water is added to make strong liquid coffee",
+"The liquid is freeze-dried or spray-dried into granules",
+"The granules are packed into jars"
+]
+},
+"model": "The diagram illustrates the stages involved in making instant coffee, from harvesting the coffee cherries to packing the final product.\n\nOverall, there are seven main stages. The process begins with agricultural steps on the farm, continues with roasting and grinding, and ends in a factory where liquid coffee is turned into granules and packed.\n\nFirst, the coffee cherries are picked from the plants. The beans are then removed from the cherries and spread out to dry in the sun. Once dry, they are roasted in large ovens, which gives them their dark color and flavor, and afterwards they are ground into a fine powder.\n\nIn the next stage, hot water is added to the ground coffee to produce a strong liquid. This liquid is then dried, either by freezing it or by spraying it into hot air, which turns it into small granules. Finally, the granules are packed into jars, ready to be sold.",
+"tips": "<b>Structure:</b> 1) paraphrase the question; 2) an overview of the 2 or 3 main trends (no numbers needed here); 3) two body paragraphs with key figures and comparisons. <b>Do not</b> give opinions or explain causes. Use a range of comparison language: <i>rose sharply, remained stable, twice as high as, the largest share</i>. Aim for 170 to 190 words.",
+"bn": "প্রশ্ন: ইনস্ট্যান্ট কফি তৈরির ধাপের ডায়াগ্রাম বর্ণনা। ধাপগুলো ক্রমানুসারে লিখুন, passive voice (are picked, is added) এবং first, then, finally ব্যবহার করুন।"
 }
 ],
 "gt1": [
@@ -20153,6 +22582,17 @@ window.IELTS = {
 "model": "Dear Mr Thompson,\n\nI am writing to ask whether I could take some time off work next month to deal with a family matter.\n\nMy father is having a knee operation on 14 April, and the doctors have said that he will need help at home for about a week afterwards. My mother is not able to manage on her own, and as my only brother lives abroad, I am the only family member who can stay with them.\n\nI would therefore like to request five working days of leave, from 14 to 18 April. I would be happy to take this from my annual leave, and I have checked that I still have eight days remaining this year.\n\nI have already spoken to my colleague Priya, who has kindly agreed to handle my customer emails while I am away. I will also finish the monthly sales report before I leave and prepare a short list of any urgent tasks. In addition, I can check my messages once a day in case there is anything important.\n\nThank you for considering my request.\n\nYours sincerely,\nArif Hassan",
 "tips": "<b>Structure:</b> greeting, purpose in the first lines, one paragraph for each bullet point, a clear closing. Match the tone: formal (Dear Sir or Madam / Yours faithfully), semi-formal (Dear Mr Brown / Yours sincerely), informal (Hi Sam / Best wishes). Cover <b>all three bullet points</b> fully. Aim for 160 to 190 words.",
 "bn": "প্রশ্ন: পারিবারিক কারণে ছুটি চেয়ে ম্যানেজারকে চিঠি। আধা-আনুষ্ঠানিক (Dear Mr ... / Yours sincerely): কারণ, কত দিন, কাজ কীভাবে সামলানো হবে।"
+},
+{
+"id": "WG9",
+"task": 1,
+"title": "Task 1 (General): Letter to a local newspaper",
+"visual": null,
+"prompt": "Your local council plans to close a public park in your area and build a car park there. Write a letter to a local newspaper. In your letter:<ul><li>explain how people use the park</li><li>say why you disagree with the plan</li><li>suggest an alternative</li></ul>Begin your letter: <i>Dear Editor,</i>",
+"instr": "Write at least 150 words. You do NOT need to write any addresses.",
+"model": "Dear Editor,\n\nI am writing to express my concern about the council's plan to close Green Lane Park and replace it with a car park.\n\nThe park is used by a wide range of people every day. In the mornings, older residents walk there and meet friends on the benches, and after school it is full of children playing on the swings and football field. At weekends, families have picnics and local clubs hold events. For many people living in flats without gardens, it is the only green space they can easily reach.\n\nI strongly disagree with the plan because losing the park would harm both the health and the sense of community in our neighborhood. More parking would also bring more traffic and pollution to streets that are already busy, and it would encourage people to drive rather than walk or take the bus.\n\nIf more parking is truly needed, the council could instead build a multi-story car park on the empty land behind the shopping center, which has been unused for years.\n\nYours faithfully,\nKarim Uddin",
+"tips": "<b>Structure:</b> greeting, purpose in the first lines, one paragraph for each bullet point, a clear closing. Match the tone: formal (Dear Sir or Madam / Yours faithfully), semi-formal (Dear Mr Brown / Yours sincerely), informal (Hi Sam / Best wishes). Cover <b>all three bullet points</b> fully. Aim for 160 to 190 words.",
+"bn": "প্রশ্ন: পার্ক বন্ধ করে পার্কিং বানানোর পরিকল্পনার বিরুদ্ধে স্থানীয় পত্রিকায় চিঠি। আনুষ্ঠানিক (Dear Editor / Yours faithfully): ব্যবহার, আপত্তির কারণ, বিকল্প প্রস্তাব।"
 }
 ],
 "t2": [
@@ -20243,6 +22683,17 @@ window.IELTS = {
 "model": "Cheaper flights and online booking have made international travel possible for far more people than ever before, and many towns and cities now receive millions of visitors a year. In my view, tourism brings important benefits to local communities, but these only outweigh the drawbacks when it is carefully managed.\n\nThe main advantage is economic. Tourism creates jobs in hotels, restaurants, transport and shops, often in regions where other work is scarce. The income from visitors can also pay for the protection of historic buildings and natural areas, which might otherwise be neglected. In addition, contact with visitors can encourage local people to take pride in their culture and traditions.\n\nHowever, mass tourism can also cause serious problems. In popular cities, short-term holiday rentals have pushed up rents, forcing residents out of their own neighborhoods. Crowds can damage fragile sites and create noise and litter, and many tourism jobs are seasonal and poorly paid. Some places, such as Venice and Barcelona, have seen protests by residents who feel their cities are being turned into theme parks.\n\nWhether the advantages outweigh the disadvantages therefore depends largely on how tourism is managed. Measures such as limiting short-term rentals, charging visitor taxes and spreading tourists across more places and seasons can protect communities while keeping the economic benefits. Where such policies exist, I believe tourism is clearly positive.\n\nIn conclusion, international tourism offers local communities valuable income and opportunities, but without careful planning it can damage the very places that attract visitors. With sensible management, its benefits can outweigh its costs.",
 "tips": "<b>Structure:</b> introduction (paraphrase + clear position), two body paragraphs (one main idea each, explained and supported with an example), conclusion (restate your position). Answer every part of the question. Use linking words naturally, not mechanically, and vary sentence structures. Aim for 270 to 300 words in 40 minutes.",
 "bn": "প্রশ্ন: আন্তর্জাতিক পর্যটনের সুবিধা কি স্থানীয় সম্প্রদায়ের অসুবিধার চেয়ে বেশি? স্পষ্ট অবস্থান দিন, সুবিধা ও অসুবিধার আলাদা অনুচ্ছেদ লিখুন।"
+},
+{
+"id": "WT9",
+"task": 2,
+"title": "Task 2: Children and smartphones (opinion)",
+"visual": null,
+"prompt": "Many children now have their own smartphones at a young age. Some people believe this is harmful, while others think it is necessary in the modern world. Discuss both views and give your own opinion.",
+"instr": "Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+"model": "In many countries, it is now common for children of nine or ten to own a smartphone. While some people see this as a danger to children's development, others argue that phones have become essential. In my view, phones are useful for older children, but their use by younger children should be limited and supervised.\n\nThose who think smartphones are harmful point to several risks. Children may spend hours on games and social media instead of playing outside, reading or sleeping. Some studies have linked heavy social media use with anxiety and low self-esteem, particularly among teenage girls. There are also dangers online, such as contact with strangers and exposure to unsuitable content.\n\nOn the other hand, supporters argue that a phone helps parents stay in touch with their children, especially when they travel to school alone. Phones also give access to useful learning tools, from dictionaries to educational apps, and children without them may feel excluded from their friends' conversations and plans.\n\nI believe both views contain some truth, which is why the age and the rules matter more than the phone itself. A basic phone for calls and messages can meet safety needs for younger children, while a smartphone could be introduced in the teenage years with clear limits on screen time and the apps that can be used. Parents also need to set a good example by not using their own phones constantly.\n\nIn conclusion, smartphones are neither simply harmful nor simply necessary. With sensible limits and parental guidance, children can enjoy their benefits while avoiding the most serious risks.",
+"tips": "<b>Structure:</b> introduction (paraphrase + clear position), two body paragraphs (one main idea each, explained and supported with an example), conclusion (restate your position). Answer every part of the question. Use linking words naturally, not mechanically, and vary sentence structures. Aim for 270 to 300 words in 40 minutes.",
+"bn": "প্রশ্ন: শিশুদের স্মার্টফোন ক্ষতিকর নাকি প্রয়োজনীয়, দুই মত আলোচনা করে নিজের মত। প্রতিটি মতের জন্য আলাদা অনুচ্ছেদ এবং শেষে স্পষ্ট অবস্থান দিন।"
 }
 ]
 },
@@ -20669,6 +23120,59 @@ window.IELTS = {
 ],
 "words": "<i>buy on impulse</i>, <i>a growing interest in</i>, <i>second-hand</i>, <i>ideally</i>, <i>spare parts</i>",
 "bn": "পার্ট 3: ভোক্তা সংস্কৃতি নিয়ে আলোচনা। মতামত দিন, কারণ বলুন এবং বাস্তব উদাহরণ দিন।"
+}
+},
+{
+"id": "S9",
+"title": "Set 9: Neighbors, a place where you relax, community life",
+"p1": {
+"topic": "Neighbors and your home",
+"qs": [
+"Do you live in a house or an apartment?",
+"Do you know your neighbors well?",
+"What do you like about your neighborhood?",
+"Is there anything you would like to change about your home?",
+"Do you think it's important to have good neighbors?"
+],
+"sample": [
+"<b>Q: Do you know your neighbors well?</b> Some of them. I live in an apartment building, so I mostly just say hello in the elevator. But the family next door has been there for years, and we sometimes share food during festivals.",
+"<b>Q: What do you like about your neighborhood?</b> Mainly that everything is close by. There's a market, a pharmacy and a small park within a five-minute walk, so I rarely need to take a rickshaw for everyday shopping."
+],
+"words": "<i>say hello in passing</i>, <i>next door</i>, <i>close by</i>, <i>within a five-minute walk</i>, <i>rarely</i>",
+"bn": "পার্ট 1: প্রতিবেশী ও বাসা নিয়ে সহজ প্রশ্ন। সরাসরি উত্তর দিন, তারপর ছোট উদাহরণ যোগ করুন।"
+},
+"p2": {
+"topic": "A place where you relax",
+"card": "Describe a place where you like to relax.",
+"bullets": [
+"where it is",
+"how often you go there",
+"what you do there"
+],
+"last": "and explain why it helps you relax.",
+"sample": [
+"The place I'd like to describe is the rooftop of my family's building, which is a small, quiet space that my mother has filled with plants.",
+"I go up there almost every evening, usually for about half an hour after dinner, and for longer at weekends.",
+"There isn't much to do, which is exactly the point. I sit on an old plastic chair, drink a cup of tea and look at the sky. Sometimes I water the plants or listen to music with my headphones, and on clear nights I try to spot a few stars, although the city lights make that quite difficult.",
+"It helps me relax because it's the one place where nobody asks anything of me. Downstairs there's always noise, the TV, my younger brother, my phone. On the roof the air feels fresher, I can hear the birds settling in the trees, and after twenty minutes or so I can feel my mind slowing down. It's a simple place, but it's my favorite part of the day."
+],
+"words": "<i>which is exactly the point</i>, <i>try to spot</i>, <i>asks anything of me</i>, <i>settling in the trees</i>, <i>my mind slowing down</i>",
+"bn": "পার্ট 2: যেখানে আপনি বিশ্রাম নেন সেই জায়গার বর্ণনা: কোথায়, কত ঘন ঘন যান, কী করেন, কেন আরাম লাগে। 1 থেকে 2 মিনিট বলুন।"
+},
+"p3": {
+"topic": "Community life",
+"qs": [
+"Do people today have less contact with their neighbors than in the past?",
+"What can local governments do to build a sense of community?",
+"Is it better to live in a small community or a big city?",
+"How has technology changed the way neighbors communicate?"
+],
+"sample": [
+"<b>Q: Less contact with neighbors?</b> In big cities, generally yes. People move more often, work longer hours and spend their free time online, so there's less chance to get to know the people around them. In villages, though, I think strong neighborly ties still exist.",
+"<b>Q: What can local governments do?</b> They can provide shared spaces where people naturally meet, such as parks, libraries and community centers, and support local events like fairs and sports days. When people see the same faces regularly, trust tends to grow."
+],
+"words": "<i>get to know</i>, <i>neighborly ties</i>, <i>shared spaces</i>, <i>the same faces</i>, <i>trust tends to grow</i>",
+"bn": "পার্ট 3: সম্প্রদায়ের জীবন নিয়ে আলোচনা। শহর ও গ্রামের তুলনা করুন এবং বাস্তব প্রস্তাব দিন।"
 }
 }
 ]
