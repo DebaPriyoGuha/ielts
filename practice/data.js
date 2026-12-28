@@ -3894,6 +3894,953 @@ window.IELTS = {
 ]
 }
 ]
+},
+{
+"id": "L5",
+"title": "Test 5",
+"parts": [
+{
+"title": "Part 1: Renting a bicycle",
+"context": "A man phones a bike rental shop to book bicycles for a family holiday.",
+"speakers": {
+"Assistant": "f",
+"Mr Patel": "m"
+},
+"script": [
+[
+"Assistant",
+"Good morning, Riverside Bike Hire. How can I help you?"
+],
+[
+"Mr Patel",
+"Hi. I'd like to rent some bikes for my family next week. We're staying near the lake."
+],
+[
+"Assistant",
+"Of course. Can I take your name first?"
+],
+[
+"Mr Patel",
+"Yes, it's Patel. P, A, T, E, L. Rohan Patel."
+],
+[
+"Assistant",
+"Thank you, Mr Patel. How many bikes do you need?"
+],
+[
+"Mr Patel",
+"Two adult bikes and one for my daughter. She's nine."
+],
+[
+"Assistant",
+"For a nine-year-old we have a junior bike with gears. And which days would you like them?"
+],
+[
+"Mr Patel",
+"From Tuesday to Friday. So four days."
+],
+[
+"Assistant",
+"Right. Adult bikes are eighteen pounds a day, and the junior bike is twelve. But if you hire for four days or more, you get a fifteen percent discount."
+],
+[
+"Mr Patel",
+"That's helpful. Are helmets included?"
+],
+[
+"Assistant",
+"Helmets are free. We also rent child seats and baskets, but locks cost three pounds each for the whole hire."
+],
+[
+"Mr Patel",
+"We'll take one lock, then. Can you deliver the bikes?"
+],
+[
+"Assistant",
+"Yes. Delivery to anywhere within five miles is free. What's the address?"
+],
+[
+"Mr Patel",
+"We're at Lakeview Cottage, number 27, Mill Lane."
+],
+[
+"Assistant",
+"Mill Lane, that's fine. We deliver between eight and nine in the morning. Can I have a phone number?"
+],
+[
+"Mr Patel",
+"It's 07700 914 382."
+],
+[
+"Assistant",
+"Thank you. One more thing. We need a deposit of fifty pounds, which we return when you give the bikes back, as long as they're not damaged."
+],
+[
+"Mr Patel",
+"That's fine. Do you have a map of cycle routes?"
+],
+[
+"Assistant",
+"Yes, we'll bring one. The most popular route goes round the lake. It's about twelve miles and mostly flat, so it's good for children."
+]
+],
+"groups": [
+{
+"instr": "Questions 1 to 10. Complete the form below. Write ONE WORD AND/OR A NUMBER for each answer.",
+"items": [
+{
+"kind": "gap",
+"q": "Customer name: Rohan ___",
+"ans": [
+"Patel"
+],
+"expl": "He spells it: P, A, T, E, L.",
+"bn": "গ্রাহকের নাম রোহন প্যাটেল।",
+"id": "L5_1",
+"n": 1
+},
+{
+"kind": "gap",
+"q": "Number of junior bikes: ___",
+"ans": [
+"1",
+"one"
+],
+"expl": "Two adult bikes and one for his daughter.",
+"bn": "ছোটদের সাইকেল একটি।",
+"id": "L5_2",
+"n": 2
+},
+{
+"kind": "gap",
+"q": "Hire days: Tuesday to ___",
+"ans": [
+"Friday"
+],
+"expl": "'From Tuesday to Friday.'",
+"bn": "মঙ্গলবার থেকে শুক্রবার।",
+"id": "L5_3",
+"n": 3
+},
+{
+"kind": "gap",
+"q": "Price of an adult bike: £___ per day",
+"ans": [
+"18",
+"eighteen"
+],
+"expl": "'Adult bikes are eighteen pounds a day.'",
+"bn": "বড়দের সাইকেল দিনে ১৮ পাউন্ড।",
+"id": "L5_4",
+"n": 4
+},
+{
+"kind": "gap",
+"q": "Discount for 4 days or more: ___%",
+"ans": [
+"15",
+"fifteen"
+],
+"expl": "'A fifteen percent discount.'",
+"bn": "চার দিন বা বেশি হলে ১৫% ছাড়।",
+"id": "L5_5",
+"n": 5
+},
+{
+"kind": "gap",
+"q": "Free items: ___",
+"ans": [
+"helmets",
+"helmet"
+],
+"expl": "'Helmets are free.'",
+"bn": "হেলমেট বিনামূল্যে।",
+"id": "L5_6",
+"n": 6
+},
+{
+"kind": "gap",
+"q": "Cost of a lock: £___",
+"ans": [
+"3",
+"three"
+],
+"expl": "'Locks cost three pounds each.'",
+"bn": "প্রতিটি তালা ৩ পাউন্ড।",
+"id": "L5_7",
+"n": 7
+},
+{
+"kind": "gap",
+"q": "Delivery address: 27 ___ Lane",
+"ans": [
+"Mill"
+],
+"expl": "'Number 27, Mill Lane.'",
+"bn": "ঠিকানা ২৭ মিল লেন।",
+"id": "L5_8",
+"n": 8
+},
+{
+"kind": "gap",
+"q": "Deposit: £___",
+"ans": [
+"50",
+"fifty"
+],
+"expl": "'A deposit of fifty pounds.'",
+"bn": "জামানত ৫০ পাউন্ড।",
+"id": "L5_9",
+"n": 9
+},
+{
+"kind": "gap",
+"q": "Most popular route: around the ___",
+"ans": [
+"lake"
+],
+"expl": "'The most popular route goes round the lake.'",
+"bn": "জনপ্রিয় পথ লেকের চারপাশে।",
+"id": "L5_10",
+"n": 10
+}
+]
+}
+]
+},
+{
+"title": "Part 2: A guided tour of Grayson Castle",
+"context": "A guide welcomes visitors and explains the castle and its grounds.",
+"speakers": {
+"Guide": "m"
+},
+"script": [
+[
+"Guide",
+"Welcome to Grayson Castle. My name's Tom and I'll be your guide this morning. The tour lasts about ninety minutes."
+],
+[
+"Guide",
+"The castle was built in 1290 as a fortress, but by the 1600s it had become a family home. The family still owns it today, although they now live in a smaller house on the estate."
+],
+[
+"Guide",
+"Before we start, a few rules. Photography is allowed everywhere except in the library, where the old books can be damaged by flash. Please don't touch the furniture, and keep children close on the stairs, which are steep."
+],
+[
+"Guide",
+"If you'd like a drink later, the tea room is open until five. Today it's offering a free scone with every hot drink because it's the castle's open week."
+],
+[
+"Guide",
+"Now, a quick guide to the grounds, using the map in your leaflet."
+],
+[
+"Guide",
+"As you leave the main gate, the first building on your right is the old stable block. It now holds our gift shop."
+],
+[
+"Guide",
+"Opposite the stables, across the courtyard, is the chapel, which is still used for weddings."
+],
+[
+"Guide",
+"Walk through the arch behind the chapel and you'll reach the walled garden, famous for its roses."
+],
+[
+"Guide",
+"At the far end of the walled garden there's a small gate leading to the maze. Children love it, but allow at least twenty minutes."
+],
+[
+"Guide",
+"Finally, if you follow the path down the hill from the main gate, you'll come to the boathouse. You can hire rowing boats there in summer."
+]
+],
+"groups": [
+{
+"instr": "Questions 11 to 15. Choose the correct letter, A, B or C.",
+"items": [
+{
+"kind": "mcq",
+"q": "How long does the tour last?",
+"opts": [
+[
+"A",
+"60 minutes"
+],
+[
+"B",
+"90 minutes"
+],
+[
+"C",
+"two hours"
+]
+],
+"ans": [
+"B"
+],
+"expl": "'The tour lasts about ninety minutes.'",
+"bn": "ট্যুর প্রায় ৯০ মিনিট।",
+"id": "L5_11",
+"n": 11
+},
+{
+"kind": "mcq",
+"q": "When was the castle first built?",
+"opts": [
+[
+"A",
+"in 1290"
+],
+[
+"B",
+"in the 1600s"
+],
+[
+"C",
+"in 1920"
+]
+],
+"ans": [
+"A"
+],
+"expl": "'Built in 1290 as a fortress.'",
+"bn": "দুর্গটি ১২৯০ সালে তৈরি।",
+"id": "L5_12",
+"n": 12
+},
+{
+"kind": "mcq",
+"q": "Where does the family live now?",
+"opts": [
+[
+"A",
+"in the castle"
+],
+[
+"B",
+"in a smaller house on the estate"
+],
+[
+"C",
+"in the town"
+]
+],
+"ans": [
+"B"
+],
+"expl": "'They now live in a smaller house on the estate.'",
+"bn": "পরিবারটি এস্টেটের ছোট বাড়িতে থাকে।",
+"id": "L5_13",
+"n": 13
+},
+{
+"kind": "mcq",
+"q": "Photography is not allowed in",
+"opts": [
+[
+"A",
+"the library."
+],
+[
+"B",
+"the chapel."
+],
+[
+"C",
+"the gardens."
+]
+],
+"ans": [
+"A"
+],
+"expl": "Flash can damage the old books in the library.",
+"bn": "লাইব্রেরিতে ছবি তোলা নিষেধ।",
+"id": "L5_14",
+"n": 14
+},
+{
+"kind": "mcq",
+"q": "What is special at the tea room today?",
+"opts": [
+[
+"A",
+"It stays open late."
+],
+[
+"B",
+"A free scone comes with a hot drink."
+],
+[
+"C",
+"Children eat free."
+]
+],
+"ans": [
+"B"
+],
+"expl": "'A free scone with every hot drink.'",
+"bn": "আজ গরম পানীয়র সাথে একটি স্কোন বিনামূল্যে।",
+"id": "L5_15",
+"n": 15
+}
+]
+},
+{
+"instr": "Questions 16 to 20. Label the places on the map. Choose the correct letter, A to G.",
+"items": [
+{
+"kind": "match",
+"q": "Gift shop",
+"ans": [
+"A"
+],
+"expl": "The gift shop is in the old stable block, the first building on the right from the main gate.",
+"bn": "উপহারের দোকান পুরনো আস্তাবলে।",
+"id": "L5_16",
+"n": 16
+},
+{
+"kind": "match",
+"q": "Chapel",
+"ans": [
+"D"
+],
+"expl": "Opposite the stables, across the courtyard.",
+"bn": "চ্যাপেল উঠানের ওপারে, আস্তাবলের বিপরীতে।",
+"id": "L5_17",
+"n": 17
+},
+{
+"kind": "match",
+"q": "Walled garden",
+"ans": [
+"E"
+],
+"expl": "Through the arch behind the chapel.",
+"bn": "চ্যাপেলের পেছনের খিলান দিয়ে দেয়ালঘেরা বাগান।",
+"id": "L5_18",
+"n": 18
+},
+{
+"kind": "match",
+"q": "Maze",
+"ans": [
+"F"
+],
+"expl": "At the far end of the walled garden.",
+"bn": "দেয়ালঘেরা বাগানের শেষ মাথায় গোলকধাঁধা।",
+"id": "L5_19",
+"n": 19
+},
+{
+"kind": "match",
+"q": "Boathouse",
+"ans": [
+"G"
+],
+"expl": "Down the hill from the main gate.",
+"bn": "মূল ফটক থেকে পাহাড়ের নিচে নৌকাঘর।",
+"id": "L5_20",
+"n": 20
+}
+],
+"options": [
+[
+"A",
+"first building on the right from the main gate"
+],
+[
+"B",
+"beside the main gate, on the left"
+],
+[
+"C",
+"on top of the north tower"
+],
+[
+"D",
+"opposite the stables, across the courtyard"
+],
+[
+"E",
+"through the arch behind the chapel"
+],
+[
+"F",
+"at the far end of the walled garden"
+],
+[
+"G",
+"down the hill from the main gate"
+]
+]
+}
+]
+},
+{
+"title": "Part 3: Planning a group presentation",
+"context": "Two students, Leah and Omar, discuss a presentation on urban gardens with their tutor.",
+"speakers": {
+"Tutor": "f",
+"Leah": "f",
+"Omar": "m"
+},
+"script": [
+[
+"Tutor",
+"So, how is your presentation on urban gardens coming along?"
+],
+[
+"Leah",
+"Quite well. We've collected data from three community gardens in the city. The main thing we found is that people join mainly to meet others, not to grow food."
+],
+[
+"Omar",
+"Yes, that surprised us. We expected cost savings to be the main reason, but only a few people mentioned it."
+],
+[
+"Tutor",
+"Interesting. How did you collect the data?"
+],
+[
+"Omar",
+"We used a short online questionnaire first, but very few people answered it, so we visited the gardens and interviewed people face to face."
+],
+[
+"Tutor",
+"That was a sensible change. Now, how long is your presentation?"
+],
+[
+"Leah",
+"Fifteen minutes, plus five for questions. I'm worried we have too many slides. We have about thirty."
+],
+[
+"Tutor",
+"That is a lot. I'd suggest cutting it to around twelve and using more photos instead of text."
+],
+[
+"Omar",
+"We could also show one short video clip from an interview."
+],
+[
+"Tutor",
+"Good idea, as long as it's under a minute. What about the ending?"
+],
+[
+"Leah",
+"We planned to finish with a summary of our results."
+],
+[
+"Tutor",
+"I'd add one practical recommendation for the city council. Examiners like to see that you can apply your findings."
+],
+[
+"Omar",
+"Maybe that the council should offer free water at every garden. Several people said that was their biggest problem."
+],
+[
+"Tutor",
+"Exactly. And who is doing what?"
+],
+[
+"Leah",
+"I'll present the background and the method. Omar will do the results, and we'll share the recommendation."
+],
+[
+"Tutor",
+"Fine. One last thing. Practice together at least twice, and time yourselves."
+]
+],
+"groups": [
+{
+"instr": "Questions 21 and 22. Choose TWO letters, A to E. Which TWO things did the students find or decide about their research?",
+"items": [
+{
+"kind": "multi2",
+"q": "Which TWO statements are correct?",
+"opts": [
+[
+"A",
+"Most people join gardens to meet others."
+],
+[
+"B",
+"Most people join to save money."
+],
+[
+"C",
+"The online questionnaire worked well."
+],
+[
+"D",
+"They changed to face-to-face interviews."
+],
+[
+"E",
+"They studied five gardens."
+]
+],
+"ans": [
+"A",
+"D"
+],
+"expl": "People join 'mainly to meet others', and they switched to interviews after few people answered online.",
+"bn": "মানুষ মূলত অন্যদের সাথে মিশতে যোগ দেয়; তারা সরাসরি সাক্ষাৎকারে বদলায়।",
+"id": "L5_21",
+"n": 21
+}
+]
+},
+{
+"instr": "Questions 23 to 27. Choose the correct letter, A, B or C.",
+"items": [
+{
+"kind": "mcq",
+"q": "How many community gardens did they study?",
+"opts": [
+[
+"A",
+"two"
+],
+[
+"B",
+"three"
+],
+[
+"C",
+"five"
+]
+],
+"ans": [
+"B"
+],
+"expl": "'Data from three community gardens.'",
+"bn": "তিনটি বাগান থেকে তথ্য।",
+"id": "L5_23",
+"n": 23
+},
+{
+"kind": "mcq",
+"q": "How long is the presentation, not counting questions?",
+"opts": [
+[
+"A",
+"five minutes"
+],
+[
+"B",
+"fifteen minutes"
+],
+[
+"C",
+"twenty minutes"
+]
+],
+"ans": [
+"B"
+],
+"expl": "'Fifteen minutes, plus five for questions.'",
+"bn": "উপস্থাপনা ১৫ মিনিট।",
+"id": "L5_24",
+"n": 24
+},
+{
+"kind": "mcq",
+"q": "The tutor suggests reducing the slides to about",
+"opts": [
+[
+"A",
+"twelve."
+],
+[
+"B",
+"fifteen."
+],
+[
+"C",
+"thirty."
+]
+],
+"ans": [
+"A"
+],
+"expl": "'Cutting it to around twelve.'",
+"bn": "স্লাইড প্রায় ১২টিতে নামাতে বলেন।",
+"id": "L5_25",
+"n": 25
+},
+{
+"kind": "mcq",
+"q": "The video clip must be",
+"opts": [
+[
+"A",
+"longer than two minutes."
+],
+[
+"B",
+"under one minute."
+],
+[
+"C",
+"without sound."
+]
+],
+"ans": [
+"B"
+],
+"expl": "'As long as it's under a minute.'",
+"bn": "ভিডিও এক মিনিটের কম হতে হবে।",
+"id": "L5_26",
+"n": 26
+},
+{
+"kind": "mcq",
+"q": "The tutor wants the ending to include",
+"opts": [
+[
+"A",
+"a summary only."
+],
+[
+"B",
+"a practical recommendation."
+],
+[
+"C",
+"a list of sources."
+]
+],
+"ans": [
+"B"
+],
+"expl": "'I'd add one practical recommendation for the city council.'",
+"bn": "শেষে একটি ব্যবহারিক সুপারিশ চান।",
+"id": "L5_27",
+"n": 27
+}
+]
+},
+{
+"instr": "Questions 28 to 30. Who will present each part? Choose A, B or C.",
+"items": [
+{
+"kind": "match",
+"q": "Background and method",
+"ans": [
+"A"
+],
+"expl": "'I'll present the background and the method.' (Leah)",
+"bn": "পটভূমি ও পদ্ধতি: লিয়া।",
+"id": "L5_28",
+"n": 28
+},
+{
+"kind": "match",
+"q": "Results",
+"ans": [
+"B"
+],
+"expl": "'Omar will do the results.'",
+"bn": "ফলাফল: ওমর।",
+"id": "L5_29",
+"n": 29
+},
+{
+"kind": "match",
+"q": "Recommendation",
+"ans": [
+"C"
+],
+"expl": "'We'll share the recommendation.'",
+"bn": "সুপারিশ: দুজনে মিলে।",
+"id": "L5_30",
+"n": 30
+}
+],
+"options": [
+[
+"A",
+"Leah"
+],
+[
+"B",
+"Omar"
+],
+[
+"C",
+"both students"
+]
+]
+}
+]
+},
+{
+"title": "Part 4: The science of sleep",
+"context": "A lecture in a health science course.",
+"speakers": {
+"Lecturer": "f"
+},
+"script": [
+[
+"Lecturer",
+"Today's topic is sleep, something we all do, but which scientists are still trying to understand."
+],
+[
+"Lecturer",
+"Adults need between seven and nine hours of sleep a night. Teenagers need more, around nine hours, because their bodies and brains are still developing."
+],
+[
+"Lecturer",
+"Sleep is not one single state. We move through cycles that last about ninety minutes. Each cycle has light sleep, deep sleep and a stage called REM, which stands for rapid eye movement. Most dreaming happens during REM sleep."
+],
+[
+"Lecturer",
+"Deep sleep is when the body repairs muscles and the immune system is strengthened. REM sleep, on the other hand, seems to be important for memory, especially for learning new skills."
+],
+[
+"Lecturer",
+"Our sleep is controlled by a body clock, which responds mainly to light. In the evening, the brain releases a hormone called melatonin, which makes us feel sleepy."
+],
+[
+"Lecturer",
+"This is why screens can be a problem. The blue light from phones and laptops can delay the release of melatonin, so people who use screens late at night often fall asleep later."
+],
+[
+"Lecturer",
+"Lack of sleep has serious effects. Studies show that drivers who have slept less than five hours are about four times more likely to have an accident."
+],
+[
+"Lecturer",
+"So what can people do? Experts recommend going to bed at the same time every day, keeping the bedroom cool and dark, and avoiding coffee after about two in the afternoon, because caffeine stays in the body for hours."
+]
+],
+"groups": [
+{
+"instr": "Questions 31 to 40. Complete the notes below. Write ONE WORD AND/OR A NUMBER for each answer.",
+"items": [
+{
+"kind": "gap",
+"q": "Adults need ___ to nine hours of sleep",
+"ans": [
+"7",
+"seven"
+],
+"expl": "'Between seven and nine hours.'",
+"bn": "প্রাপ্তবয়স্কদের ৭ থেকে ৯ ঘণ্টা।",
+"id": "L5_31",
+"n": 31
+},
+{
+"kind": "gap",
+"q": "Teenagers need about ___ hours",
+"ans": [
+"9",
+"nine"
+],
+"expl": "'Teenagers need more, around nine hours.'",
+"bn": "কিশোরদের প্রায় ৯ ঘণ্টা।",
+"id": "L5_32",
+"n": 32
+},
+{
+"kind": "gap",
+"q": "One sleep cycle lasts about ___ minutes",
+"ans": [
+"90",
+"ninety"
+],
+"expl": "'Cycles that last about ninety minutes.'",
+"bn": "এক চক্র প্রায় ৯০ মিনিট।",
+"id": "L5_33",
+"n": 33
+},
+{
+"kind": "gap",
+"q": "Most dreaming happens in ___ sleep",
+"ans": [
+"REM"
+],
+"expl": "'Most dreaming happens during REM sleep.'",
+"bn": "বেশিরভাগ স্বপ্ন REM ঘুমে।",
+"id": "L5_34",
+"n": 34
+},
+{
+"kind": "gap",
+"q": "In deep sleep the body repairs ___",
+"ans": [
+"muscles"
+],
+"expl": "'The body repairs muscles.'",
+"bn": "গভীর ঘুমে শরীর পেশি মেরামত করে।",
+"id": "L5_35",
+"n": 35
+},
+{
+"kind": "gap",
+"q": "REM sleep helps ___, especially learning new skills",
+"ans": [
+"memory"
+],
+"expl": "'Important for memory.'",
+"bn": "REM ঘুম স্মৃতির জন্য জরুরি।",
+"id": "L5_36",
+"n": 36
+},
+{
+"kind": "gap",
+"q": "The body clock responds mainly to ___",
+"ans": [
+"light"
+],
+"expl": "'Responds mainly to light.'",
+"bn": "দেহঘড়ি মূলত আলোয় সাড়া দেয়।",
+"id": "L5_37",
+"n": 37
+},
+{
+"kind": "gap",
+"q": "The hormone that makes us sleepy: ___",
+"ans": [
+"melatonin"
+],
+"expl": "'A hormone called melatonin.'",
+"bn": "ঘুম আনে মেলাটোনিন হরমোন।",
+"id": "L5_38",
+"n": 38
+},
+{
+"kind": "gap",
+"q": "Tired drivers are about ___ times more likely to crash",
+"ans": [
+"4",
+"four"
+],
+"expl": "'About four times more likely.'",
+"bn": "ক্লান্ত চালকের দুর্ঘটনার ঝুঁকি প্রায় চার গুণ।",
+"id": "L5_39",
+"n": 39
+},
+{
+"kind": "gap",
+"q": "Avoid coffee after about ___ pm",
+"ans": [
+"2",
+"two"
+],
+"expl": "'Avoiding coffee after about two in the afternoon.'",
+"bn": "দুপুর ২টার পর কফি এড়িয়ে চলুন।",
+"id": "L5_40",
+"n": 40
+}
+]
+}
+]
+}
+]
 }
 ],
 "reading": {
@@ -7107,6 +8054,803 @@ window.IELTS = {
 ]
 }
 ]
+},
+{
+"id": "RAC5",
+"title": "Test 5",
+"parts": [
+{
+"passage": {
+"title": "A Short History of Glass",
+"sub": null,
+"paras": [
+[
+"",
+"Glass is so common today that we rarely think about it, yet for most of history it was a luxury. The earliest known objects made entirely of glass are small beads from Mesopotamia and Egypt, made around 4,500 years ago. Early glassmakers heated sand, plant ash and lime until they melted together, then shaped the hot material around a core of clay or pressed it into molds."
+],
+[
+"",
+"A major change came in the first century BCE, when craftsmen in the eastern Mediterranean discovered that they could blow air into a blob of molten glass through a hollow pipe. Glassblowing allowed workers to make thin, light vessels quickly and cheaply. The Romans spread the technique across their empire, and glass cups, bottles and even small window panes became common in wealthy homes."
+],
+[
+"",
+"In the Middle Ages, Venice became the center of fine glassmaking. In 1291, the city's authorities ordered glassmakers to move their furnaces to the nearby island of Murano, partly because of the risk of fire in a crowded city built largely of wood. The move also helped the city keep its valuable techniques secret, and glassmakers were for a long time forbidden to leave the republic."
+],
+[
+"",
+"For centuries, flat glass for windows was difficult to produce. One method involved blowing a large bubble, spinning it until it opened into a flat disc and then cutting panes from it, which left a thick lump in the middle. Large, perfectly flat sheets were expensive, which is one reason why big windows were a sign of wealth."
+],
+[
+"",
+"The modern solution arrived in the 1950s, when the British engineer Alastair Pilkington developed the float glass process. Molten glass is poured onto a bath of molten tin, where it spreads out and floats, forming a sheet with a smooth, even surface on both sides. Today almost all window glass is made this way."
+],
+[
+"",
+"Glass has also become essential to modern technology. Optical fibers, thin strands of extremely pure glass, carry information as pulses of light across oceans, forming the backbone of the internet. Specially toughened glass protects the screens of billions of mobile phones. Because glass can be melted and reshaped again and again without losing quality, it is also one of the easiest materials to recycle."
+]
+]
+},
+"groups": [
+{
+"instr": "Do the following statements agree with the information in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+"items": [
+{
+"kind": "tfng",
+"q": "The earliest glass objects were drinking cups.",
+"ans": [
+"FALSE"
+],
+"expl": "The earliest known objects made entirely of glass were 'small beads'.",
+"bn": "প্রাচীনতম কাচের বস্তু ছিল পানপাত্র: মিথ্যা, সেগুলো ছিল ছোট পুঁতি।",
+"id": "RAC5_1",
+"n": 1
+},
+{
+"kind": "tfng",
+"q": "Glassblowing made it faster and cheaper to produce glass vessels.",
+"ans": [
+"TRUE"
+],
+"expl": "'Glassblowing allowed workers to make thin, light vessels quickly and cheaply.'",
+"bn": "কাচ ফুঁ দিয়ে তৈরির পদ্ধতি পাত্র তৈরি দ্রুত ও সস্তা করেছিল: সত্য।",
+"id": "RAC5_2",
+"n": 2
+},
+{
+"kind": "tfng",
+"q": "The Romans invented glassblowing.",
+"ans": [
+"FALSE"
+],
+"expl": "Glassblowing was discovered by craftsmen in the eastern Mediterranean; the Romans 'spread the technique'.",
+"bn": "রোমানরা কাচ ফুঁ দেওয়ার পদ্ধতি আবিষ্কার করেছিল: মিথ্যা, তারা শুধু ছড়িয়েছিল।",
+"id": "RAC5_3",
+"n": 3
+},
+{
+"kind": "tfng",
+"q": "One reason for moving glassmakers to Murano was the danger of fire.",
+"ans": [
+"TRUE"
+],
+"expl": "'Partly because of the risk of fire in a crowded city built largely of wood.'",
+"bn": "মুরানোতে সরানোর একটি কারণ ছিল আগুনের ঝুঁকি: সত্য।",
+"id": "RAC5_4",
+"n": 4
+},
+{
+"kind": "tfng",
+"q": "Venetian glassmakers were free to work in other countries.",
+"ans": [
+"FALSE"
+],
+"expl": "'Glassmakers were for a long time forbidden to leave the republic.'",
+"bn": "ভেনিসের কাচশিল্পীরা অন্য দেশে কাজ করতে স্বাধীন ছিলেন: মিথ্যা।",
+"id": "RAC5_5",
+"n": 5
+},
+{
+"kind": "tfng",
+"q": "Pilkington's float glass process was first used to make car windows.",
+"ans": [
+"NOT GIVEN"
+],
+"expl": "The passage says almost all window glass is now made this way but does not say what it was first used for.",
+"bn": "ফ্লোট গ্লাস প্রথমে গাড়ির জানালায় ব্যবহৃত হয়েছিল কিনা: উল্লেখ নেই।",
+"id": "RAC5_6",
+"n": 6
+},
+{
+"kind": "tfng",
+"q": "Recycled glass is of lower quality than new glass.",
+"ans": [
+"FALSE"
+],
+"expl": "Glass 'can be melted and reshaped again and again without losing quality'.",
+"bn": "পুনর্ব্যবহৃত কাচের মান কম: মিথ্যা।",
+"id": "RAC5_7",
+"n": 7
+}
+]
+},
+{
+"instr": "Complete the notes below. Choose ONE WORD ONLY from the passage for each answer.",
+"items": [
+{
+"kind": "gap",
+"q": "Early glass: sand, plant ash and ___ were heated together.",
+"ans": [
+"lime"
+],
+"expl": "'Early glassmakers heated sand, plant ash and lime.'",
+"bn": "প্রাথমিক কাচ: বালি, উদ্ভিদের ছাই ও চুন একসাথে গরম করা হত।",
+"id": "RAC5_8",
+"n": 8
+},
+{
+"kind": "gap",
+"q": "Old window method: a bubble was spun into a flat ___.",
+"ans": [
+"disc"
+],
+"expl": "'Spinning it until it opened into a flat disc.'",
+"bn": "পুরনো জানালা পদ্ধতি: বুদবুদ ঘুরিয়ে চ্যাপ্টা চাকতি বানানো হত।",
+"id": "RAC5_9",
+"n": 9
+},
+{
+"kind": "gap",
+"q": "Big windows were a sign of ___.",
+"ans": [
+"wealth"
+],
+"expl": "'Big windows were a sign of wealth.'",
+"bn": "বড় জানালা ছিল সম্পদের চিহ্ন।",
+"id": "RAC5_10",
+"n": 10
+},
+{
+"kind": "gap",
+"q": "Float glass: molten glass floats on a bath of molten ___.",
+"ans": [
+"tin"
+],
+"expl": "'Poured onto a bath of molten tin.'",
+"bn": "ফ্লোট গ্লাস: গলিত কাচ গলিত টিনের উপর ভাসে।",
+"id": "RAC5_11",
+"n": 11
+},
+{
+"kind": "gap",
+"q": "Optical fibers carry information as pulses of ___.",
+"ans": [
+"light"
+],
+"expl": "'Carry information as pulses of light.'",
+"bn": "অপটিক্যাল ফাইবার আলোর স্পন্দন হিসেবে তথ্য বহন করে।",
+"id": "RAC5_12",
+"n": 12
+},
+{
+"kind": "gap",
+"q": "Toughened glass protects phone ___.",
+"ans": [
+"screens"
+],
+"expl": "'Protects the screens of billions of mobile phones.'",
+"bn": "শক্ত করা কাচ মোবাইল ফোনের স্ক্রিন রক্ষা করে।",
+"id": "RAC5_13",
+"n": 13
+}
+]
+}
+]
+},
+{
+"passage": {
+"title": "Trees in the City",
+"sub": null,
+"paras": [
+[
+"A",
+"City trees were once planted mainly for their appearance. Today, planners increasingly see them as part of a city's infrastructure, as important in their own way as roads and drains. This change has come from research that measures, in money as well as in health, what trees actually do for urban residents."
+],
+[
+"B",
+"The most obvious benefit is cooling. A large tree shades the ground beneath it and releases water vapor through its leaves, a process called transpiration that absorbs heat. Studies in several cities have found that streets with a full canopy of trees can be several degrees cooler on summer afternoons than similar streets without trees. As heat waves become more frequent, this effect can reduce illness and even deaths among elderly people."
+],
+[
+"C",
+"Trees also help to manage water. Their leaves intercept rain, and their roots open channels in the soil that allow water to soak in rather than rushing into drains. During heavy storms, this can lower the risk of flooding. Some cities now plant trees in specially designed pits beneath pavements that collect and store runoff from the street."
+],
+[
+"D",
+"The effect of trees on air pollution is more complicated than is often claimed. Leaves do trap some fine particles, but in narrow streets lined by tall buildings, a dense canopy can actually trap traffic fumes at ground level by reducing the movement of air. Researchers therefore recommend lower hedges between roads and footpaths in such streets, and taller trees in wider, more open spaces."
+],
+[
+"E",
+"There is growing evidence that trees affect mental health. People living in greener neighborhoods report less stress, and some studies have linked views of trees from hospital windows to shorter recovery times after surgery. Although it is hard to separate the effect of trees from other differences between neighborhoods, many researchers believe the link is real."
+],
+[
+"F",
+"However, the benefits of urban trees are not shared equally. In many cities, wealthier districts have far more tree cover than poorer ones, which often suffer most from heat. Some cities have begun to address this by targeting new planting in neighborhoods with the fewest trees."
+],
+[
+"G",
+"Planting is only the beginning. Young trees in cities face compacted soil, damage from vehicles and long dry periods, and many die within a few years. Experts stress that watering and care during the first three years are crucial, and that it is often better to protect existing large trees, which provide far greater benefits than young ones, than to plant many new ones."
+]
+]
+},
+"groups": [
+{
+"instr": "The passage has seven paragraphs, A to G. Which paragraph contains the following information? You may use any letter more than once.",
+"items": [
+{
+"kind": "match",
+"q": "a reason why trees may make air quality worse in some streets",
+"ans": [
+"D"
+],
+"expl": "'A dense canopy can actually trap traffic fumes at ground level.'",
+"bn": "কিছু রাস্তায় গাছ কেন বায়ুর মান খারাপ করতে পারে: D।",
+"id": "RAC5_14",
+"n": 14
+},
+{
+"kind": "match",
+"q": "a comparison between the value of old and young trees",
+"ans": [
+"G"
+],
+"expl": "'Existing large trees... provide far greater benefits than young ones.'",
+"bn": "পুরনো ও নতুন গাছের মূল্যের তুলনা: G।",
+"id": "RAC5_15",
+"n": 15
+},
+{
+"kind": "match",
+"q": "a change in how planners think about trees",
+"ans": [
+"A"
+],
+"expl": "'Planners increasingly see them as part of a city's infrastructure.'",
+"bn": "পরিকল্পনাবিদদের চিন্তার পরিবর্তন: A।",
+"id": "RAC5_16",
+"n": 16
+},
+{
+"kind": "match",
+"q": "an example of unfair distribution of a resource",
+"ans": [
+"F"
+],
+"expl": "'Wealthier districts have far more tree cover than poorer ones.'",
+"bn": "সম্পদের অসম বণ্টনের উদাহরণ: F।",
+"id": "RAC5_17",
+"n": 17
+},
+{
+"kind": "match",
+"q": "a reference to patients in hospital",
+"ans": [
+"E"
+],
+"expl": "'Views of trees from hospital windows... shorter recovery times.'",
+"bn": "হাসপাতালের রোগীর উল্লেখ: E।",
+"id": "RAC5_18",
+"n": 18
+}
+],
+"options": [
+[
+"A",
+"Paragraph A"
+],
+[
+"B",
+"Paragraph B"
+],
+[
+"C",
+"Paragraph C"
+],
+[
+"D",
+"Paragraph D"
+],
+[
+"E",
+"Paragraph E"
+],
+[
+"F",
+"Paragraph F"
+],
+[
+"G",
+"Paragraph G"
+]
+]
+},
+{
+"instr": "Choose the correct letter, A, B, C or D.",
+"items": [
+{
+"kind": "mcq",
+"q": "According to paragraph B, transpiration cools the air because",
+"opts": [
+[
+"A",
+"leaves reflect sunlight."
+],
+[
+"B",
+"the release of water vapor absorbs heat."
+],
+[
+"C",
+"trees block the wind."
+],
+[
+"D",
+"roots take heat from the soil."
+]
+],
+"ans": [
+"B"
+],
+"expl": "'Releases water vapor through its leaves, a process called transpiration that absorbs heat.'",
+"bn": "বাষ্পমোচন তাপ শোষণ করে বলে বাতাস ঠান্ডা হয়।",
+"id": "RAC5_19",
+"n": 19
+},
+{
+"kind": "mcq",
+"q": "What do some cities plant trees in to reduce flooding?",
+"opts": [
+[
+"A",
+"pots on rooftops"
+],
+[
+"B",
+"pits beneath pavements that store runoff"
+],
+[
+"C",
+"rows along rivers"
+],
+[
+"D",
+"parks far from streets"
+]
+],
+"ans": [
+"B"
+],
+"expl": "'Specially designed pits beneath pavements that collect and store runoff.'",
+"bn": "বন্যা কমাতে ফুটপাতের নিচে বিশেষ গর্তে গাছ লাগানো হয়।",
+"id": "RAC5_20",
+"n": 20
+},
+{
+"kind": "mcq",
+"q": "What do researchers recommend for narrow streets with tall buildings?",
+"opts": [
+[
+"A",
+"more tall trees"
+],
+[
+"B",
+"lower hedges between roads and footpaths"
+],
+[
+"C",
+"no plants at all"
+],
+[
+"D",
+"trees only on rooftops"
+]
+],
+"ans": [
+"B"
+],
+"expl": "'Researchers therefore recommend lower hedges between roads and footpaths in such streets.'",
+"bn": "সরু রাস্তায় নিচু ঝোপের বেড়া সুপারিশ করা হয়।",
+"id": "RAC5_21",
+"n": 21
+},
+{
+"kind": "mcq",
+"q": "What is the writer's view of the link between trees and mental health?",
+"opts": [
+[
+"A",
+"It has been completely proven."
+],
+[
+"B",
+"It is probably real, though hard to isolate."
+],
+[
+"C",
+"It is a myth."
+],
+[
+"D",
+"It applies only to children."
+]
+],
+"ans": [
+"B"
+],
+"expl": "'Although it is hard to separate the effect... many researchers believe the link is real.'",
+"bn": "গাছ ও মানসিক স্বাস্থ্যের সম্পর্ক সম্ভবত সত্য, যদিও আলাদা করে মাপা কঠিন।",
+"id": "RAC5_22",
+"n": 22
+}
+]
+},
+{
+"instr": "Complete the summary below. Choose NO MORE THAN TWO WORDS from the passage for each answer.",
+"items": [
+{
+"kind": "gap",
+"q": "Young city trees often suffer from compacted ___ and damage from vehicles.",
+"ans": [
+"soil"
+],
+"expl": "'Young trees in cities face compacted soil.'",
+"bn": "শহরের নতুন গাছ শক্ত মাটি ও গাড়ির আঘাতে ক্ষতিগ্রস্ত হয়।",
+"id": "RAC5_23",
+"n": 23
+},
+{
+"kind": "gap",
+"q": "Many die within a few ___.",
+"ans": [
+"years"
+],
+"expl": "'Many die within a few years.'",
+"bn": "অনেক গাছ কয়েক বছরের মধ্যেই মারা যায়।",
+"id": "RAC5_24",
+"n": 24
+},
+{
+"kind": "gap",
+"q": "Watering during the first ___ is crucial.",
+"ans": [
+"three years",
+"3 years"
+],
+"expl": "'Watering and care during the first three years are crucial.'",
+"bn": "প্রথম তিন বছর পানি দেওয়া খুব জরুরি।",
+"id": "RAC5_25",
+"n": 25
+},
+{
+"kind": "gap",
+"q": "Experts say protecting existing ___ can be better than planting many new ones.",
+"ans": [
+"large trees"
+],
+"expl": "'It is often better to protect existing large trees.'",
+"bn": "নতুন অনেক গাছের চেয়ে বিদ্যমান বড় গাছ রক্ষা করা প্রায়ই ভালো।",
+"id": "RAC5_26",
+"n": 26
+}
+]
+}
+]
+},
+{
+"passage": {
+"title": "Bringing Back the Mammoth?",
+"sub": null,
+"paras": [
+[
+"",
+"For decades, bringing an extinct animal back to life belonged to science fiction. Today, several research groups claim that 'de-extinction' is within reach. One company aims to create elephants that carry woolly mammoth genes and could survive in the Arctic; others are working on the passenger pigeon, a bird that once filled North American skies in flocks of billions but died out in 1914. I believe these projects deserve far more skepticism than they usually receive."
+],
+[
+"",
+"First, it is important to be clear about what would actually be created. Since no living mammoth cells exist, scientists plan to edit the genes of Asian elephants, the mammoth's closest living relative, to give them features such as thick hair and a layer of fat. The result would be a cold-adapted elephant, not a mammoth. It would also lack the behavior that mammoths learned from their herds over thousands of years."
+],
+[
+"",
+"The one animal that has, briefly, been brought back shows the difficulties. In 2003, scientists in Spain cloned a Pyrenean ibex, a type of wild goat whose last member had died three years earlier, using frozen cells. The young animal died within minutes of birth because of a defect in its lungs. Cloning remains inefficient, with many attempts needed for each live birth."
+],
+[
+"",
+"Supporters argue that restored species could help ecosystems. Herds of cold-adapted elephants, they suggest, might trample snow and knock down trees in the Arctic, helping grasslands to return and keeping the frozen ground below from thawing. This is an interesting idea, but it would require thousands of animals and many decades, and elephants grow and reproduce very slowly."
+],
+[
+"",
+"My main concern is cost. Conservation budgets are small, and every dollar spent on reviving the dead is a dollar not spent on protecting the living. Thousands of species are threatened today, often for reasons such as habitat loss that we already know how to address. There is also a risk that the promise of de-extinction will make extinction seem less permanent, and therefore less serious, to the public and to governments."
+],
+[
+"",
+"That said, the research is not without value. The same genetic tools may help endangered species that have lost much of their genetic diversity, for example by restoring variation from preserved samples. Some projects are largely funded by private investors who would not otherwise give money to conservation. If de-extinction research is to continue, its greatest contribution may be the methods it develops for saving species that still exist."
+]
+]
+},
+"groups": [
+{
+"instr": "Do the following statements agree with the views of the writer? Choose YES if the statement agrees with the views of the writer, NO if the statement contradicts the views of the writer, or NOT GIVEN if it is impossible to say what the writer thinks about this.",
+"items": [
+{
+"kind": "ynng",
+"q": "De-extinction projects are often treated with too little doubt.",
+"ans": [
+"YES"
+],
+"expl": "'These projects deserve far more skepticism than they usually receive.'",
+"bn": "ডি-এক্সটিংশন প্রকল্পগুলোকে যথেষ্ট সন্দেহের চোখে দেখা হয় না: হ্যাঁ।",
+"id": "RAC5_27",
+"n": 27
+},
+{
+"kind": "ynng",
+"q": "A gene-edited elephant would be a true mammoth.",
+"ans": [
+"NO"
+],
+"expl": "'The result would be a cold-adapted elephant, not a mammoth.'",
+"bn": "জিন-সম্পাদিত হাতি আসল ম্যামথ হবে: না।",
+"id": "RAC5_28",
+"n": 28
+},
+{
+"kind": "ynng",
+"q": "The passenger pigeon project is more likely to succeed than the mammoth project.",
+"ans": [
+"NOT GIVEN"
+],
+"expl": "The writer does not compare the chances of the two projects.",
+"bn": "প্যাসেঞ্জার পায়রা প্রকল্প ম্যামথ প্রকল্পের চেয়ে বেশি সফল হবে কিনা: উল্লেখ নেই।",
+"id": "RAC5_29",
+"n": 29
+},
+{
+"kind": "ynng",
+"q": "Money spent on de-extinction could be better used to protect living species.",
+"ans": [
+"YES"
+],
+"expl": "'Every dollar spent on reviving the dead is a dollar not spent on protecting the living.'",
+"bn": "এই অর্থ জীবিত প্রজাতি রক্ষায় ভালোভাবে ব্যবহার করা যেত: হ্যাঁ।",
+"id": "RAC5_30",
+"n": 30
+},
+{
+"kind": "ynng",
+"q": "De-extinction research has no useful results at all.",
+"ans": [
+"NO"
+],
+"expl": "'The research is not without value.'",
+"bn": "ডি-এক্সটিংশন গবেষণার কোনো উপকার নেই: না।",
+"id": "RAC5_31",
+"n": 31
+}
+]
+},
+{
+"instr": "Choose the correct letter, A, B, C or D.",
+"items": [
+{
+"kind": "mcq",
+"q": "Why do scientists plan to use Asian elephants?",
+"opts": [
+[
+"A",
+"They are easy to clone."
+],
+[
+"B",
+"They are the mammoth's closest living relative."
+],
+[
+"C",
+"They already live in the Arctic."
+],
+[
+"D",
+"They are endangered."
+]
+],
+"ans": [
+"B"
+],
+"expl": "'Asian elephants, the mammoth's closest living relative.'",
+"bn": "এশীয় হাতি ম্যামথের নিকটতম জীবিত আত্মীয়।",
+"id": "RAC5_32",
+"n": 32
+},
+{
+"kind": "mcq",
+"q": "What happened to the cloned Pyrenean ibex?",
+"opts": [
+[
+"A",
+"It lived for three years."
+],
+[
+"B",
+"It died minutes after birth."
+],
+[
+"C",
+"It was released into the wild."
+],
+[
+"D",
+"It had healthy offspring."
+]
+],
+"ans": [
+"B"
+],
+"expl": "'The young animal died within minutes of birth.'",
+"bn": "ক্লোন করা আইবেক্স জন্মের কয়েক মিনিটের মধ্যে মারা যায়।",
+"id": "RAC5_33",
+"n": 33
+},
+{
+"kind": "mcq",
+"q": "Why is the writer doubtful about using elephants to protect Arctic grasslands?",
+"opts": [
+[
+"A",
+"Elephants cannot live in the cold."
+],
+[
+"B",
+"It would need many animals and a long time."
+],
+[
+"C",
+"Grasslands are not useful."
+],
+[
+"D",
+"Trees would grow faster."
+]
+],
+"ans": [
+"B"
+],
+"expl": "'It would require thousands of animals and many decades.'",
+"bn": "অনেক প্রাণী ও দীর্ঘ সময় লাগবে বলে লেখক সন্দিহান।",
+"id": "RAC5_34",
+"n": 34
+},
+{
+"kind": "mcq",
+"q": "What does the writer suggest may be the greatest benefit of the research?",
+"opts": [
+[
+"A",
+"bringing back the mammoth"
+],
+[
+"B",
+"methods that help existing species"
+],
+[
+"C",
+"attracting tourists"
+],
+[
+"D",
+"making cloning cheaper for farms"
+]
+],
+"ans": [
+"B"
+],
+"expl": "'Its greatest contribution may be the methods it develops for saving species that still exist.'",
+"bn": "সবচেয়ে বড় লাভ হতে পারে বিদ্যমান প্রজাতি রক্ষার পদ্ধতি।",
+"id": "RAC5_35",
+"n": 35
+}
+]
+},
+{
+"instr": "Complete each sentence with the correct ending, A to G.",
+"items": [
+{
+"kind": "match",
+"q": "Passenger pigeons",
+"ans": [
+"C"
+],
+"expl": "'Once filled North American skies in flocks of billions but died out in 1914.'",
+"bn": "প্যাসেঞ্জার পায়রা একসময় কোটি কোটি সংখ্যায় ছিল, 1914 সালে বিলুপ্ত হয়।",
+"id": "RAC5_36",
+"n": 36
+},
+{
+"kind": "match",
+"q": "A gene-edited elephant would not have",
+"ans": [
+"E"
+],
+"expl": "'It would also lack the behavior that mammoths learned from their herds.'",
+"bn": "জিন-সম্পাদিত হাতির ম্যামথের শেখা আচরণ থাকবে না।",
+"id": "RAC5_37",
+"n": 37
+},
+{
+"kind": "match",
+"q": "Cloning is still",
+"ans": [
+"A"
+],
+"expl": "'Cloning remains inefficient, with many attempts needed for each live birth.'",
+"bn": "ক্লোনিং এখনো অদক্ষ।",
+"id": "RAC5_38",
+"n": 38
+},
+{
+"kind": "match",
+"q": "Elephants are a slow solution because they",
+"ans": [
+"G"
+],
+"expl": "'Elephants grow and reproduce very slowly.'",
+"bn": "হাতি ধীরে বড় হয় ও বংশবৃদ্ধি করে।",
+"id": "RAC5_39",
+"n": 39
+},
+{
+"kind": "match",
+"q": "The promise of de-extinction might make extinction",
+"ans": [
+"D"
+],
+"expl": "'Make extinction seem less permanent, and therefore less serious.'",
+"bn": "ডি-এক্সটিংশনের আশা বিলুপ্তিকে কম গুরুতর মনে করাতে পারে।",
+"id": "RAC5_40",
+"n": 40
+}
+],
+"options": [
+[
+"A",
+"inefficient, needing many attempts."
+],
+[
+"B",
+"cheaper than protecting habitats."
+],
+[
+"C",
+"once lived in huge flocks."
+],
+[
+"D",
+"seem less serious."
+],
+[
+"E",
+"the behavior learned in herds."
+],
+[
+"F",
+"funded mainly by governments."
+],
+[
+"G",
+"grow and reproduce slowly."
+]
+]
+}
+]
+}
+]
 }
 ],
 "gt": [
@@ -10029,6 +11773,712 @@ window.IELTS = {
 ]
 }
 ]
+},
+{
+"id": "RGT5",
+"title": "Test 5",
+"parts": [
+{
+"passage": {
+"title": "Section 1: Evening Classes at Riverside Community College",
+"sub": null,
+"paras": [
+[
+"A",
+"<b>Digital Photography.</b> Learn to use your camera's manual settings and edit photos on a computer. Bring your own camera; a smartphone is fine. Tuesdays, 7 to 9 pm, 8 weeks."
+],
+[
+"B",
+"<b>Spanish for Travelers.</b> Practical phrases for hotels, restaurants and getting around. No previous knowledge needed. Course book included in the fee. Mondays, 6.30 to 8 pm, 10 weeks."
+],
+[
+"C",
+"<b>Home Electrics Made Safe.</b> Change a light fitting, replace a plug and understand your fuse box. All tools are provided. Places are limited to 8 people. Saturday mornings, 4 weeks."
+],
+[
+"D",
+"<b>Pottery for Beginners.</b> Make bowls and cups on the potter's wheel. Wear old clothes, as clay can stain. A materials charge of £20 is paid on the first evening. Wednesdays, 7 to 9.30 pm, 6 weeks."
+],
+[
+"E",
+"<b>Bookkeeping for Small Businesses.</b> Record income and expenses and prepare simple accounts. A laptop is required. Students who complete the course receive a certificate. Thursdays, 6 to 8 pm, 12 weeks."
+]
+]
+},
+"groups": [
+{
+"instr": "Look at the five classes, A to E. For which class are the following statements true? You may use any letter more than once.",
+"items": [
+{
+"kind": "match",
+"q": "Students have to pay an extra cost at the start.",
+"ans": [
+"D"
+],
+"expl": "'A materials charge of £20 is paid on the first evening.'",
+"bn": "শুরুতে বাড়তি খরচ দিতে হয়: D।",
+"id": "RGT5_1",
+"n": 1
+},
+{
+"kind": "match",
+"q": "A phone can be used instead of special equipment.",
+"ans": [
+"A"
+],
+"expl": "'Bring your own camera; a smartphone is fine.'",
+"bn": "বিশেষ যন্ত্রের বদলে ফোন ব্যবহার করা যায়: A।",
+"id": "RGT5_2",
+"n": 2
+},
+{
+"kind": "match",
+"q": "It takes place during the day at the weekend.",
+"ans": [
+"C"
+],
+"expl": "'Saturday mornings.'",
+"bn": "সপ্তাহান্তে দিনের বেলায় হয়: C।",
+"id": "RGT5_3",
+"n": 3
+},
+{
+"kind": "match",
+"q": "The group size is restricted.",
+"ans": [
+"C"
+],
+"expl": "'Places are limited to 8 people.'",
+"bn": "দলের আকার সীমিত: C।",
+"id": "RGT5_4",
+"n": 4
+},
+{
+"kind": "match",
+"q": "It is the longest course.",
+"ans": [
+"E"
+],
+"expl": "Bookkeeping runs for 12 weeks, longer than the others.",
+"bn": "সবচেয়ে দীর্ঘ কোর্স: E।",
+"id": "RGT5_5",
+"n": 5
+},
+{
+"kind": "match",
+"q": "Learners get a document showing they finished the course.",
+"ans": [
+"E"
+],
+"expl": "'Students who complete the course receive a certificate.'",
+"bn": "কোর্স শেষে সনদ পাওয়া যায়: E।",
+"id": "RGT5_6",
+"n": 6
+},
+{
+"kind": "match",
+"q": "The price includes a textbook.",
+"ans": [
+"B"
+],
+"expl": "'Course book included in the fee.'",
+"bn": "দামের মধ্যে পাঠ্যবই আছে: B।",
+"id": "RGT5_7",
+"n": 7
+}
+],
+"options": [
+[
+"A",
+"Digital Photography"
+],
+[
+"B",
+"Spanish for Travelers"
+],
+[
+"C",
+"Home Electrics Made Safe"
+],
+[
+"D",
+"Pottery for Beginners"
+],
+[
+"E",
+"Bookkeeping for Small Businesses"
+]
+]
+}
+]
+},
+{
+"passage": {
+"title": "Section 1 (continued): Westfield Leisure Pool: Rules for Swimmers",
+"sub": null,
+"paras": [
+[
+"",
+"The pool is open from 6.30 am to 9.30 pm on weekdays and from 8 am to 6 pm at weekends. The early-morning session, from 6.30 to 8 am, is for adults swimming lengths only."
+],
+[
+"",
+"Children under 8 must be accompanied in the water by an adult aged 16 or over. One adult may supervise no more than two children under 8."
+],
+[
+"",
+"All swimmers must shower before entering the pool. Outdoor shoes are not permitted beyond the changing rooms. Lockers take a £1 coin, which is returned when the locker is opened."
+],
+[
+"",
+"Diving is allowed only at the deep end, where the water is 3.5 meters deep, and only when the lifeguard has raised the blue flag. Inflatable toys may be used during family sessions on Saturday and Sunday afternoons."
+],
+[
+"",
+"Members can book lanes up to seven days in advance online. Non-members may book up to two days in advance at reception."
+]
+]
+},
+"groups": [
+{
+"instr": "Do the following statements agree with the information in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+"items": [
+{
+"kind": "tfng",
+"q": "Children can join the early-morning session if an adult is with them.",
+"ans": [
+"FALSE"
+],
+"expl": "The early-morning session 'is for adults swimming lengths only'.",
+"bn": "প্রাপ্তবয়স্ক সাথে থাকলে শিশুরা ভোরের সেশনে যেতে পারে: মিথ্যা।",
+"id": "RGT5_8",
+"n": 8
+},
+{
+"kind": "tfng",
+"q": "An adult can look after three children aged 6 in the water.",
+"ans": [
+"FALSE"
+],
+"expl": "'One adult may supervise no more than two children under 8.'",
+"bn": "একজন প্রাপ্তবয়স্ক ছয় বছরের তিন শিশুকে দেখতে পারেন: মিথ্যা।",
+"id": "RGT5_9",
+"n": 9
+},
+{
+"kind": "tfng",
+"q": "Swimmers get their locker coin back.",
+"ans": [
+"TRUE"
+],
+"expl": "'A £1 coin, which is returned when the locker is opened.'",
+"bn": "লকারের কয়েন ফেরত পাওয়া যায়: সত্য।",
+"id": "RGT5_10",
+"n": 10
+},
+{
+"kind": "tfng",
+"q": "Diving is permitted whenever the deep end is quiet.",
+"ans": [
+"FALSE"
+],
+"expl": "Only 'when the lifeguard has raised the blue flag'.",
+"bn": "গভীর অংশ ফাঁকা থাকলেই ডাইভ দেওয়া যায়: মিথ্যা।",
+"id": "RGT5_11",
+"n": 11
+},
+{
+"kind": "tfng",
+"q": "Inflatable toys can be used on weekday evenings.",
+"ans": [
+"FALSE"
+],
+"expl": "Only 'during family sessions on Saturday and Sunday afternoons'.",
+"bn": "কর্মদিবসের সন্ধ্যায় ফোলানো খেলনা ব্যবহার করা যায়: মিথ্যা।",
+"id": "RGT5_12",
+"n": 12
+},
+{
+"kind": "tfng",
+"q": "The pool has a separate area for young children.",
+"ans": [
+"NOT GIVEN"
+],
+"expl": "No separate children's area is mentioned.",
+"bn": "শিশুদের জন্য আলাদা জায়গা আছে কিনা: উল্লেখ নেই।",
+"id": "RGT5_13",
+"n": 13
+},
+{
+"kind": "tfng",
+"q": "Non-members can book lanes online.",
+"ans": [
+"FALSE"
+],
+"expl": "Non-members book 'at reception'; online booking is for members.",
+"bn": "অ-সদস্যরা অনলাইনে লেন বুক করতে পারেন: মিথ্যা।",
+"id": "RGT5_14",
+"n": 14
+}
+]
+}
+]
+},
+{
+"passage": {
+"title": "Section 2: Your First Week at Harlow Logistics",
+"sub": null,
+"paras": [
+[
+"",
+"<b>Before you arrive.</b> Please bring your passport or another photo ID, your bank details for salary payments and your signed contract. You will receive a staff card with your photo on your first morning, so you do not need to bring a photograph."
+],
+[
+"",
+"<b>Day one.</b> Report to the main reception at 8.45 am, where your line manager will meet you. The morning is spent on a health and safety briefing, which all new staff must complete before they enter the warehouse, whatever their role."
+],
+[
+"",
+"<b>Training.</b> During your first week, you will shadow an experienced colleague, known as your 'buddy', who will show you how systems work and answer questions. You will also complete four short online modules on data protection, fire safety, equality and the company's computer systems. These must be finished by the end of your second week."
+],
+[
+"",
+"<b>Pay and hours.</b> Staff are paid monthly, on the last working day of the month. Your first payment may include only part of a month. Overtime must be agreed in advance with your line manager and is paid at one and a half times the normal hourly rate."
+]
+]
+},
+"groups": [
+{
+"instr": "Complete the sentences below. Choose NO MORE THAN TWO WORDS AND/OR A NUMBER from the text for each answer.",
+"items": [
+{
+"kind": "gap",
+"q": "New staff should bring photo ID, bank details and their signed ___.",
+"ans": [
+"contract"
+],
+"expl": "'Your signed contract.'",
+"bn": "নতুন কর্মীদের সই করা চুক্তিপত্র আনতে হবে।",
+"id": "RGT5_15",
+"n": 15
+},
+{
+"kind": "gap",
+"q": "A staff card is given on the first ___.",
+"ans": [
+"morning"
+],
+"expl": "'You will receive a staff card... on your first morning.'",
+"bn": "প্রথম সকালে স্টাফ কার্ড দেওয়া হয়।",
+"id": "RGT5_16",
+"n": 16
+},
+{
+"kind": "gap",
+"q": "On day one, staff meet their ___ at reception.",
+"ans": [
+"line manager"
+],
+"expl": "'Your line manager will meet you.'",
+"bn": "প্রথম দিনে রিসেপশনে লাইন ম্যানেজারের সাথে দেখা হয়।",
+"id": "RGT5_17",
+"n": 17
+},
+{
+"kind": "gap",
+"q": "Everyone must attend a ___ briefing before entering the warehouse.",
+"ans": [
+"health and safety"
+],
+"expl": "'A health and safety briefing, which all new staff must complete.'",
+"bn": "গুদামে ঢোকার আগে স্বাস্থ্য ও নিরাপত্তা ব্রিফিং বাধ্যতামূলক।",
+"id": "RGT5_18",
+"n": 18
+},
+{
+"kind": "gap",
+"q": "The online modules must be completed by the end of the ___ week.",
+"ans": [
+"second"
+],
+"expl": "'These must be finished by the end of your second week.'",
+"bn": "অনলাইন মডিউল দ্বিতীয় সপ্তাহের শেষে শেষ করতে হবে।",
+"id": "RGT5_19",
+"n": 19
+},
+{
+"kind": "gap",
+"q": "Overtime is paid at ___ times the normal rate.",
+"ans": [
+"one and a half",
+"1.5"
+],
+"expl": "'Paid at one and a half times the normal hourly rate.'",
+"bn": "ওভারটাইম স্বাভাবিক হারের দেড় গুণ।",
+"id": "RGT5_20",
+"n": 20
+}
+]
+}
+]
+},
+{
+"passage": {
+"title": "Section 2 (continued): Using the Company Car Pool",
+"sub": null,
+"paras": [
+[
+"",
+"Harlow Logistics keeps six cars for business journeys. Staff may not use them for travel between home and work."
+],
+[
+"",
+"To book a car, use the online booking system at least 24 hours before your journey. Keys are collected from the security office, where you must show your driving license on your first booking."
+],
+[
+"",
+"Before driving, walk around the car and report any damage on the form kept in the glove box. If you do not report damage, you may be held responsible for it."
+],
+[
+"",
+"Cars must be returned with at least a quarter of a tank of fuel. Use the company fuel card to pay; receipts must be handed in to the finance team within a week."
+],
+[
+"",
+"Parking fines received while using a company car are the responsibility of the driver. Smoking is not allowed in any company vehicle."
+]
+]
+},
+"groups": [
+{
+"instr": "Complete the notes below. Choose ONE WORD ONLY from the text for each answer.",
+"items": [
+{
+"kind": "gap",
+"q": "Cars cannot be used for travel between home and ___.",
+"ans": [
+"work"
+],
+"expl": "'Staff may not use them for travel between home and work.'",
+"bn": "বাড়ি ও কর্মস্থলের মধ্যে যাতায়াতে গাড়ি ব্যবহার করা যাবে না।",
+"id": "RGT5_21",
+"n": 21
+},
+{
+"kind": "gap",
+"q": "Collect keys from the ___ office.",
+"ans": [
+"security"
+],
+"expl": "'Keys are collected from the security office.'",
+"bn": "চাবি নিতে হয় সিকিউরিটি অফিস থেকে।",
+"id": "RGT5_22",
+"n": 22
+},
+{
+"kind": "gap",
+"q": "Show your driving ___ the first time you book.",
+"ans": [
+"license",
+"licence"
+],
+"expl": "'You must show your driving license on your first booking.'",
+"bn": "প্রথম বুকিংয়ে ড্রাইভিং লাইসেন্স দেখাতে হবে।",
+"id": "RGT5_23",
+"n": 23
+},
+{
+"kind": "gap",
+"q": "Report damage on the form in the ___ box.",
+"ans": [
+"glove"
+],
+"expl": "'The form kept in the glove box.'",
+"bn": "ক্ষতির কথা গ্লাভ বক্সের ফর্মে লিখতে হবে।",
+"id": "RGT5_24",
+"n": 24
+},
+{
+"kind": "gap",
+"q": "Return the car with at least a ___ of a tank of fuel.",
+"ans": [
+"quarter"
+],
+"expl": "'At least a quarter of a tank of fuel.'",
+"bn": "কমপক্ষে এক-চতুর্থাংশ ট্যাংক জ্বালানি রেখে ফেরত দিতে হবে।",
+"id": "RGT5_25",
+"n": 25
+},
+{
+"kind": "gap",
+"q": "Hand fuel ___ to the finance team within a week.",
+"ans": [
+"receipts"
+],
+"expl": "'Receipts must be handed in to the finance team within a week.'",
+"bn": "জ্বালানির রসিদ এক সপ্তাহের মধ্যে ফাইন্যান্স টিমকে দিতে হবে।",
+"id": "RGT5_26",
+"n": 26
+},
+{
+"kind": "gap",
+"q": "The ___ pays any parking fines.",
+"ans": [
+"driver"
+],
+"expl": "'Parking fines... are the responsibility of the driver.'",
+"bn": "পার্কিং জরিমানা চালককে দিতে হয়।",
+"id": "RGT5_27",
+"n": 27
+}
+]
+}
+]
+},
+{
+"passage": {
+"title": "Section 3: The Story of the London Underground",
+"sub": null,
+"paras": [
+[
+"",
+"In the middle of the nineteenth century, London's streets were among the most crowded in the world. Horse-drawn buses, carts and pedestrians fought for space, and journeys across the city could take hours. One solution, proposed by a city official named Charles Pearson, was to build a railway beneath the streets."
+],
+[
+"",
+"The world's first underground railway, the Metropolitan Railway, opened in January 1863 between Paddington and Farringdon. It was built by the 'cut and cover' method: workers dug a deep trench along the line of a street, built the tunnel and then covered it over again. The trains were pulled by steam locomotives, and although the tunnels had openings to let out smoke, passengers often complained about the air. Even so, around 38,000 people used the line on its first day."
+],
+[
+"",
+"A major advance came in 1890 with the City and South London Railway. Its tunnels were dug deep underground with a tunneling shield, so they did not disturb the streets above, and its trains were powered by electricity. Because the tunnels were round and narrow, Londoners soon called the new lines 'the Tube', a name that is still used today."
+],
+[
+"",
+"As the network grew, it became complicated to understand. In 1931, an engineering draftsman named Harry Beck designed a new map in his spare time. Instead of showing real distances, he used straight lines, regular angles and evenly spaced stations, much like an electrical circuit diagram. The Underground's managers were unsure at first, but when the map was printed in 1933 it was a great success, and it has influenced transport maps around the world."
+],
+[
+"",
+"During the Second World War, many stations served as air-raid shelters. On some nights, more than 150,000 people slept on the platforms. More recently, the Underground introduced a smart card for fares in 2003, and in 2022 the Elizabeth line opened, adding a new east-west railway across the city."
+]
+]
+},
+"groups": [
+{
+"instr": "Do the following statements agree with the information in the passage? Choose TRUE if the statement agrees with the information, FALSE if the statement contradicts the information, or NOT GIVEN if there is no information on this.",
+"items": [
+{
+"kind": "tfng",
+"q": "Charles Pearson suggested building a railway under the streets.",
+"ans": [
+"TRUE"
+],
+"expl": "'One solution, proposed by a city official named Charles Pearson, was to build a railway beneath the streets.'",
+"bn": "চার্লস পিয়ারসন মাটির নিচে রেলপথের প্রস্তাব দেন: সত্য।",
+"id": "RGT5_28",
+"n": 28
+},
+{
+"kind": "tfng",
+"q": "The first underground line was dug deep below the surface.",
+"ans": [
+"FALSE"
+],
+"expl": "It used 'cut and cover', a trench along a street; deep tunnels came later in 1890.",
+"bn": "প্রথম লাইন মাটির অনেক গভীরে খোঁড়া হয়েছিল: মিথ্যা।",
+"id": "RGT5_29",
+"n": 29
+},
+{
+"kind": "tfng",
+"q": "Passengers were unhappy with the air in the early tunnels.",
+"ans": [
+"TRUE"
+],
+"expl": "'Passengers often complained about the air.'",
+"bn": "প্রথম দিকের সুড়ঙ্গের বাতাস নিয়ে যাত্রীরা অসন্তুষ্ট ছিলেন: সত্য।",
+"id": "RGT5_30",
+"n": 30
+},
+{
+"kind": "tfng",
+"q": "Fewer than 10,000 people used the Metropolitan Railway on its opening day.",
+"ans": [
+"FALSE"
+],
+"expl": "'Around 38,000 people used the line on its first day.'",
+"bn": "প্রথম দিনে 10,000 জনের কম যাত্রী ছিল: মিথ্যা।",
+"id": "RGT5_31",
+"n": 31
+},
+{
+"kind": "tfng",
+"q": "The City and South London Railway was more expensive to build than the Metropolitan Railway.",
+"ans": [
+"NOT GIVEN"
+],
+"expl": "Building costs are not compared.",
+"bn": "দুই রেলপথের নির্মাণ খরচের তুলনা: উল্লেখ নেই।",
+"id": "RGT5_32",
+"n": 32
+},
+{
+"kind": "tfng",
+"q": "Harry Beck was employed full-time as a mapmaker.",
+"ans": [
+"FALSE"
+],
+"expl": "He was 'an engineering draftsman' who designed the map 'in his spare time'.",
+"bn": "হ্যারি বেক পূর্ণকালীন মানচিত্রকার ছিলেন: মিথ্যা।",
+"id": "RGT5_33",
+"n": 33
+}
+]
+},
+{
+"instr": "Choose the correct letter, A, B, C or D.",
+"items": [
+{
+"kind": "mcq",
+"q": "Why was the name 'the Tube' given to the deep lines?",
+"opts": [
+[
+"A",
+"They were powered by electricity."
+],
+[
+"B",
+"The tunnels were round and narrow."
+],
+[
+"C",
+"They used steam trains."
+],
+[
+"D",
+"They ran under the river."
+]
+],
+"ans": [
+"B"
+],
+"expl": "'Because the tunnels were round and narrow, Londoners soon called the new lines \"the Tube\".'",
+"bn": "গোল ও সরু সুড়ঙ্গের কারণে নাম হয় 'টিউব'।",
+"id": "RGT5_34",
+"n": 34
+},
+{
+"kind": "mcq",
+"q": "What was special about Beck's map?",
+"opts": [
+[
+"A",
+"It showed exact distances."
+],
+[
+"B",
+"It looked like a circuit diagram rather than a real map."
+],
+[
+"C",
+"It was the first colored map."
+],
+[
+"D",
+"It showed street names."
+]
+],
+"ans": [
+"B"
+],
+"expl": "'Instead of showing real distances, he used straight lines... much like an electrical circuit diagram.'",
+"bn": "বেকের মানচিত্র বাস্তব দূরত্ব না দেখিয়ে সার্কিট ডায়াগ্রামের মতো ছিল।",
+"id": "RGT5_35",
+"n": 35
+},
+{
+"kind": "mcq",
+"q": "How did the Underground's managers first react to Beck's map?",
+"opts": [
+[
+"A",
+"They rejected it completely."
+],
+[
+"B",
+"They were uncertain about it."
+],
+[
+"C",
+"They paid him a large fee."
+],
+[
+"D",
+"They printed it immediately in 1931."
+]
+],
+"ans": [
+"B"
+],
+"expl": "'The Underground's managers were unsure at first.'",
+"bn": "ব্যবস্থাপকরা প্রথমে অনিশ্চিত ছিলেন।",
+"id": "RGT5_36",
+"n": 36
+}
+]
+},
+{
+"instr": "Complete the summary below. Choose ONE WORD AND/OR A NUMBER from the text for each answer.",
+"items": [
+{
+"kind": "gap",
+"q": "In the 1940s, stations were used as ___ during the war.",
+"ans": [
+"shelters"
+],
+"expl": "'Many stations served as air-raid shelters.'",
+"bn": "যুদ্ধের সময় স্টেশনগুলো আশ্রয়কেন্দ্র হিসেবে ব্যবহৃত হত।",
+"id": "RGT5_37",
+"n": 37
+},
+{
+"kind": "gap",
+"q": "On some nights, over ___ people slept on the platforms.",
+"ans": [
+"150,000",
+"150000"
+],
+"expl": "'More than 150,000 people slept on the platforms.'",
+"bn": "কিছু রাতে 150,000 জনের বেশি মানুষ প্ল্যাটফর্মে ঘুমাত।",
+"id": "RGT5_38",
+"n": 38
+},
+{
+"kind": "gap",
+"q": "A smart ___ for fares was introduced in 2003.",
+"ans": [
+"card"
+],
+"expl": "'Introduced a smart card for fares in 2003.'",
+"bn": "2003 সালে ভাড়ার জন্য স্মার্ট কার্ড চালু হয়।",
+"id": "RGT5_39",
+"n": 39
+},
+{
+"kind": "gap",
+"q": "The Elizabeth line opened in ___.",
+"ans": [
+"2022"
+],
+"expl": "'In 2022 the Elizabeth line opened.'",
+"bn": "এলিজাবেথ লাইন চালু হয় 2022 সালে।",
+"id": "RGT5_40",
+"n": 40
+}
+]
+}
+]
+}
+]
 }
 ]
 },
@@ -10186,6 +12636,46 @@ window.IELTS = {
 "model": "The diagram illustrates the process by which rainwater is collected from the roof of a house, stored and then reused for household purposes.\n\nOverall, the system consists of six main stages, beginning with the collection of rain on the roof and ending with its use inside and outside the home. It is a simple process in which water is filtered, stored underground and then pumped back up.\n\nFirst, rain falls on the sloping roof of the house and runs down into the gutters, which carry it to a downpipe. Before the water is stored, it passes through a filter, which removes leaves, dirt and other debris that could block the system.\n\nThe clean water is then held in a tank that is buried underground, where it can be kept until it is needed. When water is required, an electric pump lifts it from the tank and sends it back to the house. Finally, the stored rainwater is used for purposes that do not require drinking water, namely flushing toilets, running the washing machine and watering the garden.",
 "tips": "<b>Structure:</b> 1) paraphrase the question; 2) an overview of the 2 or 3 main trends (no numbers needed here); 3) two body paragraphs with key figures and comparisons. <b>Do not</b> give opinions or explain causes. Use a range of comparison language: <i>rose sharply, remained stable, twice as high as, the largest share</i>. Aim for 170 to 190 words. For a <b>process</b>, use the passive (<i>is collected, is stored</i>) and sequence words (<i>first, then, after that, finally</i>).",
 "bn": "প্রশ্ন: একটি বাড়িতে বৃষ্টির পানি কীভাবে সংগ্রহ ও ব্যবহার করা হয় তার প্রক্রিয়া বর্ণনা করুন। ধাপ: ছাদে বৃষ্টি, নালা, ফিল্টার, মাটির নিচের ট্যাংক, পাম্প, টয়লেট-ওয়াশিং মেশিন-বাগানে ব্যবহার। প্যাসিভ ভয়েস ও ক্রমবাচক শব্দ ব্যবহার করুন।"
+},
+{
+"id": "WA5",
+"task": 1,
+"title": "Task 1 (Academic): Visitors to three museums",
+"prompt": "The table below shows the number of visitors (in thousands) to three museums in a city in 2005, 2015 and 2025.",
+"instr": "Summarize the information by selecting and reporting the main features, and make comparisons where relevant. Write at least 150 words.",
+"visual": {
+"type": "table",
+"title": "Visitors to three city museums (thousands)",
+"head": [
+"Museum",
+"2005",
+"2015",
+"2025"
+],
+"rows": [
+[
+"Science Museum",
+"420",
+"560",
+"610"
+],
+[
+"Art Gallery",
+"380",
+"350",
+"300"
+],
+[
+"History Museum",
+"150",
+"240",
+"390"
+]
+]
+},
+"model": "The table compares the number of people, in thousands, who visited three museums in a city in 2005, 2015 and 2025.\n\nOverall, the Science Museum was the most popular museum throughout the period, and the History Museum saw by far the fastest growth. In contrast, the Art Gallery was the only museum whose visitor numbers fell.\n\nIn 2005, the Science Museum attracted 420,000 visitors, slightly more than the Art Gallery with 380,000, while the History Museum received only 150,000. Over the next twenty years, the Science Museum grew steadily, reaching 560,000 visitors in 2015 and 610,000 in 2025.\n\nThe History Museum's figures rose dramatically. Its visitor numbers increased to 240,000 in 2015 and then to 390,000 in 2025, which was more than two and a half times its 2005 level. By the end of the period it had overtaken the Art Gallery. The Art Gallery, meanwhile, lost visitors in each decade, falling to 350,000 in 2015 and to 300,000 in 2025, almost a quarter fewer than at the start.",
+"tips": "<b>Structure:</b> 1) paraphrase the question; 2) an overview of the 2 or 3 main trends (no numbers needed here); 3) two body paragraphs with key figures and comparisons. <b>Do not</b> give opinions or explain causes. Use a range of comparison language: <i>rose sharply, remained stable, twice as high as, the largest share</i>. Aim for 170 to 190 words.",
+"bn": "প্রশ্ন: তিনটি জাদুঘরে 2005, 2015 ও 2025 সালের দর্শনার্থীর সংখ্যার টেবিল বর্ণনা করুন। মূল প্রবণতা: বিজ্ঞান জাদুঘর সবসময় সবচেয়ে জনপ্রিয়, ইতিহাস জাদুঘর সবচেয়ে দ্রুত বেড়েছে, আর্ট গ্যালারি কমেছে।"
 }
 ],
 "gt1": [
@@ -10232,6 +12722,17 @@ window.IELTS = {
 "model": "Dear Mr and Mrs Patel,\n\nI live in the flat directly below yours, number 6, and I hope you don't mind me writing to you about a problem that has been bothering me recently.\n\nFor the past three weeks or so, there has been loud music coming from your flat late in the evening, often until after midnight, especially on weekdays. I can also hear what sounds like furniture being moved quite late at night. I realize you may not be aware of how easily sound travels through the floor in this building.\n\nUnfortunately, the noise is having quite an effect on me. I start work at seven in the morning, so I need to be in bed by about half past ten, and I have found it very difficult to sleep. As a result, I have been feeling tired at work, and last week I made a mistake that I am sure was caused by lack of sleep.\n\nWould it be possible to keep the volume down after ten o'clock on weeknights? I would be very grateful. Perhaps we could also exchange phone numbers, so that I can send you a quick message if there is ever a problem, rather than knocking on your door.\n\nThank you for your understanding.\n\nKind regards,\nTom Wilson",
 "tips": "<b>Structure:</b> greeting, purpose in the first lines, one paragraph for each bullet point, a clear closing. Match the tone: formal (Dear Sir or Madam / Yours faithfully), semi-formal (Dear Mr Brown / Yours sincerely), informal (Hi Sam / Best wishes). Cover <b>all three bullet points</b> fully. Aim for 160 to 190 words.",
 "bn": "প্রশ্ন: প্রতিবেশীরা সম্প্রতি অনেক শব্দ করছে। তাদের চিঠি লিখুন: সমস্যা কী, আপনার উপর কী প্রভাব পড়ছে, এবং সমাধানের প্রস্তাব। ভদ্র ও বন্ধুত্বপূর্ণ সুর রাখুন, অভিযোগের ভাষা কড়া নয়।"
+},
+{
+"id": "WG5",
+"task": 1,
+"title": "Task 1 (General): Letter to a former teacher",
+"visual": null,
+"prompt": "You are applying for a job and need a reference. Write a letter to a former teacher. In your letter:<ul><li>remind the teacher who you are</li><li>describe the job you are applying for</li><li>ask the teacher to write a reference for you</li></ul>Begin your letter: <i>Dear ...,</i>",
+"instr": "Write at least 150 words. You do NOT need to write any addresses.",
+"model": "Dear Mrs Ahmed,\n\nI hope you are keeping well. You may remember me: I was in your Year 12 economics class at Green Valley College in 2022, and I was the student who organized the school's first business fair with your support.\n\nI am writing because I am applying for a position as a junior market analyst at Horizon Research, a company that studies consumer trends for retailers. The job involves collecting survey data, analyzing it with spreadsheets and presenting the findings to clients. Since leaving college, I have completed a degree in economics, and I believe the skills you helped me develop, especially working with data and explaining it clearly, are exactly what this role requires.\n\nThe company has asked for a reference from someone who knows my work well, and I would be very grateful if you could write one for me. The deadline is 20 March, and the reference can be sent by email to the address I have included below. I would be happy to send you my CV and the job description if that would help.\n\nThank you very much for considering my request.\n\nYours sincerely,\nRahim Chowdhury",
+"tips": "<b>Structure:</b> greeting, purpose in the first lines, one paragraph for each bullet point, a clear closing. Match the tone: formal (Dear Sir or Madam / Yours faithfully), semi-formal (Dear Mr Brown / Yours sincerely), informal (Hi Sam / Best wishes). Cover <b>all three bullet points</b> fully. Aim for 160 to 190 words.",
+"bn": "প্রশ্ন: চাকরির জন্য রেফারেন্স চেয়ে আগের শিক্ষককে চিঠি। আধা-আনুষ্ঠানিক ভাষা (Dear Mrs ... / Yours sincerely), তিনটি বুলেট পয়েন্টই পূর্ণভাবে লিখুন।"
 }
 ],
 "t2": [
@@ -10278,6 +12779,17 @@ window.IELTS = {
 "model": "Since the pandemic, working from home has changed from an unusual arrangement into a normal part of life for millions of office workers. In my opinion, the advantages of this trend outweigh its disadvantages, provided that it is managed sensibly.\n\nThe most significant benefit is the time and money saved by not commuting. Many city workers previously spent two hours a day traveling, time that can now be used for rest, exercise or family. Working from home also gives people more flexibility, which can help parents with young children and people with disabilities to remain in employment. For employers, it reduces the cost of office space and allows them to hire talented staff who live far away. There are environmental gains too, since fewer commuters mean less traffic and pollution.\n\nNevertheless, there are real drawbacks. Some employees feel isolated without the daily contact of an office, and this can affect their mental health. Young workers may miss the chance to learn by watching experienced colleagues, and creative ideas often arise from informal conversations that are harder to have online. In addition, when the home becomes the workplace, it can be difficult to switch off, and many people end up working longer hours.\n\nHowever, most of these problems can be reduced through a hybrid approach, in which employees spend part of the week in the office and part at home. This combines the flexibility of remote work with the social and learning benefits of meeting in person. Clear rules about working hours can also protect employees from overwork.\n\nIn conclusion, although working from home can cause isolation and blur the line between work and private life, its benefits for workers, employers and the environment are greater, especially when combined with regular time in the office.",
 "tips": "<b>Structure:</b> introduction (paraphrase + clear position), two body paragraphs (one main idea each, explained and supported with an example), conclusion (restate your position). Answer every part of the question. Use linking words naturally, not mechanically, and vary sentence structures. Aim for 270 to 300 words in 40 minutes. For 'Do the advantages outweigh...', discuss both sides but make your judgement clear.",
 "bn": "প্রশ্ন: বেশি মানুষ অফিসের বদলে বাড়ি থেকে কাজ করছে। এর সুবিধা কি অসুবিধার চেয়ে বেশি? মডেল উত্তর: হ্যাঁ, সুবিধা বেশি (যাতায়াতের সময় ও খরচ বাঁচে, নমনীয়তা, পরিবেশ), তবে একাকীত্ব ও অতিরিক্ত কাজের সমস্যা হাইব্রিড পদ্ধতিতে কমানো যায়।"
+},
+{
+"id": "WT5",
+"task": 2,
+"title": "Task 2: Learning from the internet (agree or disagree)",
+"visual": null,
+"prompt": "Some people believe that the internet has made teachers less important, because students can now learn everything online. To what extent do you agree or disagree?",
+"instr": "Give reasons for your answer and include any relevant examples from your own knowledge or experience. Write at least 250 words.",
+"model": "Online videos, courses and apps now offer lessons on almost any subject, and some people argue that teachers are therefore becoming unnecessary. I disagree with this view. Although the internet is a powerful learning tool, I believe teachers have become more important, not less.\n\nIt is true that the internet gives students access to an enormous amount of information. A student who does not understand a math topic can watch several explanations in a few minutes, and adults can learn new skills, such as coding or a foreign language, without attending a class. For highly motivated learners, online resources can be extremely effective.\n\nHowever, access to information is not the same as learning. Much online content is inaccurate or poorly organized, and students need guidance to judge what is reliable. Teachers design a sequence of lessons so that new ideas build on earlier ones, and they notice when a student has misunderstood something, which a video cannot do. In my own experience, a teacher who corrected my essays every week improved my writing far more than any website.\n\nMoreover, teachers provide motivation and support. Many people start online courses but few finish them, because studying alone requires great self-discipline. A teacher can encourage students, adapt to their needs and help them develop social skills through discussion and group work. These roles are especially important for younger learners.\n\nIn conclusion, while the internet has changed how people learn, it has not replaced the need for teachers. Instead, their role is shifting from simply giving information to guiding, motivating and helping students use online resources wisely.",
+"tips": "<b>Structure:</b> introduction (paraphrase + clear position), two body paragraphs (one main idea each, explained and supported with an example), conclusion (restate your position). Answer every part of the question. Use linking words naturally, not mechanically, and vary sentence structures. Aim for 270 to 300 words in 40 minutes.",
+"bn": "প্রশ্ন: ইন্টারনেটের কারণে শিক্ষকরা কি কম গুরুত্বপূর্ণ হয়ে গেছেন? কতটা একমত লিখুন। শুরুতে স্পষ্ট অবস্থান দিন, প্রতিটি অনুচ্ছেদে একটি মূল যুক্তি ও উদাহরণ রাখুন।"
 }
 ]
 },
@@ -10492,6 +13004,59 @@ window.IELTS = {
 ],
 "words": "<i>convenience</i>, <i>the easy option</i>, <i>heavily advertised</i>, <i>sugary drinks</i>, <i>make informed decisions</i>",
 "bn": "পার্ট 3: খাবার ও স্বাস্থ্য নিয়ে আলোচনা। কারণ ও সমাধান দুই-ই বলুন, অন্য দেশের উদাহরণ দিন।"
+}
+},
+{
+"id": "S5",
+"title": "Set 5: Reading, a book you enjoyed, reading in the digital age",
+"p1": {
+"topic": "Reading",
+"qs": [
+"Do you like reading?",
+"What kind of things do you read most often?",
+"Did you read a lot when you were a child?",
+"Do you prefer paper books or e-books?",
+"Where do you usually read?"
+],
+"sample": [
+"<b>Q: What kind of things do you read most often?</b> Mostly news articles on my phone, to be honest. I check the headlines on my way to work. But I try to read at least one novel a month, usually crime fiction, because it keeps me hooked.",
+"<b>Q: Paper books or e-books?</b> I'd say paper books. I find it easier to concentrate when I'm holding a real book, and I like being able to see how far I've got. E-books are handy for traveling, though, since they don't take up any space."
+],
+"words": "<i>to be honest</i>, <i>keeps me hooked</i>, <i>handy</i>, <i>take up space</i>, <i>how far I've got</i>",
+"bn": "পার্ট 1: পড়ার অভ্যাস নিয়ে সহজ প্রশ্ন। সরাসরি উত্তর দিন, তারপর একটি কারণ বা উদাহরণ যোগ করুন।"
+},
+"p2": {
+"topic": "A book you enjoyed",
+"card": "Describe a book you enjoyed reading.",
+"bullets": [
+"what the book was",
+"when you read it",
+"what it was about"
+],
+"last": "and explain why you enjoyed it.",
+"sample": [
+"I'd like to talk about a novel called <i>The Alchemist</i> by Paulo Coelho, which I read when I was in my first year at university.",
+"A friend lent it to me during a difficult time, when I was feeling unsure about whether I had chosen the right subject. It's quite a short book, so I finished it in a single weekend.",
+"It tells the story of a young shepherd who travels from Spain to the Egyptian desert in search of treasure. On the way, he meets many people who teach him lessons about following his dreams and paying attention to the signs around him.",
+"I enjoyed it partly because the story is simple and easy to follow, but mainly because of its message. It made me feel that uncertainty is a normal part of any journey and that mistakes can teach us something. After reading it, I felt more confident about my own choices, and I've since recommended it to several friends."
+],
+"words": "<i>lent it to me</i>, <i>in a single weekend</i>, <i>in search of</i>, <i>pay attention to</i>, <i>partly because... but mainly because...</i>",
+"bn": "পার্ট 2: আপনার ভালো লাগা একটি বইয়ের বর্ণনা: কোন বই, কখন পড়েছেন, বিষয় কী, কেন ভালো লেগেছে। প্রতিটি বুলেট ধরে 1 থেকে 2 মিনিট কথা বলুন।"
+},
+"p3": {
+"topic": "Reading in the digital age",
+"qs": [
+"Do young people read less than in the past?",
+"Will printed books disappear in the future?",
+"How can parents encourage children to read?",
+"Is reading online as valuable as reading books?"
+],
+"sample": [
+"<b>Q: Do young people read less than in the past?</b> They probably read fewer books, but I'm not sure they read less overall. They read a huge amount online, messages, articles and posts. The difference is that this reading tends to be short and fast, so they may get less practice at concentrating on long texts.",
+"<b>Q: How can parents encourage children to read?</b> The most effective way is probably to set an example. If children see their parents reading for pleasure, they're more likely to see it as normal. Reading aloud together at bedtime also helps, and so does letting children choose books about things they're genuinely interested in."
+],
+"words": "<i>overall</i>, <i>tends to be</i>, <i>set an example</i>, <i>for pleasure</i>, <i>genuinely interested in</i>",
+"bn": "পার্ট 3: ডিজিটাল যুগে পড়া নিয়ে আলোচনা। মতামত দিন, কারণ বলুন, উদাহরণ দিন এবং অন্য দিকটিও স্বীকার করুন।"
 }
 }
 ]

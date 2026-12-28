@@ -1,0 +1,21 @@
+"""Extra IELTS Speaking sets (set 5 onward), same fields as speaking.py."""
+SETS = [
+dict(id="S5", title="Set 5: Reading, a book you enjoyed, reading in the digital age",
+ p1=dict(topic="Reading", qs=["Do you like reading?", "What kind of things do you read most often?", "Did you read a lot when you were a child?", "Do you prefer paper books or e-books?", "Where do you usually read?"],
+  sample=["<b>Q: What kind of things do you read most often?</b> Mostly news articles on my phone, to be honest. I check the headlines on my way to work. But I try to read at least one novel a month, usually crime fiction, because it keeps me hooked.",
+          "<b>Q: Paper books or e-books?</b> I'd say paper books. I find it easier to concentrate when I'm holding a real book, and I like being able to see how far I've got. E-books are handy for traveling, though, since they don't take up any space."],
+  words="<i>to be honest</i>, <i>keeps me hooked</i>, <i>handy</i>, <i>take up space</i>, <i>how far I've got</i>",
+  bn="পার্ট 1: পড়ার অভ্যাস নিয়ে সহজ প্রশ্ন। সরাসরি উত্তর দিন, তারপর একটি কারণ বা উদাহরণ যোগ করুন।"),
+ p2=dict(topic="A book you enjoyed", card="Describe a book you enjoyed reading.", bullets=["what the book was", "when you read it", "what it was about"], last="and explain why you enjoyed it.",
+  sample=["I'd like to talk about a novel called <i>The Alchemist</i> by Paulo Coelho, which I read when I was in my first year at university.",
+          "A friend lent it to me during a difficult time, when I was feeling unsure about whether I had chosen the right subject. It's quite a short book, so I finished it in a single weekend.",
+          "It tells the story of a young shepherd who travels from Spain to the Egyptian desert in search of treasure. On the way, he meets many people who teach him lessons about following his dreams and paying attention to the signs around him.",
+          "I enjoyed it partly because the story is simple and easy to follow, but mainly because of its message. It made me feel that uncertainty is a normal part of any journey and that mistakes can teach us something. After reading it, I felt more confident about my own choices, and I've since recommended it to several friends."],
+  words="<i>lent it to me</i>, <i>in a single weekend</i>, <i>in search of</i>, <i>pay attention to</i>, <i>partly because... but mainly because...</i>",
+  bn="পার্ট 2: আপনার ভালো লাগা একটি বইয়ের বর্ণনা: কোন বই, কখন পড়েছেন, বিষয় কী, কেন ভালো লেগেছে। প্রতিটি বুলেট ধরে 1 থেকে 2 মিনিট কথা বলুন।"),
+ p3=dict(topic="Reading in the digital age", qs=["Do young people read less than in the past?", "Will printed books disappear in the future?", "How can parents encourage children to read?", "Is reading online as valuable as reading books?"],
+  sample=["<b>Q: Do young people read less than in the past?</b> They probably read fewer books, but I'm not sure they read less overall. They read a huge amount online, messages, articles and posts. The difference is that this reading tends to be short and fast, so they may get less practice at concentrating on long texts.",
+          "<b>Q: How can parents encourage children to read?</b> The most effective way is probably to set an example. If children see their parents reading for pleasure, they're more likely to see it as normal. Reading aloud together at bedtime also helps, and so does letting children choose books about things they're genuinely interested in."],
+  words="<i>overall</i>, <i>tends to be</i>, <i>set an example</i>, <i>for pleasure</i>, <i>genuinely interested in</i>",
+  bn="পার্ট 3: ডিজিটাল যুগে পড়া নিয়ে আলোচনা। মতামত দিন, কারণ বলুন, উদাহরণ দিন এবং অন্য দিকটিও স্বীকার করুন।")),
+]

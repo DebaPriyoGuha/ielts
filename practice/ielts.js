@@ -353,7 +353,7 @@ function home() {
      `<tr><td>${h.date}</td><td>${h.kind === "L" ? "Listening" : "Reading (" + MOD[h.module] + ")"}${h.practice ? " · practice" : ""}</td><td>${esc(h.title)}</td><td>${h.raw}/${h.max}</td><td><b>${h.band == null ? "-" : h.band}</b></td><td><button class="btn alt" onclick="reviewAttempt(${k})">Review</button></td></tr>`).join("") + `</table>` : `<p class="note">No tests yet.</p>`;
   $("#app").innerHTML = `<div class="topbar"><div class="brand">IELTS Practice</div><div class="tbtns"><button class="tb ghost" onclick="checkUpdate(true)">Check for updates</button><button class="tb ghost" onclick="exportData()">Save backup</button><label class="tb ghost" style="cursor:pointer">Load backup<input type="file" accept=".json" class="hidden" onchange="importData(this)"></label></div></div>
    <div class="home"><h1>IELTS Practice</h1><div id="updBox"></div>
-   <p class="note">Four full practice tests in the current IELTS format. Listening and Speaking are the same for both modules; Reading and Writing Task 1 change with the module. Every question has an answer, an explanation and a বাংলা অর্থ. Audio uses your computer's built-in English voices. Progress is saved in this browser.</p>
+   <p class="note">${D.listening.length} full practice tests in the current IELTS format. Listening and Speaking are the same for both modules; Reading and Writing Task 1 change with the module. Every question has an answer, an explanation and a বাংলা অর্থ. Audio uses your computer's built-in English voices. Progress is saved in this browser.</p>
    <div class="modsw">Module: <button class="${S.module === "ac" ? "on" : ""}" onclick="S.module='ac';save();home()">Academic</button><button class="${S.module === "gt" ? "on" : ""}" onclick="S.module='gt';save();home()">General Training</button></div>
    ${resume}
    <div class="cards">
@@ -407,7 +407,7 @@ function copyCoffee(b) {
 document.addEventListener("keydown", e => { if (e.key === "Escape") closeCoffee(); });
 
 /* ---------- update checker ---------- */
-const APP_VERSION = "2026.12.29.1";
+const APP_VERSION = "2026.12.29.2";
 const REPO = "ielts";
 const ONLINE_URL = "https://debapriyoguha.github.io/ielts/practice/";
 const ZIP_URL = "https://github.com/DebaPriyoGuha/ielts/releases/latest/download/ielts-practice.zip";
