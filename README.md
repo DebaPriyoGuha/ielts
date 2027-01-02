@@ -1,6 +1,6 @@
 # Free IELTS Practice
 
-Free, offline IELTS practice for **Academic** and **General Training**: ten full tests of Listening, Reading, Writing and Speaking, with explanations and Bangla meanings (বাংলা অর্থ).
+Free, offline IELTS practice for **Academic** and **General Training**: twenty full tests of Listening, Reading, Writing and Speaking, with explanations and Bangla meanings (বাংলা অর্থ).
 
 **Website:** https://debapriyoguha.github.io/ielts/
 
@@ -14,10 +14,10 @@ Unzip and open `index.html` in Chrome or Edge (Windows: double-click the Open fi
 
 | Section | Content |
 |---|---|
-| Listening | 10 tests, 400 questions, computer-voice audio with scripts |
-| Reading | 10 Academic + 10 General Training tests, 800 questions |
-| Writing | 30 tasks (charts, letters, essays) with model answers |
-| Speaking | 10 sets with timers, sample answers and recording |
+| Listening | 20 tests, 800 questions, computer-voice audio with scripts |
+| Reading | 20 Academic + 20 General Training tests, 1600 questions |
+| Writing | 60 tasks (charts, letters, essays) with model answers |
+| Speaking | 20 sets with timers, sample answers and recording |
 
 ## Repository layout
 

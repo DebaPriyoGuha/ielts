@@ -6,9 +6,10 @@ ROOT = Path(__file__).resolve().parent.parent
 D = json.loads((ROOT / "IELTS Practice App" / "data.js").read_text(encoding="utf-8")[len("window.IELTS = "):].rstrip().rstrip(";"))
 N = len(D["listening"]); NA = len(D["reading"]["ac"]); NG = len(D["reading"]["gt"])
 W = sum(len(v) for v in D["writing"].values()); S = len(D["speaking"])
-WORDS = {4: "four", 5: "five", 6: "six", 7: "seven", 8: "eight", 9: "nine", 10: "ten"}
+WORDS = {4: "four", 5: "five", 6: "six", 7: "seven", 8: "eight", 9: "nine", 10: "ten", 11: "eleven", 12: "twelve", 13: "thirteen", 14: "fourteen",
+         15: "fifteen", 16: "sixteen", 17: "seventeen", 18: "eighteen", 19: "nineteen", 20: "twenty"}
 assert N == NA == NG, (N, NA, NG)
-num = r"(?:\d+|four|five|six|seven|eight|nine|ten)"
+num = r"(?:\d+|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty)"
 
 def sub(path, pairs):
     p = ROOT / path

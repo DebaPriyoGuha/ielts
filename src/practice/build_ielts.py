@@ -52,7 +52,7 @@ def number_test(tid, parts):
     return n - 1
 
 data = dict(listening=[], reading=dict(ac=[], gt=[]), writing=dict(ac1=[], gt1=[], t2=[]), speaking=[])
-for k in range(1, 11):
+for k in range(1, 21):
     mod = load(f"listening_t{k}")
     if mod:
         t = dict(id=f"L{k}", title=f"Test {k}", parts=mod.PARTS)
@@ -74,6 +74,12 @@ if s:
 sx = load("speaking_extra")
 if sx:
     data["speaking"] += sx.SETS
+wm = load("writing_more")
+if wm:
+    data["writing"]["ac1"] += wm.AC1; data["writing"]["gt1"] += wm.GT1; data["writing"]["t2"] += wm.T2
+sm = load("speaking_more")
+if sm:
+    data["speaking"] += sm.SETS
 
 txt = json.dumps(data, ensure_ascii=False, indent=0)
 if chr(0x2014) in txt:
